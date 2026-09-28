@@ -1,0 +1,8 @@
+{
+  "outcome": "rejected",
+  "reason": "Split-stereo or unknown pan mode cannot be edited; mode and channel positions preserved",
+  "pan_mode": "split",
+  "raw_differences": [],
+  "session": "44687d15-4bc3-46aa-8e2d-3af880d535a6",
+  "unresolved": null
+}

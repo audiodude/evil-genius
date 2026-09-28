@@ -1,0 +1,32 @@
+{
+  "kind": "terminal-clock-restart-native-jev",
+  "user_declaration": "no",
+  "initial": {
+    "position": 10.869961992372707,
+    "playing": false,
+    "tempo": 120.0
+  },
+  "turn": {
+    "outcome": "applied",
+    "text": "applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song playing: off \u2192 on\n  song song_time: 10.87 \u2192 0.166304",
+    "elapsed": 2.695322457992006,
+    "interpretation_seconds": 0.2346532919909805,
+    "bridge_seconds": 1.0659033750125673,
+    "native_position": 0.16630385487528346,
+    "reconciled": true,
+    "operation": "restart",
+    "model": "jev-1.13.0"
+  },
+  "stop": {
+    "outcome": "applied",
+    "position": 4.597551020408163,
+    "playing": false
+  },
+  "final": {
+    "position": 4.597551020408163,
+    "playing": false,
+    "recording": false,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

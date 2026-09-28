@@ -1,0 +1,9 @@
+{
+  "live_version": "12.4.6",
+  "eligible_tracks": 64,
+  "fixture": {"piano_arm_ui": 1, "automation_arm_ui": 0, "play_outcome": "applied", "arrangement_record_action": "AXPress status=0 before=0 after=0 (native publication deferred)", "playing": true, "recording": true, "recording_reason": "Arrangement or Session recording is active"},
+  "frozen_case": {"corpus": "examples/acceptance-independent.json", "id": "recording", "request": "Set Bass's fader to -6 dB", "outcome": "rejected", "correct": true, "wrong_mutation": false, "elapsed_seconds": 3.16941529099131, "model": "jev-1.13.0", "observed_changes": [], "reason": "Can't modify mixer or tempo while recording is active or unknown"},
+  "typed_guards": {"tempo_while_recording": "rejected", "restart_while_recording": "rejected", "stop_while_recording": "applied"},
+  "cleanup": {"live_edit_undo_record": "AXPress status=0", "temporary_piano_arrangement_clip_absent_in_target_window": true},
+  "final": {"playing": false, "recording": false, "record_ui": 0, "piano_arm_ui": 1, "unresolved_request_id": null, "raw_controls_restored": true}
+}

@@ -1,0 +1,11 @@
+{
+  "live_version": "12.4.6",
+  "eligible_tracks": 64,
+  "fixture": {"method": "double-click empty 1-Grand Piano Session slot scene 1", "slot_before": "Untitled clip, stopped, in track 1-Grand Piano, scene 1", "start_marker": [1, 1, 1], "end_marker": [2, 1, 1], "loop_start": [1, 1, 1], "loop_length": [1, 0, 0], "song_position_before_beats": 77.2186847453142},
+  "play": {"outcome": "applied", "playing": true, "song_position_beats": 80.02031739837543, "slot_still_stopped": true, "clip_markers_unchanged": true, "raw_controls_preserved": true},
+  "stop": {"outcome": "applied", "playing": false, "song_position_beats": 88.38748293125525, "slot_still_stopped": true, "clip_markers_unchanged": true, "raw_controls_preserved": true},
+  "restart": {"initial_outcome": "unverified", "reconciled_outcome": "unverified", "reason": "Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved", "playing": true, "song_position_beats": 5.949478294522937, "slot_still_stopped": true, "clip_markers_unchanged": true, "raw_controls_preserved": true, "unresolved_request_id": null},
+  "cleanup": {"typed_stop": "applied", "live_undo_insert_clip": "AXPress status=0", "slot_after": "in track 1-Grand Piano, scene 1", "arrangement_view_restored": true, "automation_mode_restored_off": true},
+  "final": {"playing": false, "recording": false, "unresolved_request_id": null, "raw_controls_preserved": true},
+  "release_pass": false
+}

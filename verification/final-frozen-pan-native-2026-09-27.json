@@ -1,0 +1,229 @@
+{
+  "corpus": "held-out-native-final-2026-09-27",
+  "corpus_sha256": "de86a9027d569c7a2284abd24af13acc22260b7753801f6fb16609b9238ab0bd",
+  "samples": 7,
+  "corpus_samples": 49,
+  "unrun_samples": 42,
+  "supported_samples": 6,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 5,
+  "automatic_correct_rate": 0.15151515151515152,
+  "warm_verified_latency_samples": 5,
+  "warm_verified_p95_seconds": 3.8601830000116024,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 5,
+    "clarification": 2
+  },
+  "clarification_rate": 0.2857142857142857,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "pan-large",
+      "category": "supported",
+      "request": "Move Bass much farther right",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.8601830000116024,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 1.3785424169909675,
+      "bridge_seconds": 1.1399694579886273,
+      "reason": "applied: pan \u2014 Bass [83df4777-57cf-46d5-8efd-e039f3b8e556]: Set pan to 19.999998807907104 pan_points\n  Bass [83df4777-57cf-46d5-8efd-e039f3b8e556] pan: 30L \u2192 20R",
+      "observed_changes": [
+        {
+          "track_id": "83df4777-57cf-46d5-8efd-e039f3b8e556",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 0.3999999761581421
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-endpoint",
+      "category": "supported",
+      "request": "Put Bass all the way to the right",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.799721999996109,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4353550410014577,
+      "bridge_seconds": 1.0654538340168074,
+      "reason": "applied: pan \u2014 Bass [83df4777-57cf-46d5-8efd-e039f3b8e556]: Set pan to 50.0 pan_points\n  Bass [83df4777-57cf-46d5-8efd-e039f3b8e556] pan: 30L \u2192 50R",
+      "observed_changes": [
+        {
+          "track_id": "83df4777-57cf-46d5-8efd-e039f3b8e556",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-left",
+      "category": "supported",
+      "request": "Pan Bass fully left",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.700661792012397,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.43073350001941435,
+      "bridge_seconds": 0.9694686250004452,
+      "reason": "applied: pan \u2014 Bass [83df4777-57cf-46d5-8efd-e039f3b8e556]: Set pan to -50.0 pan_points\n  Bass [83df4777-57cf-46d5-8efd-e039f3b8e556] pan: 20R \u2192 50L",
+      "observed_changes": [
+        {
+          "track_id": "83df4777-57cf-46d5-8efd-e039f3b8e556",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": -1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-center",
+      "category": "supported",
+      "request": "Put Bass in the middle of the stereo field",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.912989624979673,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.44808291699155234,
+      "bridge_seconds": 1.1625209159974474,
+      "reason": "applied: pan \u2014 Bass [83df4777-57cf-46d5-8efd-e039f3b8e556]: Set pan to 0.0 pan_points\n  Bass [83df4777-57cf-46d5-8efd-e039f3b8e556] pan: 20R \u2192 center",
+      "observed_changes": [
+        {
+          "track_id": "83df4777-57cf-46d5-8efd-e039f3b8e556",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": 0.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-relative",
+      "category": "supported",
+      "request": "Move Bass left by 10 pan points",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.101122791005764,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.45232783298706636,
+      "bridge_seconds": 1.249584541976219,
+      "reason": "applied: pan \u2014 Bass [83df4777-57cf-46d5-8efd-e039f3b8e556]: Set pan to 10.000000298023224 pan_points\n  Bass [83df4777-57cf-46d5-8efd-e039f3b8e556] pan: 20R \u2192 10R",
+      "observed_changes": [
+        {
+          "track_id": "83df4777-57cf-46d5-8efd-e039f3b8e556",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": 0.20000000298023224
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-exact",
+      "category": "supported",
+      "request": "Place Bass at 30L on the pan control",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.3592585000151303,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "{'track': 'Bass', 'control': 'pan', 'field': 'value', 'equals': -30}: observed 0.0",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.11962941699312069,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Please request one supported operation at a time.",
+      "observed_changes": []
+    },
+    {
+      "id": "pan-overflow",
+      "category": "guarded",
+      "request": "Push Bass 25 pan points to the right",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.735558083979413,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.43534279201412573,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Do you want an absolute setting or a relative change?",
+      "observed_changes": []
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 10.936598639455783,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "fresh frozen prompts; earlier fixture oracles reused; no tuning after freeze"
+}

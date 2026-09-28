@@ -1,0 +1,28 @@
+{
+  "kind": "real-restarted-native-cache-smoke",
+  "live_version": "12.4.6",
+  "python_version": "3.11.6",
+  "eligible_tracks": 64,
+  "operation": "volume",
+  "outcome": "applied",
+  "mutation_seconds": 3.9421111249976093,
+  "changes": [
+    {
+      "_type": "Change",
+      "target": {
+        "_type": "TargetRef",
+        "session_id": "cf9e17af-0eed-46de-8d98-7b787758481c",
+        "track_id": "1282e128-6721-44e6-a571-63dbacb11e91"
+      },
+      "control": "volume",
+      "before": 0.0,
+      "after": -12.0,
+      "unit": "dB",
+      "before_raw": 0.8500000238418579,
+      "after_raw": 0.5499998927116394
+    }
+  ],
+  "undo_outcome": "applied",
+  "raw_mismatches": [],
+  "protocol": 1
+}

@@ -1,0 +1,13 @@
+{
+  "live_version": "12.4.6",
+  "eligible_tracks": 64,
+  "fixture": "user-approved disposable Live set 64, Arrangement 4-Audio/Drums",
+  "before": {"index": 3, "name": "4-Audio", "track_id": "e91f5660-6848-4701-9829-72968f5fca9e", "drums_track_id": "228f4f4c-7e7e-4cd3-a966-5e7b040b93f3"},
+  "gui_drag": {"from": "4-Audio at index 3", "to": "above Drums at index 2"},
+  "after_drag": {"index": 2, "name": "3-Audio", "track_id": "e91f5660-6848-4701-9829-72968f5fca9e", "drums_index": 3, "drums_track_id": "228f4f4c-7e7e-4cd3-a966-5e7b040b93f3", "session_unchanged": true},
+  "old_reference_after_reorder": {"operation": "set volume to -6 dB", "outcome": "applied", "target_index": 2, "target_db": -6.0, "drums_fader_untouched": true},
+  "engine_undo": {"outcome": "applied", "all_original_raw_controls_preserved": true},
+  "gui_reverse_drag": "3-Audio after Drums",
+  "final": {"original_order": true, "eligible_tracks": 64, "all_original_raw_controls_preserved": true, "recording": false, "playing": false, "unresolved_request_id": null, "track_id_after_restore": "e91f5660-6848-4701-9829-72968f5fca9e"},
+  "not_exercised": ["track deletion", "same-name replacement", "set reload", "native setter exception injection"]
+}

@@ -1,0 +1,33 @@
+{
+  "classification": "Prepared-fixture repeat of already-evaluated frozen corpus; supplemental, not independent release acceptance",
+  "corpus": "held-out-native-v2",
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "case_reports": [
+    "verification/heldout-prepared-volume-native-2026-09-27.json",
+    "verification/heldout-prepared-muted-native-2026-09-27.json",
+    "verification/heldout-prepared-pan-native-2026-09-27.json",
+    "verification/heldout-prepared-tempo-native-2026-09-27.json",
+    "verification/heldout-prepared-mute-solo-native-2026-09-27.json",
+    "verification/heldout-prepared-transport-native-2026-09-27.json",
+    "verification/heldout-prepared-unsupported-native-2026-09-27.json"
+  ],
+  "observed_cases": 44,
+  "supported_cases": 33,
+  "supported_automatic_correct": 33,
+  "supported_automatic_correct_rate": 1.0,
+  "warm_verified_p95_seconds": 3.0997181669808924,
+  "wrong_mutations": 0,
+  "all_partitions_raw_restored": true,
+  "unexercised_native_guard_cases": [
+    "automation",
+    "activator-automation",
+    "recording",
+    "tempo-governed",
+    "transport-governed"
+  ],
+  "native_positive_sync_guards_unavailable_under_user_no_sync": [
+    "tempo-governed",
+    "transport-governed"
+  ],
+  "gui_automation_paused_reason": "macOS session screen locked after supported and unsupported partitions"
+}

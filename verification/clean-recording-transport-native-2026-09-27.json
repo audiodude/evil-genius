@@ -1,0 +1,47 @@
+{
+  "kind": "supplemental-native-clean-recording-transport",
+  "sync_declaration": "no",
+  "rows": [
+    {
+      "id": "play",
+      "category": "supported",
+      "request": "Continue the song from its current position",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.3213050000049407,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "Playing expected True, observed False",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.12182462500641122,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Please request one supported operation at a time.",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": false,
+          "song_time": 15.678669510053439
+        },
+        "after": {
+          "playing": false,
+          "song_time": 15.678669510053439
+        },
+        "observation_seconds": 3.785574875000748
+      }
+    }
+  ],
+  "error": "AssertionError: {'id': 'play', 'category': 'supported', 'request': 'Continue the song from its current position', 'outcome': 'clarification', 'correct': False, 'wrong_mutation': False, 'elapsed': 1.3213050000049407, 'model': 'jev-1.13.0', 'failures': ['Unexpected outcome clarification', 'Playing expected True, observed False', 'Resolved operation does not match expected operation'], 'live_version': '12.4.6', 'track_count': 64, 'sync_declaration': 'no', 'interpretation_seconds': 0.12182462500641122, 'bridge_seconds': 0.0, 'reason': 'Clarification required: Please request one supported operation at a time.', 'observed_changes': [], 'observed_transport': {'before': {'playing': False, 'song_time': 15.678669510053439}, 'after': {'playing': False, 'song_time': 15.678669510053439}, 'observation_seconds': 3.785574875000748}}",
+  "final": {
+    "playing": false,
+    "position": 15.678669510053439,
+    "recording": false,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

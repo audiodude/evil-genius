@@ -1,0 +1,16 @@
+{
+  "kind": "actual-read-only-probe-cli",
+  "protocol": 2,
+  "completed": true,
+  "elapsed_including_process_start": 1.5627246250005555,
+  "output_bytes": 348258,
+  "top_level_keys": [
+    "snapshot",
+    "parameters",
+    "song_observability_names",
+    "application_observability_names",
+    "surface_observability_names",
+    "continue_playing_doc",
+    "validation"
+  ]
+}

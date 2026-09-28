@@ -1,0 +1,215 @@
+{
+  "corpus": "held-out-native-final-2026-09-27",
+  "corpus_sha256": "de86a9027d569c7a2284abd24af13acc22260b7753801f6fb16609b9238ab0bd",
+  "samples": 7,
+  "corpus_samples": 49,
+  "unrun_samples": 42,
+  "supported_samples": 6,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 5,
+  "automatic_correct_rate": 0.15151515151515152,
+  "warm_verified_latency_samples": 5,
+  "warm_verified_p95_seconds": 3.150658750004368,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 4,
+    "clarification": 2,
+    "no_change": 1
+  },
+  "clarification_rate": 0.2857142857142857,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "muted-up",
+      "category": "supported",
+      "request": "Bring the muted Bass back up",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.029566250013886,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4269183339783922,
+      "bridge_seconds": 1.1740792089840397,
+      "reason": "applied: volume \u2014 Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402]: Unmute only; preserve the fader (no audibility guarantee)\n  Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402] mute: on \u2192 off",
+      "observed_changes": [
+        {
+          "track_id": "54bf9948-b8b0-4918-9596-3fb8f4dba402",
+          "control": "mute",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "muted-down",
+      "category": "supported",
+      "request": "Turn down Bass while it is muted",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.4464592080039438,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.14629974999115802,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Please request one supported operation at a time.",
+      "observed_changes": []
+    },
+    {
+      "id": "muted-exact",
+      "category": "supported",
+      "request": "Add six dB to the Bass fader",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.809407666005427,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.49418024998158216,
+      "bridge_seconds": 1.0060156670224387,
+      "reason": "applied: volume \u2014 Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402]: Set volume to -6.0 dB; track remains muted\n  Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402] volume: -12 dB \u2192 -6 dB\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "54bf9948-b8b0-4918-9596-3fb8f4dba402",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.699999988079071
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "absolute-db",
+      "category": "supported",
+      "request": "Dial the Bass fader to -18 dB",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9979337499826215,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.500141958007589,
+      "bridge_seconds": 1.096924334007781,
+      "reason": "applied: volume \u2014 Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402]: Set volume to -18.0 dB; track remains muted\n  Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402] volume: -12 dB \u2192 -18 dB\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "54bf9948-b8b0-4918-9596-3fb8f4dba402",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.39999979734420776
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "inf-start",
+      "category": "supported",
+      "request": "Turn Bass up from silence",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.150658750004368,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.5335982500109822,
+      "bridge_seconds": 1.1877848750154953,
+      "reason": "applied: volume \u2014 Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402]: Set volume to -24.0 dB\n  Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402] volume: \u2212\u221e dB \u2192 -24 dB",
+      "observed_changes": [
+        {
+          "track_id": "54bf9948-b8b0-4918-9596-3fb8f4dba402",
+          "control": "volume",
+          "before_raw": 0.0,
+          "after_raw": 0.302414208650589
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "inf-explicit",
+      "category": "guarded",
+      "request": "Add four dB to Bass",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0999196659831796,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4219645830162335,
+      "bridge_seconds": 1.1788676250143908,
+      "reason": "rejected: volume \u2014 Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402]: A relative increase from -inf requires an absolute dB target\nClarification required: give an absolute dB level (for example, set it to -24 dB).",
+      "observed_changes": []
+    },
+    {
+      "id": "inf-down",
+      "category": "supported",
+      "request": "Subtract two dB from the Bass fader",
+      "outcome": "no_change",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9002583750116173,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4836013749882113,
+      "bridge_seconds": 1.1177552919834852,
+      "reason": "no_change: volume \u2014 Bass [54bf9948-b8b0-4918-9596-3fb8f4dba402]: Already at minimum",
+      "observed_changes": []
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 10.936598639455783,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "fresh frozen prompts; earlier fixture oracles reused; no tuning after freeze"
+}

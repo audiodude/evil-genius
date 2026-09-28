@@ -1,0 +1,251 @@
+{
+  "corpus": "release-heldout-2026-09-27",
+  "corpus_sha256": "7ababe02ce9b63b0191362e5dbbea4630d0b52d86f44205726b51b77e3f530a5",
+  "samples": 8,
+  "corpus_samples": 49,
+  "unrun_samples": 41,
+  "supported_samples": 7,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 6,
+  "automatic_correct_rate": 0.18181818181818182,
+  "warm_verified_latency_samples": 6,
+  "warm_verified_p95_seconds": 3.3616374999983236,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 5,
+    "clarification": 2,
+    "no_change": 1
+  },
+  "clarification_rate": 0.25,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "mute",
+      "category": "supported",
+      "request": "Mute Bass now",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.6990520000108518,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4009161660214886,
+      "bridge_seconds": 1.0984943340008613,
+      "reason": "applied: mute \u2014 Bass [8005601c-fdd5-4b45-8539-a97245801a29]: Set own mute state\n  Bass [8005601c-fdd5-4b45-8539-a97245801a29] mute: off \u2192 on\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "8005601c-fdd5-4b45-8539-a97245801a29",
+          "control": "mute",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "unmute",
+      "category": "supported",
+      "request": "Take Bass off mute",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.900001500005601,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4984737500199117,
+      "bridge_seconds": 1.102063290978549,
+      "reason": "applied: mute \u2014 Bass [8005601c-fdd5-4b45-8539-a97245801a29]: Set own mute state\n  Bass [8005601c-fdd5-4b45-8539-a97245801a29] mute: on \u2192 off",
+      "observed_changes": [
+        {
+          "track_id": "8005601c-fdd5-4b45-8539-a97245801a29",
+          "control": "mute",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "mute-noop",
+      "category": "supported",
+      "request": "Keep Bass muted",
+      "outcome": "no_change",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0864166670071427,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.44390112499240786,
+      "bridge_seconds": 1.3039417920226697,
+      "reason": "no_change: mute \u2014 Bass [8005601c-fdd5-4b45-8539-a97245801a29]: Already satisfied\n  Target remains muted.",
+      "observed_changes": []
+    },
+    {
+      "id": "solo-add",
+      "category": "supported",
+      "request": "Solo Bass as well as the already soloed tracks",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.3616374999983236,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.5187890839879401,
+      "bridge_seconds": 1.4296037089952733,
+      "reason": "applied: solo \u2014 Bass [8005601c-fdd5-4b45-8539-a97245801a29]: Set target solo only\n  Bass [8005601c-fdd5-4b45-8539-a97245801a29] solo: off \u2192 on\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "8005601c-fdd5-4b45-8539-a97245801a29",
+          "control": "solo",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "unsolo",
+      "category": "supported",
+      "request": "Turn off solo for Bass",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9003802920051385,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.45455133297946304,
+      "bridge_seconds": 1.1049546249851119,
+      "reason": "applied: solo \u2014 Bass [8005601c-fdd5-4b45-8539-a97245801a29]: Set target solo only\n  Bass [8005601c-fdd5-4b45-8539-a97245801a29] solo: on \u2192 off\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "8005601c-fdd5-4b45-8539-a97245801a29",
+          "control": "solo",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "solo-mode",
+      "category": "ambiguous",
+      "request": "Put Bass on solo",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.7795902090147138,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.47766766700078733,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Should solo be additive or exclusive?\n  1. Additive: leave other solos unchanged\n  2. Exclusive within supported audio/MIDI tracks",
+      "observed_changes": []
+    },
+    {
+      "id": "solo-exclusive",
+      "category": "supported",
+      "request": "Exclusively solo the Bass track",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.750842790992465,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.3902091660129372,
+      "bridge_seconds": 1.0171107499918435,
+      "reason": "applied: solo \u2014 Bass [8005601c-fdd5-4b45-8539-a97245801a29]: Exclusive solo within supported tracks only; excluded solos are unchanged\n  Bass [8005601c-fdd5-4b45-8539-a97245801a29] solo: off \u2192 on\n  Drums [daf32f9a-1340-4f7a-8891-dd749aae0aa7] solo: on \u2192 off\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "daf32f9a-1340-4f7a-8891-dd749aae0aa7",
+          "control": "solo",
+          "before_raw": true,
+          "after_raw": false
+        },
+        {
+          "track_id": "8005601c-fdd5-4b45-8539-a97245801a29",
+          "control": "solo",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "previous-after-transport",
+      "category": "supported",
+      "request": "Make it a little quieter",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.5587306249944959,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "{'track': 'Bass', 'control': 'volume', 'field': 'value', 'equals': -13}: observed -12.0",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.21145620799507014,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Which track do you mean?",
+      "observed_changes": []
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 14.359365200771451,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "post-development-repair fresh frozen prompts; fixture oracles reused; no tuning after freeze"
+}

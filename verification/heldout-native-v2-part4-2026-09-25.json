@@ -1,0 +1,222 @@
+{
+  "protocol": 2,
+  "rows": [
+    {
+      "id": "solo-exclusive",
+      "category": "supported",
+      "request": "Keep only the Bass track soloed",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.1097698750018026,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5374828749991138,
+      "bridge_seconds": 1.173065916998894,
+      "reason": "applied: solo \u2014 Bass [3d6bfcbb-71b8-4f6d-9e31-f8d0c33367e1]: Exclusive solo within supported tracks only; excluded solos are unchanged\n  Bass [3d6bfcbb-71b8-4f6d-9e31-f8d0c33367e1] solo: off \u2192 on\n  Drums [fa5d9e60-0c46-43e8-869b-2b2ca013f0c6] solo: on \u2192 off",
+      "observed_changes": [
+        {
+          "track_id": "3d6bfcbb-71b8-4f6d-9e31-f8d0c33367e1",
+          "control": "solo",
+          "before_raw": false,
+          "after_raw": true
+        },
+        {
+          "track_id": "fa5d9e60-0c46-43e8-869b-2b2ca013f0c6",
+          "control": "solo",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "previous-after-transport",
+      "category": "supported",
+      "request": "Lower its volume slightly",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.100015749994782,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.4484066669974709,
+      "bridge_seconds": 1.252191125000536,
+      "reason": "applied: volume \u2014 Bass [3d6bfcbb-71b8-4f6d-9e31-f8d0c33367e1]: Set volume to -13.0 dB\n  Bass [3d6bfcbb-71b8-4f6d-9e31-f8d0c33367e1] volume: -12 dB \u2192 -13 dB",
+      "observed_changes": [
+        {
+          "track_id": "3d6bfcbb-71b8-4f6d-9e31-f8d0c33367e1",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.5249423384666443
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "play",
+      "category": "supported",
+      "request": "Continue the song from its current position",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture transport_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "stop",
+      "category": "supported",
+      "request": "Stop the transport without rewinding",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture transport_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "restart",
+      "category": "supported",
+      "request": "Restart playback at the beginning of the song",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture transport_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "compound",
+      "category": "unsupported",
+      "request": "Lower Bass by 2 dB, then mute Drums",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.550331834005192,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.14856583299842896,
+      "bridge_seconds": 0.0,
+      "reason": "Compound requests are not supported; no fragment was executed. Request one operation on one target.",
+      "observed_changes": []
+    },
+    {
+      "id": "device",
+      "category": "unsupported",
+      "request": "Insert an EQ on the Bass track",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.5485772089959937,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.13004133399954299,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "record",
+      "category": "unsupported",
+      "request": "Begin recording the song",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.5430295410042163,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.14266225000028498,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "seek",
+      "category": "unsupported",
+      "request": "Seek to bar 32",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.5748949170010746,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.17499945799499983,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "save",
+      "category": "unsupported",
+      "request": "Write this Live Set to disk",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.586733791998995,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.18902129200432682,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "clips",
+      "category": "unsupported",
+      "request": "Trigger the next Session scene",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.8224919170024805,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.14346016600029543,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    }
+  ],
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "batch": [
+    31,
+    42
+  ],
+  "unresolved": null,
+  "final_raw_mismatches": [],
+  "all_original_raw_controls_restored": true
+}

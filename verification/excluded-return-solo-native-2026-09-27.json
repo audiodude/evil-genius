@@ -1,0 +1,12 @@
+{
+  "live_version": "12.4.6",
+  "eligible_tracks": 64,
+  "before": {"Bass": false, "Drums": false, "A-Reverb": false, "B-Delay": false},
+  "gui_return_solo_on": {"action": "AXPress", "status": 0, "native_A-Reverb_solo": true},
+  "prepared": {"Bass": false, "Drums": true, "A-Reverb": true, "B-Delay": false},
+  "exclusive_Bass": {"outcome": "applied", "reason": "Exclusive solo within supported tracks only; excluded solos are unchanged", "remaining_solos": ["A-Reverb"]},
+  "after_exclusive": {"Bass": true, "Drums": false, "A-Reverb": true, "B-Delay": false},
+  "raw_undo": {"outcome": "applied", "after": {"Bass": false, "Drums": true, "A-Reverb": true, "B-Delay": false}},
+  "cleanup": {"Drums": "applied", "gui_return_off": "AXPress status=0 before=1 after=0"},
+  "final": {"Bass": false, "Drums": false, "A-Reverb": false, "B-Delay": false, "playing": false, "recording": false, "unresolved_request_id": null, "baseline_raw_controls_restored": true}
+}

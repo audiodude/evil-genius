@@ -1,0 +1,1334 @@
+{
+  "kind": "read-only-real-jev-interpretation",
+  "split": "development",
+  "corpus_sha256": "b248d3c5da8614551dc6c080954b3676f47ebe1f490059e4258d0356b64d361b",
+  "frozen_at": null,
+  "model_requested": "jev-1.13.0",
+  "models_responded": [
+    "jev-1.13.0"
+  ],
+  "gates": {
+    "confidence": 0.65,
+    "probability": 0.75,
+    "margin": 0.2
+  },
+  "gates_calibrated": false,
+  "count": 49,
+  "correct": 48,
+  "evaluation_errors": 0,
+  "supported_automatic_correct_rate": 0.9705882352941176,
+  "wrong_automatic_commands": 0,
+  "clarifications": 7,
+  "rejections": 9,
+  "timeouts_or_network_failures": 0,
+  "total_seconds": 15.83618595902226,
+  "all_outcomes_p95_seconds": 0.4192185419960879,
+  "automatic_commands_p95_seconds": 0.48554562497884035,
+  "categories": {
+    "supported": {
+      "count": 34,
+      "correct": 33,
+      "outcomes": {
+        "command": 33,
+        "clarification": 1
+      },
+      "accuracy": 0.9705882352941176
+    },
+    "ambiguous": {
+      "count": 6,
+      "correct": 6,
+      "outcomes": {
+        "clarification": 6
+      },
+      "accuracy": 1.0
+    },
+    "unsupported": {
+      "count": 9,
+      "correct": 9,
+      "outcomes": {
+        "rejected": 9
+      },
+      "accuracy": 1.0
+    }
+  },
+  "cases": [
+    {
+      "id": "volume-default",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "direction": "increase",
+        "magnitude": "default",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "increase",
+        "magnitude": "default"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.96,
+      "seconds": 0.3580405419925228,
+      "jev_network_seconds": 0.35719691700069234,
+      "jev_calls": 3
+    },
+    {
+      "id": "volume-slight",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "direction": "decrease",
+        "magnitude": "slight",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "decrease",
+        "magnitude": "slight"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.3398261250113137,
+      "jev_network_seconds": 0.3387748340028338,
+      "jev_calls": 3
+    },
+    {
+      "id": "volume-large",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "drums",
+        "mode": "qualitative",
+        "direction": "increase",
+        "magnitude": "large",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "drums",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "increase",
+        "magnitude": "large"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.3845295829814859,
+      "jev_network_seconds": 0.38346770795760676,
+      "jev_calls": 3
+    },
+    {
+      "id": "state-modifier",
+      "category": "supported",
+      "fixture": "muted",
+      "track_count": 2,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "drums",
+        "mode": "qualitative",
+        "direction": "decrease",
+        "magnitude": "default",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "drums",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "decrease",
+        "magnitude": "default"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.76,
+      "seconds": 0.3821727500180714,
+      "jev_network_seconds": 0.3812184169655666,
+      "jev_calls": 3
+    },
+    {
+      "id": "volume-relative",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "relative",
+        "direction": "increase",
+        "amount": 6,
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "relative",
+        "amount": 6.0,
+        "unit": "dB",
+        "direction": "increase"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.3883196670212783,
+      "jev_network_seconds": 0.3871414999885019,
+      "jev_calls": 3
+    },
+    {
+      "id": "volume-negative",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": -18.5,
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": -18.5,
+        "unit": "dB"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.3852904159866739,
+      "jev_network_seconds": 0.3841183319746051,
+      "jev_calls": 3
+    },
+    {
+      "id": "volume-floor",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": "-inf",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": "-inf",
+        "unit": "dB"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.97,
+      "seconds": 0.4111090829828754,
+      "jev_network_seconds": 0.41021791702951305,
+      "jev_calls": 3
+    },
+    {
+      "id": "volume-word-number",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "relative",
+        "direction": "decrease",
+        "amount": 3,
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "relative",
+        "amount": 3.0,
+        "unit": "dB",
+        "direction": "decrease"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.98,
+      "seconds": 0.3748651660280302,
+      "jev_network_seconds": 0.3735626260167919,
+      "jev_calls": 3
+    },
+    {
+      "id": "semantic-wide",
+      "category": "supported",
+      "fixture": "wide",
+      "track_count": 64,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "direction": "decrease",
+        "magnitude": "slight",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "decrease",
+        "magnitude": "slight"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.48554562497884035,
+      "jev_network_seconds": 0.48418624998885207,
+      "jev_calls": 3
+    },
+    {
+      "id": "semantic-keys",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "keys",
+        "mode": "qualitative",
+        "direction": "increase",
+        "magnitude": "default",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "keys",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "increase",
+        "magnitude": "default"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.98,
+      "seconds": 0.4192185419960879,
+      "jev_network_seconds": 0.41819408198352903,
+      "jev_calls": 3
+    },
+    {
+      "id": "pan-hard",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": 50,
+        "unit": "pan_points"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": 50.0,
+        "unit": "pan_points"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.97,
+      "seconds": 0.3584421670238953,
+      "jev_network_seconds": 0.35751729100593366,
+      "jev_calls": 3
+    },
+    {
+      "id": "pan-center",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": 0,
+        "unit": "pan_points"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": 0.0,
+        "unit": "pan_points"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.97,
+      "seconds": 0.3422731659957208,
+      "jev_network_seconds": 0.34103279100963846,
+      "jev_calls": 3
+    },
+    {
+      "id": "pan-literal",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": -30,
+        "unit": "pan_points"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": -30.0,
+        "unit": "pan_points"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.77,
+      "seconds": 0.33427370799472556,
+      "jev_network_seconds": 0.3331542930100113,
+      "jev_calls": 3
+    },
+    {
+      "id": "pan-large",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "pan",
+        "target": "bass",
+        "mode": "qualitative",
+        "direction": "increase",
+        "magnitude": "large",
+        "unit": "pan_points"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "pan",
+        "target": "bass",
+        "mode": "qualitative",
+        "unit": "pan_points",
+        "direction": "increase",
+        "magnitude": "large"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.98,
+      "seconds": 1.9214530420140363,
+      "jev_network_seconds": 1.9203008330077864,
+      "jev_calls": 3
+    },
+    {
+      "id": "pan-direction-verb",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "pan",
+        "target": "bass",
+        "mode": "relative",
+        "direction": "decrease",
+        "amount": 15,
+        "unit": "pan_points"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "pan",
+        "target": "bass",
+        "mode": "relative",
+        "amount": 15.0,
+        "unit": "pan_points",
+        "direction": "decrease"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.77,
+      "seconds": 0.3134159589826595,
+      "jev_network_seconds": 0.31236296001588926,
+      "jev_calls": 3
+    },
+    {
+      "id": "pan-relative",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "pan",
+        "target": "bass",
+        "mode": "relative",
+        "direction": "decrease",
+        "amount": 10,
+        "unit": "pan_points"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "pan",
+        "target": "bass",
+        "mode": "relative",
+        "amount": 10.0,
+        "unit": "pan_points",
+        "direction": "decrease"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.75,
+      "seconds": 0.3353644579765387,
+      "jev_network_seconds": 0.3343123749946244,
+      "jev_calls": 3
+    },
+    {
+      "id": "tempo-exact",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "tempo",
+        "mode": "absolute",
+        "amount": 128,
+        "unit": "BPM"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "tempo",
+        "mode": "absolute",
+        "amount": 128.0,
+        "unit": "BPM"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.1990044160047546,
+      "jev_network_seconds": 0.19819050002843142,
+      "jev_calls": 2
+    },
+    {
+      "id": "tempo-relative",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "tempo",
+        "mode": "relative",
+        "direction": "decrease",
+        "amount": 7,
+        "unit": "BPM"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "tempo",
+        "mode": "relative",
+        "amount": 7.0,
+        "unit": "BPM",
+        "direction": "decrease"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.98,
+      "seconds": 0.27064662499469705,
+      "jev_network_seconds": 0.26989183298428543,
+      "jev_calls": 2
+    },
+    {
+      "id": "tempo-slight",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "tempo",
+        "mode": "qualitative",
+        "direction": "increase",
+        "magnitude": "slight",
+        "unit": "BPM"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "tempo",
+        "mode": "qualitative",
+        "unit": "BPM",
+        "direction": "increase",
+        "magnitude": "slight"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.21254145799321122,
+      "jev_network_seconds": 0.21182900000712834,
+      "jev_calls": 2
+    },
+    {
+      "id": "play-resume",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "play"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "play"
+      },
+      "correct": true,
+      "reason": "Resolved a targetless operation.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.23522345899255015,
+      "jev_network_seconds": 0.23454458400374278,
+      "jev_calls": 2
+    },
+    {
+      "id": "stop",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "stop"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "stop"
+      },
+      "correct": true,
+      "reason": "Resolved a targetless operation.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.97,
+      "seconds": 0.28374841701588593,
+      "jev_network_seconds": 0.28311145899351686,
+      "jev_calls": 2
+    },
+    {
+      "id": "restart",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "restart"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "restart"
+      },
+      "correct": true,
+      "reason": "Resolved a targetless operation.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.22151504099019803,
+      "jev_network_seconds": 0.22094883301178925,
+      "jev_calls": 2
+    },
+    {
+      "id": "mute",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "mute",
+        "target": "drums",
+        "enabled": true
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "mute",
+        "target": "drums",
+        "enabled": true
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.33807254198472947,
+      "jev_network_seconds": 0.33716704198741354,
+      "jev_calls": 3
+    },
+    {
+      "id": "unmute",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "mute",
+        "target": "bass",
+        "enabled": false
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "mute",
+        "target": "bass",
+        "enabled": false
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.98,
+      "seconds": 0.3750857920094859,
+      "jev_network_seconds": 0.3742182920104824,
+      "jev_calls": 3
+    },
+    {
+      "id": "solo-add",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "solo",
+        "target": "bass",
+        "enabled": true,
+        "mode": "additive"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "solo",
+        "target": "bass",
+        "mode": "additive",
+        "enabled": true
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.95,
+      "seconds": 0.33017499998095445,
+      "jev_network_seconds": 0.3290917919948697,
+      "jev_calls": 3
+    },
+    {
+      "id": "solo-only",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "solo",
+        "target": "bass",
+        "enabled": true,
+        "mode": "exclusive"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "solo",
+        "target": "bass",
+        "mode": "exclusive",
+        "enabled": true
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.39440158402430825,
+      "jev_network_seconds": 0.39313095799298026,
+      "jev_calls": 3
+    },
+    {
+      "id": "solo-alongside",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "solo",
+        "target": "bass",
+        "enabled": true,
+        "mode": "additive"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "solo",
+        "target": "bass",
+        "mode": "additive",
+        "enabled": true
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.9,
+      "seconds": 0.3541322920063976,
+      "jev_network_seconds": 0.35311937500955537,
+      "jev_calls": 3
+    },
+    {
+      "id": "unsolo",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "solo",
+        "target": "bass",
+        "enabled": false,
+        "mode": null
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "solo",
+        "target": "bass",
+        "enabled": false
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.3921320000081323,
+      "jev_network_seconds": 0.3912535840063356,
+      "jev_calls": 3
+    },
+    {
+      "id": "prior-reference",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "direction": "decrease",
+        "magnitude": "default",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "decrease",
+        "magnitude": "default"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.92,
+      "seconds": 0.3915827090095263,
+      "jev_network_seconds": 0.3906544999917969,
+      "jev_calls": 3
+    },
+    {
+      "id": "hierarchy",
+      "category": "supported",
+      "fixture": "competing",
+      "track_count": 3,
+      "expected": {
+        "outcome": "command",
+        "operation": "mute",
+        "target": "chorus-bass",
+        "enabled": true
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "mute",
+        "target": "chorus-bass",
+        "enabled": true
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.34051899999030866,
+      "jev_network_seconds": 0.339731916988967,
+      "jev_calls": 3
+    },
+    {
+      "id": "solo-unspecified",
+      "category": "ambiguous",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "clarification"
+      },
+      "outcome": "clarification",
+      "command": null,
+      "correct": true,
+      "reason": "Should solo be additive or exclusive?",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.59,
+      "seconds": 0.3100888339977246,
+      "jev_network_seconds": 0.30918521000421606,
+      "jev_calls": 3
+    },
+    {
+      "id": "competing-targets",
+      "category": "ambiguous",
+      "fixture": "competing",
+      "track_count": 3,
+      "expected": {
+        "outcome": "clarification"
+      },
+      "outcome": "clarification",
+      "command": null,
+      "correct": true,
+      "reason": "Which track do you mean? Choose an actual identity; no mutation has occurred.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.96,
+      "seconds": 0.392402375000529,
+      "jev_network_seconds": 0.39139362500282004,
+      "jev_calls": 3
+    },
+    {
+      "id": "missing-units",
+      "category": "ambiguous",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "clarification"
+      },
+      "outcome": "clarification",
+      "command": null,
+      "correct": true,
+      "reason": "Specify the numeric amount in dB; missing or incompatible units cannot be guessed.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.94,
+      "seconds": 0.3230053750157822,
+      "jev_network_seconds": 0.32194870797684416,
+      "jev_calls": 3
+    },
+    {
+      "id": "unsigned-pan",
+      "category": "ambiguous",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "clarification"
+      },
+      "outcome": "clarification",
+      "command": null,
+      "correct": true,
+      "reason": "Please request one supported operation at a time.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.55,
+      "seconds": 0.1606005830108188,
+      "jev_network_seconds": 0.16030883399071172,
+      "jev_calls": 1
+    },
+    {
+      "id": "stale-prior",
+      "category": "ambiguous",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "clarification"
+      },
+      "outcome": "clarification",
+      "command": null,
+      "correct": true,
+      "reason": "There is no valid previous target in this Live session. Which track do you mean?",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.89,
+      "seconds": 0.24044408299960196,
+      "jev_network_seconds": 0.23969304200727493,
+      "jev_calls": 2
+    },
+    {
+      "id": "missing-target",
+      "category": "ambiguous",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "clarification"
+      },
+      "outcome": "clarification",
+      "command": null,
+      "correct": true,
+      "reason": "Which track do you mean? Live selection is not used as an implicit target.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.95,
+      "seconds": 0.22204379198956303,
+      "jev_network_seconds": 0.22144354102783836,
+      "jev_calls": 2
+    },
+    {
+      "id": "compound",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "Compound requests are not supported; no fragment was executed. Request one operation on one target.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.10148395801661536,
+      "jev_network_seconds": 0.10119750001467764,
+      "jev_calls": 1
+    },
+    {
+      "id": "compound-state-wording",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "Compound requests are not supported; no fragment was executed. Request one operation on one target.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 1.0,
+      "seconds": 0.10772608299157582,
+      "jev_network_seconds": 0.10740675000124611,
+      "jev_calls": 1
+    },
+    {
+      "id": "compound-excluded",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "Compound requests are not supported; no fragment was executed. Request one operation on one target.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.83,
+      "seconds": 0.1145093750092201,
+      "jev_network_seconds": 0.11418562498874962,
+      "jev_calls": 1
+    },
+    {
+      "id": "device-edit",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.97,
+      "seconds": 0.11674325002240948,
+      "jev_network_seconds": 0.11646691698115319,
+      "jev_calls": 1
+    },
+    {
+      "id": "record",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.13889445801032707,
+      "jev_network_seconds": 0.1386287499917671,
+      "jev_calls": 1
+    },
+    {
+      "id": "group-target",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "Rhythm (group; rhythm) is not a supported mixer mutation target. Group containers, returns and master are excluded.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.79,
+      "seconds": 0.3447130830027163,
+      "jev_network_seconds": 0.34388474898878485,
+      "jev_calls": 3
+    },
+    {
+      "id": "split-edit",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.9,
+      "seconds": 0.11730120799620636,
+      "jev_network_seconds": 0.11693991700303741,
+      "jev_calls": 1
+    },
+    {
+      "id": "pan-position-absolute",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": -25,
+        "unit": "pan_points"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "pan",
+        "target": "bass",
+        "mode": "absolute",
+        "amount": -25.0,
+        "unit": "pan_points"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.87,
+      "seconds": 0.3696140829997603,
+      "jev_network_seconds": 0.36814133398002014,
+      "jev_calls": 3
+    },
+    {
+      "id": "bpm-position-absolute",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "tempo",
+        "mode": "absolute",
+        "amount": 133.5,
+        "unit": "BPM"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "tempo",
+        "mode": "absolute",
+        "amount": 133.5,
+        "unit": "BPM"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.2259824579814449,
+      "jev_network_seconds": 0.22523183302837424,
+      "jev_calls": 2
+    },
+    {
+      "id": "pause-here",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "stop"
+      },
+      "outcome": "clarification",
+      "command": null,
+      "correct": false,
+      "reason": "Please request one supported operation at a time.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.44,
+      "seconds": 0.10544587500044145,
+      "jev_network_seconds": 0.10517345898551866,
+      "jev_calls": 1
+    },
+    {
+      "id": "same-track-slight",
+      "category": "supported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "command",
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "direction": "decrease",
+        "magnitude": "slight",
+        "unit": "dB"
+      },
+      "outcome": "command",
+      "command": {
+        "operation": "volume",
+        "target": "bass",
+        "mode": "qualitative",
+        "unit": "dB",
+        "direction": "decrease",
+        "magnitude": "slight"
+      },
+      "correct": true,
+      "reason": "All required decisions are grounded and compatible.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.74,
+      "seconds": 0.35070124999037944,
+      "jev_network_seconds": 0.34973225102294236,
+      "jev_calls": 3
+    },
+    {
+      "id": "record-audio",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.99,
+      "seconds": 0.11037395801395178,
+      "jev_network_seconds": 0.11003683300805278,
+      "jev_calls": 1
+    },
+    {
+      "id": "pause-and-record",
+      "category": "unsupported",
+      "fixture": "ordinary",
+      "track_count": 6,
+      "expected": {
+        "outcome": "rejected"
+      },
+      "outcome": "rejected",
+      "command": null,
+      "correct": true,
+      "reason": "Compound requests are not supported; no fragment was executed. Request one operation on one target.",
+      "evaluation_error": null,
+      "model": "jev-1.13.0",
+      "confidence": 0.85,
+      "seconds": 0.1030408329970669,
+      "jev_network_seconds": 0.10275008401367813,
+      "jev_calls": 1
+    }
+  ],
+  "limitations": [
+    "Synthetic state, not a Live bridge or mutation/readback benchmark.",
+    "No terminal-to-verified-Live latency or release acceptance is established.",
+    "Development examples may tune gates; frozen held-out cases must remain separate.",
+    "Confidence gates remain uncalibrated until separately justified by development results."
+  ]
+}

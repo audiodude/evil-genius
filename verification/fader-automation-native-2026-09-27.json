@@ -1,0 +1,8 @@
+{
+  "live_version": "12.4.6",
+  "eligible_tracks": 64,
+  "fixture": {"method": "Live-only Bass Track Volume automation lane breakpoint", "native_automation": "playing", "baseline_raw": 0.8500000238418579, "recording": false, "transport_playing": false},
+  "frozen_case": {"corpus": "examples/acceptance-independent.json", "id": "automation", "request": "Raise Bass's volume by 1 dB", "outcome": "rejected", "correct": true, "wrong_mutation": false, "elapsed_seconds": 2.928577166981995, "model": "jev-1.13.0", "native_reason": "Can't modify that, it's automated.", "observed_control_changes": []},
+  "supplemental_attempt": {"goal": "guard during active transport playback", "play_outcome_after_reconciliation": "unverified", "guard_not_run": true, "cleanup_stop": "applied", "unresolved_request_id": null},
+  "cleanup": {"live_fader_menu": "Delete Automation, ⌘Del", "action_status": 0, "final_automation": "none", "final_volume_raw": 0.8500000238418579, "playing": false, "recording": false, "unresolved_request_id": null}
+}

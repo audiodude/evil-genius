@@ -1,0 +1,51 @@
+{
+  "kind": "user-observed-native-restart",
+  "user_declaration": "no",
+  "gui_automated": false,
+  "before": {
+    "instance": "48fe2e75-5551-44e3-9a2d-f7ada96e07e1",
+    "session": "9231b599-e64f-4424-93a7-9625a5bc0a11",
+    "position": 9.888193319577248,
+    "recording": false,
+    "playing": false
+  },
+  "restart": {
+    "request_id": "d13d7061-feaf-4686-8851-cefc278fe8f2",
+    "outcome": "unverified",
+    "elapsed": 1.450485999986995,
+    "reason": "Song-position transition was not verified",
+    "playing": true,
+    "position": 2.0608010268501338,
+    "reconciled": false
+  },
+  "reconciliation": {
+    "outcome": "unverified",
+    "reason": "Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved",
+    "playing": true,
+    "position": 4.720801026850134,
+    "reconciled": true
+  },
+  "while_playing": {
+    "playing": true,
+    "position": 7.400801026850134,
+    "recording": false
+  },
+  "stop": {
+    "outcome": "applied",
+    "reason": "Stop playback without rewinding or stopping all clips",
+    "position": 16.33681009714492,
+    "playing": false
+  },
+  "final": {
+    "playing": false,
+    "position": 16.33681009714492,
+    "recording": false,
+    "unresolved": null
+  },
+  "user_visual_observation": {
+    "reported": "yes it went back to 1.1.1",
+    "confirms_visible_jump_to_song_beginning": true,
+    "not_an_automatic_execution_acknowledgement": true
+  },
+  "raw_differences": []
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "actual-CLI-real-Jev-restart-order-state-model",
+  "native_live": false,
+  "stdout": "evil-genius \u2014 help, tracks, status; quit exits. No GUI control.\nlive> applied: volume \u2014 Group / Bass [1b5c0d28-ddc7-4ac3-a239-22a3f27de807]: Set volume to -9.0 dB\n  Group / Bass [1b5c0d28-ddc7-4ac3-a239-22a3f27de807] volume: -12 dB \u2192 -9 dB\nlive> Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.\nlive> applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song playing: off \u2192 on\n  song song_time: 24 \u2192 0\nlive> Instance 69f87106-b37c-4ac6-b121-f88da948d154; Live 12.4.6; Python 3.12.13; session f842bbaa-ac2c-4ac7-ad0b-edf8ee5f51a3\nReady: True; playing: True; position: 0.03129791599349119; recording: False; tempo governed: False; transport governed: False\nRecording guard: no reported blocker\nNative sync evidence: tempo governed=None; transport governed=None\nUnresolved execution: none\nSync declaration: no; reconfirm required: False\n\nlive> applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song song_time: 0.723877 \u2192 0\nlive> applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off\nlive> applied: undo \u2014 song: Restore recorded raw values, overwriting any intervening manual edits\n  Group / Bass [1b5c0d28-ddc7-4ac3-a239-22a3f27de807] volume: -9 dB \u2192 -12 dB\nlive> ",
+  "stderr": "",
+  "exit_code": 0,
+  "native_calls": [
+    "continue_playing",
+    "stop_playing"
+  ],
+  "raw_controls_restored": true,
+  "final_playing": false,
+  "final_position": 0.7168672499974491
+}

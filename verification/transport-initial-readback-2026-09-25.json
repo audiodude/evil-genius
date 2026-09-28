@@ -1,0 +1,126 @@
+{
+  "kind": "direct-native-transport-initial-readback",
+  "user_declaration": "no",
+  "rows": [
+    {
+      "operation": "play",
+      "elapsed": 1.2991739580029389,
+      "before_position": 36.884897959183675,
+      "initial": {
+        "_type": "ExecutionResult",
+        "request_id": "6eadc0ba-e275-455e-b2d5-e5b8f260107b",
+        "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64",
+        "outcome": "unverified",
+        "reason": "Readback differs for playing",
+        "operation": "play",
+        "target": null,
+        "changes": [],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": false,
+        "observed_state": {
+          "playing": false,
+          "song_time": 36.884897959183675,
+          "recording": false,
+          "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64"
+        }
+      },
+      "reconciliation": {
+        "_type": "ExecutionResult",
+        "request_id": "6eadc0ba-e275-455e-b2d5-e5b8f260107b",
+        "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64",
+        "outcome": "applied",
+        "reason": "Resume playback at the current song position",
+        "operation": "play",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "playing",
+            "before": false,
+            "after": true,
+            "unit": "",
+            "before_raw": false,
+            "after_raw": true
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": true,
+        "observed_state": {
+          "playing": true,
+          "song_time": 39.65002267573696,
+          "recording": null,
+          "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64"
+        }
+      }
+    },
+    {
+      "operation": "stop",
+      "elapsed": 1.5101554169959854,
+      "before_position": 42.45002267573696,
+      "initial": {
+        "_type": "ExecutionResult",
+        "request_id": "dceadd86-894f-419d-aedf-8ed5e8f15ff6",
+        "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64",
+        "outcome": "unverified",
+        "reason": "Readback differs for playing",
+        "operation": "stop",
+        "target": null,
+        "changes": [],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": false,
+        "observed_state": {
+          "playing": true,
+          "song_time": 45.070022675736965,
+          "recording": null,
+          "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64"
+        }
+      },
+      "reconciliation": {
+        "_type": "ExecutionResult",
+        "request_id": "dceadd86-894f-419d-aedf-8ed5e8f15ff6",
+        "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64",
+        "outcome": "applied",
+        "reason": "Stop playback without rewinding or stopping all clips",
+        "operation": "stop",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "playing",
+            "before": true,
+            "after": false,
+            "unit": "",
+            "before_raw": true,
+            "after_raw": false
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": true,
+        "observed_state": {
+          "playing": false,
+          "song_time": 45.10476190476191,
+          "recording": false,
+          "session_id": "c6bf903b-ad3f-4845-b699-d81bec036f64"
+        }
+      }
+    }
+  ],
+  "final_playing": false,
+  "final_position": 45.10476190476191,
+  "raw_mismatches": [],
+  "unresolved": null
+}

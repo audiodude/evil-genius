@@ -1,0 +1,22 @@
+{
+  "kind": "post-timing-repair-real-Jev-CLI-delayed-publication",
+  "native_live": false,
+  "exit_code": 0,
+  "stdout": "evil-genius \u2014 help, tracks, status; quit exits. No GUI control.\nlive> Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.\nlive> applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song playing: off \u2192 on\n  song song_time: 24 \u2192 1.5\nlive> Instance 8e20415d-db11-4849-a559-637150cbd111; Live 12.4.6; Python 3.12.13; session 24a3b133-7dfa-4a7a-a2b5-3e4f7c6e0044\nReady: True; playing: True; position: 1.5; recording: False; tempo governed: False; transport governed: False\nRecording guard: no reported blocker\nNative sync evidence: tempo governed=None; transport governed=None\nUnresolved execution: none\nSync declaration: no; reconfirm required: False\n\nlive> applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off\nlive> ",
+  "rpc_operations": [
+    "EG_RPC confirm_disposable",
+    "EG_RPC snapshot",
+    "EG_RPC snapshot",
+    "EG_RPC declare_sync",
+    "EG_RPC execute",
+    "EG_RPC snapshot",
+    "EG_RPC snapshot",
+    "EG_RPC execute"
+  ],
+  "native_calls": [
+    "continue",
+    "stop"
+  ],
+  "final_playing": false,
+  "final_position": 1.5
+}

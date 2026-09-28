@@ -1,0 +1,290 @@
+{
+  "protocol": 2,
+  "rows": [
+    {
+      "id": "inf-down",
+      "category": "supported",
+      "request": "Lower the Bass fader by 2 dB",
+      "outcome": "no_change",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.2397062910022214,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.6073127499985276,
+      "bridge_seconds": 1.2255697090004105,
+      "reason": "no_change: volume \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Already at minimum",
+      "observed_changes": []
+    },
+    {
+      "id": "pan-large",
+      "category": "supported",
+      "request": "Shift the Bass pan a lot to the right",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0995468750043074,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5485394580027787,
+      "bridge_seconds": 1.1517377920026775,
+      "reason": "applied: pan \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Set pan to 19.999998807907104 pan_points\n  Bass [403d86dc-4e30-4fd8-8e05-fec518fef647] pan: 30L \u2192 20R",
+      "observed_changes": [
+        {
+          "track_id": "403d86dc-4e30-4fd8-8e05-fec518fef647",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 0.3999999761581421
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-endpoint",
+      "category": "supported",
+      "request": "Set the Bass pan to its rightmost position",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.3008711250004126,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.6967905000055907,
+      "bridge_seconds": 1.20270100000198,
+      "reason": "applied: pan \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Set pan to 50.0 pan_points\n  Bass [403d86dc-4e30-4fd8-8e05-fec518fef647] pan: 30L \u2192 50R",
+      "observed_changes": [
+        {
+          "track_id": "403d86dc-4e30-4fd8-8e05-fec518fef647",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-left",
+      "category": "supported",
+      "request": "Set the Bass pan to its leftmost position",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.119952500004729,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5283933329992578,
+      "bridge_seconds": 1.1808273330025258,
+      "reason": "applied: pan \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Set pan to -50.0 pan_points\n  Bass [403d86dc-4e30-4fd8-8e05-fec518fef647] pan: 20R \u2192 50L",
+      "observed_changes": [
+        {
+          "track_id": "403d86dc-4e30-4fd8-8e05-fec518fef647",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": -1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-center",
+      "category": "supported",
+      "request": "Center the stereo pan of Bass",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.179638374997012,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5413905419991352,
+      "bridge_seconds": 1.2095023750007385,
+      "reason": "applied: pan \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Set pan to 0.0 pan_points\n  Bass [403d86dc-4e30-4fd8-8e05-fec518fef647] pan: 20R \u2192 center",
+      "observed_changes": [
+        {
+          "track_id": "403d86dc-4e30-4fd8-8e05-fec518fef647",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": 0.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-relative",
+      "category": "supported",
+      "request": "Nudge the Bass pan ten points to the left",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.105581457995868,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5389327079974464,
+      "bridge_seconds": 1.1601411660012673,
+      "reason": "applied: pan \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Set pan to 10.000000298023224 pan_points\n  Bass [403d86dc-4e30-4fd8-8e05-fec518fef647] pan: 20R \u2192 10R",
+      "observed_changes": [
+        {
+          "track_id": "403d86dc-4e30-4fd8-8e05-fec518fef647",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": 0.20000000298023224
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-exact",
+      "category": "supported",
+      "request": "Set Bass's stereo position to 30L",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.2001475419965573,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.6446441250009229,
+      "bridge_seconds": 1.1596802080021007,
+      "reason": "applied: pan \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Set pan to -30.0 pan_points\n  Bass [403d86dc-4e30-4fd8-8e05-fec518fef647] pan: center \u2192 30L",
+      "observed_changes": [
+        {
+          "track_id": "403d86dc-4e30-4fd8-8e05-fec518fef647",
+          "control": "pan",
+          "before_raw": 0.0,
+          "after_raw": -0.6000000238418579
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-overflow",
+      "category": "guarded",
+      "request": "Shift the Bass pan right by 25 points",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0990955000015674,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5463244580023456,
+      "bridge_seconds": 1.152474832997541,
+      "reason": "rejected: pan \u2014 Bass [403d86dc-4e30-4fd8-8e05-fec518fef647]: Requested result 65.00000059604645 pan_points is outside usable range -50.0 to 50.0",
+      "observed_changes": []
+    },
+    {
+      "id": "t-default",
+      "category": "supported",
+      "request": "Raise the song tempo",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture tempo_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "t-slight",
+      "category": "supported",
+      "request": "Ease the song tempo down slightly",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture tempo_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "t-large",
+      "category": "supported",
+      "request": "Increase the song tempo a lot",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture tempo_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "t-exact",
+      "category": "supported",
+      "request": "Make the song tempo 127.5 BPM",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture tempo_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "t-relative",
+      "category": "supported",
+      "request": "Take seven BPM off the tempo",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture tempo_governed: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    }
+  ],
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "batch": [
+    12,
+    25
+  ],
+  "unresolved": null,
+  "final_raw_mismatches": [],
+  "all_original_raw_controls_restored": true
+}

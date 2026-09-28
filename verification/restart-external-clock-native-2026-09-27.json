@@ -1,0 +1,63 @@
+{
+  "kind": "running-bridge-external-clock-diagnosis",
+  "user_declaration": "no",
+  "initial": {
+    "position": 16.33681009714492,
+    "tempo": 120.0,
+    "playing": false,
+    "session": "c0a7ebd7-686c-49d1-9a60-87537619d8ed"
+  },
+  "execute": {
+    "elapsed": 1.319533625006443,
+    "outcome": "unverified",
+    "reason": "Song-position transition was not verified",
+    "position": 0.5324109719645433,
+    "playing": true,
+    "reconciled": false,
+    "receipt_bound": 2.639067250012886
+  },
+  "reconcile": {
+    "outcome": "unverified",
+    "reason": "Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved",
+    "position": 3.1324109719645437,
+    "reconciled": true
+  },
+  "independent": {
+    "position": 5.532410971964544,
+    "playing": true,
+    "recording": false,
+    "elapsed_since_execute_start": 3.8201574580161832
+  },
+  "rpc_timing": [
+    {
+      "operation": "execute",
+      "elapsed": 1.3194572079810314,
+      "relative_start": 6.816702079959214e-05,
+      "relative_end": 1.319525375001831
+    },
+    {
+      "operation": "reconcile",
+      "elapsed": 1.3018369170022197,
+      "relative_start": 1.3195440830022562,
+      "relative_end": 2.621381000004476
+    },
+    {
+      "operation": "snapshot",
+      "elapsed": 1.198751916992478,
+      "relative_start": 2.6213982500194106,
+      "relative_end": 3.8201501670118887
+    }
+  ],
+  "stop": {
+    "outcome": "applied",
+    "position": 10.869961992372707,
+    "playing": false
+  },
+  "final": {
+    "position": 10.869961992372707,
+    "playing": false,
+    "recording": false,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

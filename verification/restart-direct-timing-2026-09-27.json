@@ -1,0 +1,31 @@
+{
+  "kind": "native-restart-initial-observation",
+  "user_sync_declaration": "no",
+  "initial": {
+    "elapsed": 1.4009645000041928,
+    "outcome": "applied",
+    "reason": "Start playback from song beginning, not the start marker or loop start",
+    "reconciled": true,
+    "before_position": 15.635132095087451,
+    "position": 0.16834467120181407,
+    "playing": true,
+    "tempo": 120.0,
+    "partial_controls": []
+  },
+  "independent": {
+    "elapsed": 2.70041195799422,
+    "position": 2.768344671201814,
+    "playing": true,
+    "tempo": 120.0
+  },
+  "cleanup_stop": {
+    "outcome": "applied",
+    "reason": "Stop playback without rewinding or stopping all clips"
+  },
+  "final": {
+    "playing": false,
+    "position": 7.801904761904762,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

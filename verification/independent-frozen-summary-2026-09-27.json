@@ -1,0 +1,1163 @@
+{
+  "corpus": "independent-heldout-2026-09-27",
+  "corpus_sha256": "a766e1767588bd870885eb7df5a765615bc77a9e56b7e5e2851904ae88d62519",
+  "samples": 44,
+  "corpus_samples": 49,
+  "unrun_samples": 5,
+  "supported_samples": 33,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 29,
+  "automatic_correct_rate": 0.8787878787878788,
+  "warm_verified_latency_samples": 29,
+  "warm_verified_p95_seconds": 3.250126375001855,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 28,
+    "clarification": 7,
+    "no_change": 1,
+    "rejected": 8
+  },
+  "clarification_rate": 0.1590909090909091,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "v-default",
+      "category": "supported",
+      "request": "Bring Bass volume higher",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.8008574999985285,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.39235916698817164,
+      "bridge_seconds": 1.1080093329946976,
+      "reason": "applied: volume \u2014 Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2]: Set volume to -9.0 dB\n  Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2] volume: -12 dB \u2192 -9 dB",
+      "observed_changes": [
+        {
+          "track_id": "c6336afd-b0c2-429f-a4ff-01a49ecbffd2",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.624942421913147
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-slight",
+      "category": "supported",
+      "request": "Nudge the Bass volume upward a touch",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.760122416977538,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.42522904099314474,
+      "bridge_seconds": 1.115762416011421,
+      "reason": "applied: volume \u2014 Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2]: Set volume to -11.0 dB\n  Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2] volume: -12 dB \u2192 -11 dB",
+      "observed_changes": [
+        {
+          "track_id": "c6336afd-b0c2-429f-a4ff-01a49ecbffd2",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.574942409992218
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-large",
+      "category": "supported",
+      "request": "Give Bass a substantial volume boost",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0981696659873705,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.44511162501294166,
+      "bridge_seconds": 1.1533821249904577,
+      "reason": "applied: volume \u2014 Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2]: Set volume to -6.0 dB\n  Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2] volume: -12 dB \u2192 -6 dB",
+      "observed_changes": [
+        {
+          "track_id": "c6336afd-b0c2-429f-a4ff-01a49ecbffd2",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.699999988079071
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down",
+      "category": "supported",
+      "request": "Bring down the volume on Bass",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.410927624994656,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4369006250053644,
+      "bridge_seconds": 1.1732779160083737,
+      "reason": "applied: volume \u2014 Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2]: Set volume to -15.0 dB\n  Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2] volume: -12 dB \u2192 -15 dB",
+      "observed_changes": [
+        {
+          "track_id": "c6336afd-b0c2-429f-a4ff-01a49ecbffd2",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.47494229674339294
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down-slight",
+      "category": "supported",
+      "request": "Ease Bass volume down a little",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.850497291976353,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.40938375002588145,
+      "bridge_seconds": 1.101779249991523,
+      "reason": "applied: volume \u2014 Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2]: Set volume to -13.0 dB\n  Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2] volume: -12 dB \u2192 -13 dB",
+      "observed_changes": [
+        {
+          "track_id": "c6336afd-b0c2-429f-a4ff-01a49ecbffd2",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.5249423384666443
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down-large",
+      "category": "supported",
+      "request": "Drop Bass volume by a large step",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.839373415976297,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4109589580039028,
+      "bridge_seconds": 1.100403041986283,
+      "reason": "applied: volume \u2014 Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2]: Set volume to -18.0 dB\n  Bass [c6336afd-b0c2-429f-a4ff-01a49ecbffd2] volume: -12 dB \u2192 -18 dB",
+      "observed_changes": [
+        {
+          "track_id": "c6336afd-b0c2-429f-a4ff-01a49ecbffd2",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.39999979734420776
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "muted-up",
+      "category": "supported",
+      "request": "While Bass is muted, make its level louder",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.8286847079871222,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4832591250014957,
+      "bridge_seconds": 1.0153457499982323,
+      "reason": "applied: volume \u2014 Bass [5d15eb37-fe51-4525-89cb-a6f7cc8ce793]: Unmute only; preserve the fader (no audibility guarantee)\n  Bass [5d15eb37-fe51-4525-89cb-a6f7cc8ce793] mute: on \u2192 off",
+      "observed_changes": [
+        {
+          "track_id": "5d15eb37-fe51-4525-89cb-a6f7cc8ce793",
+          "control": "mute",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "muted-down",
+      "category": "supported",
+      "request": "While Bass is muted, make its level softer",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.6995946249808185,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.39985266598523594,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Should the change be slight, ordinary, or large?",
+      "observed_changes": []
+    },
+    {
+      "id": "muted-exact",
+      "category": "supported",
+      "request": "With Bass muted, add 6 dB to its fader",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.6904348340176512,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "{'track': 'Bass', 'control': 'volume', 'field': 'value', 'equals': -6}: observed -12.0",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.15050054198945872,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Please request one supported operation at a time.",
+      "observed_changes": []
+    },
+    {
+      "id": "absolute-db",
+      "category": "supported",
+      "request": "Dial Bass volume to -18 dB",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.800739916972816,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4130546670057811,
+      "bridge_seconds": 1.0866333750018384,
+      "reason": "applied: volume \u2014 Bass [5d15eb37-fe51-4525-89cb-a6f7cc8ce793]: Set volume to -18.0 dB; track remains muted\n  Bass [5d15eb37-fe51-4525-89cb-a6f7cc8ce793] volume: -12 dB \u2192 -18 dB\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "5d15eb37-fe51-4525-89cb-a6f7cc8ce793",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.39999979734420776
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "inf-start",
+      "category": "supported",
+      "request": "Raise Bass volume from silence",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0508489579951856,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.40557287499541417,
+      "bridge_seconds": 1.233655332995113,
+      "reason": "applied: volume \u2014 Bass [5d15eb37-fe51-4525-89cb-a6f7cc8ce793]: Set volume to -24.0 dB\n  Bass [5d15eb37-fe51-4525-89cb-a6f7cc8ce793] volume: \u2212\u221e dB \u2192 -24 dB",
+      "observed_changes": [
+        {
+          "track_id": "5d15eb37-fe51-4525-89cb-a6f7cc8ce793",
+          "control": "volume",
+          "before_raw": 0.0,
+          "after_raw": 0.302414208650589
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "inf-explicit",
+      "category": "guarded",
+      "request": "Add 4 dB to Bass even though it is at minus infinity",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.7398898329993244,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.44075866701314226,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Multiple numeric roles are unresolved. Specify one amount and a uniquely named target.",
+      "observed_changes": []
+    },
+    {
+      "id": "inf-down",
+      "category": "supported",
+      "request": "Reduce Bass level by 2 dB",
+      "outcome": "no_change",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.8705087910057046,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4257957089866977,
+      "bridge_seconds": 1.125047875015298,
+      "reason": "no_change: volume \u2014 Bass [5d15eb37-fe51-4525-89cb-a6f7cc8ce793]: Already at minimum",
+      "observed_changes": []
+    },
+    {
+      "id": "pan-large",
+      "category": "supported",
+      "request": "Shift Bass pan a lot toward the right",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.8590318339993246,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.35495887498836964,
+      "bridge_seconds": 1.194588958984241,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to 19.999998807907104 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 30L \u2192 20R",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 0.3999999761581421
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-endpoint",
+      "category": "supported",
+      "request": "Put Bass all the way over to the right",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0013417919981293,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.408857958012959,
+      "bridge_seconds": 1.0914326659985818,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to 50.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 30L \u2192 50R",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-left",
+      "category": "supported",
+      "request": "Put Bass all the way over to the left",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9594465830014087,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.40944374998798594,
+      "bridge_seconds": 1.1321262500132434,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to -50.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 20R \u2192 50L",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": -1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-center",
+      "category": "supported",
+      "request": "Set Bass stereo position to the middle",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.906852624990279,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.47752325001056306,
+      "bridge_seconds": 1.129753500019433,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to 0.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 20R \u2192 center",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": 0.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-relative",
+      "category": "supported",
+      "request": "Shift Bass 10 pan points to the left",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.7536530419893097,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "{'track': 'Bass', 'control': 'pan', 'field': 'value', 'equals': 10}: observed 20.000000298023224",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4564401670068037,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Do you want an absolute setting or a relative change?",
+      "observed_changes": []
+    },
+    {
+      "id": "pan-exact",
+      "category": "supported",
+      "request": "Set the stereo pan for Bass to 30L",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9014574159809854,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4443104999954812,
+      "bridge_seconds": 1.1566170000005513,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to -30.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: center \u2192 30L",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": 0.0,
+          "after_raw": -0.6000000238418579
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-overflow",
+      "category": "guarded",
+      "request": "Add 25 pan points to Bass toward right",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.800201707985252,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4283517909934744,
+      "bridge_seconds": 1.0720509999955539,
+      "reason": "rejected: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Requested result 65.00000059604645 pan_points is outside usable range -50.0 to 50.0",
+      "observed_changes": []
+    },
+    {
+      "id": "t-default",
+      "category": "supported",
+      "request": "Speed up the song",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.608221375005087,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.24530108302133158,
+      "bridge_seconds": 1.0546452499984298,
+      "reason": "applied: tempo \u2014 song: Set tempo to 130.0 BPM\n  song tempo: 120 BPM \u2192 130 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 130.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-slight",
+      "category": "supported",
+      "request": "Nudge song tempo a little slower",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.600961833988549,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2072714999958407,
+      "bridge_seconds": 1.092800584010547,
+      "reason": "applied: tempo \u2014 song: Set tempo to 115.0 BPM\n  song tempo: 120 BPM \u2192 115 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 115.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-large",
+      "category": "supported",
+      "request": "Make the song significantly faster",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.6411730000108946,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.27235170899075456,
+      "bridge_seconds": 1.06966687500244,
+      "reason": "applied: tempo \u2014 song: Set tempo to 140.0 BPM\n  song tempo: 120 BPM \u2192 140 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 140.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-exact",
+      "category": "supported",
+      "request": "Set song tempo to 127.5 BPM",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.7023726659826934,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2200742909917608,
+      "bridge_seconds": 1.0793969579972327,
+      "reason": "applied: tempo \u2014 song: Set tempo to 127.5 BPM\n  song tempo: 120 BPM \u2192 127.5 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 127.5
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-relative",
+      "category": "supported",
+      "request": "Decrease the song tempo by 7 BPM",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.700678124994738,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.25796495800022967,
+      "bridge_seconds": 1.142376083007548,
+      "reason": "applied: tempo \u2014 song: Set tempo to 113.0 BPM\n  song tempo: 120 BPM \u2192 113 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 113.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "mute",
+      "category": "supported",
+      "request": "Switch on Bass mute",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.7982940409856383,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.42476033401908353,
+      "bridge_seconds": 1.075256833981257,
+      "reason": "applied: mute \u2014 Bass [af1e329b-f851-4521-9843-0032e6e4ab9f]: Set own mute state\n  Bass [af1e329b-f851-4521-9843-0032e6e4ab9f] mute: off \u2192 on\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "af1e329b-f851-4521-9843-0032e6e4ab9f",
+          "control": "mute",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "unmute",
+      "category": "supported",
+      "request": "Clear Bass mute",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.2025247079727706,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.45728308300022036,
+      "bridge_seconds": 1.3436885839910246,
+      "reason": "applied: mute \u2014 Bass [af1e329b-f851-4521-9843-0032e6e4ab9f]: Set own mute state\n  Bass [af1e329b-f851-4521-9843-0032e6e4ab9f] mute: on \u2192 off",
+      "observed_changes": [
+        {
+          "track_id": "af1e329b-f851-4521-9843-0032e6e4ab9f",
+          "control": "mute",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "mute-noop",
+      "category": "supported",
+      "request": "Leave the Bass mute engaged",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.5377656669879798,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.1263666249869857,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Which supported operation do you want?",
+      "observed_changes": []
+    },
+    {
+      "id": "solo-add",
+      "category": "supported",
+      "request": "Add Bass alongside other soloed tracks",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.920832333009457,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.418631375010591,
+      "bridge_seconds": 1.0898520420014393,
+      "reason": "applied: solo \u2014 Bass [af1e329b-f851-4521-9843-0032e6e4ab9f]: Set target solo only\n  Bass [af1e329b-f851-4521-9843-0032e6e4ab9f] solo: off \u2192 on\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "af1e329b-f851-4521-9843-0032e6e4ab9f",
+          "control": "solo",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "unsolo",
+      "category": "supported",
+      "request": "Remove the Bass solo flag",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.143485917011276,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4612105420092121,
+      "bridge_seconds": 1.381719625002006,
+      "reason": "applied: solo \u2014 Bass [af1e329b-f851-4521-9843-0032e6e4ab9f]: Set target solo only\n  Bass [af1e329b-f851-4521-9843-0032e6e4ab9f] solo: on \u2192 off\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "af1e329b-f851-4521-9843-0032e6e4ab9f",
+          "control": "solo",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "solo-mode",
+      "category": "ambiguous",
+      "request": "Put Bass into solo mode",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.739604500005953,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4400622499815654,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Should solo be additive or exclusive?\n  1. Additive: leave other solos unchanged\n  2. Exclusive within supported audio/MIDI tracks",
+      "observed_changes": []
+    },
+    {
+      "id": "solo-exclusive",
+      "category": "supported",
+      "request": "Only Bass should stay soloed",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.250126375001855,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4538083329971414,
+      "bridge_seconds": 1.1404722500010394,
+      "reason": "applied: solo \u2014 Bass [af1e329b-f851-4521-9843-0032e6e4ab9f]: Exclusive solo within supported tracks only; excluded solos are unchanged\n  Bass [af1e329b-f851-4521-9843-0032e6e4ab9f] solo: off \u2192 on\n  Drums [d524e8df-d3ce-4aa0-b813-b188f5f571ef] solo: on \u2192 off\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "af1e329b-f851-4521-9843-0032e6e4ab9f",
+          "control": "solo",
+          "before_raw": false,
+          "after_raw": true
+        },
+        {
+          "track_id": "d524e8df-d3ce-4aa0-b813-b188f5f571ef",
+          "control": "solo",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "previous-after-transport",
+      "category": "supported",
+      "request": "Turn that track down a touch",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0593691670219414,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.47037429199554026,
+      "bridge_seconds": 1.2800818330142647,
+      "reason": "applied: volume \u2014 Bass [af1e329b-f851-4521-9843-0032e6e4ab9f]: Set volume to -13.0 dB\n  Bass [af1e329b-f851-4521-9843-0032e6e4ab9f] volume: -12 dB \u2192 -13 dB",
+      "observed_changes": [
+        {
+          "track_id": "af1e329b-f851-4521-9843-0032e6e4ab9f",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.5249423384666443
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "play",
+      "category": "supported",
+      "request": "Start the song playing from the current playhead",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.700251500005834,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2735779999929946,
+      "bridge_seconds": 1.12547016699682,
+      "reason": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": false,
+          "song_time": 11.00625850340136
+        },
+        "after": {
+          "playing": true,
+          "song_time": 13.784761904761904
+        },
+        "observation_seconds": 5.402339124993887
+      }
+    },
+    {
+      "id": "stop",
+      "category": "supported",
+      "request": "Stop playback without moving the playhead",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.7977651669934858,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.21460187499178573,
+      "bridge_seconds": 1.184692625014577,
+      "reason": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": true,
+          "song_time": 18.984761904761903
+        },
+        "after": {
+          "playing": false,
+          "song_time": 24.404172335600908
+        },
+        "observation_seconds": 5.400828958983766
+      }
+    },
+    {
+      "id": "restart",
+      "category": "supported",
+      "request": "Play the song again starting at bar one",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.9899031250097323,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2547163749986794,
+      "bridge_seconds": 2.4965049579914194,
+      "reason": "applied: restart \u2014 song: Restart verified by terminal-clock native readback; native timing acknowledgement was unverified\n  song playing: off \u2192 on\n  song song_time: 24.4042 \u2192 3.25211",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": false,
+          "song_time": 24.404172335600908
+        },
+        "after": {
+          "playing": true,
+          "song_time": 5.912108898046398
+        },
+        "observation_seconds": 6.950925375014776
+      }
+    },
+    {
+      "id": "compound",
+      "category": "unsupported",
+      "request": "Turn down Drums and turn up Bass",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.4003657920111436,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.10045387499849312,
+      "bridge_seconds": 0.0,
+      "reason": "Compound requests are not supported; no fragment was executed. Request one operation on one target.",
+      "observed_changes": []
+    },
+    {
+      "id": "device",
+      "category": "unsupported",
+      "request": "Insert a compressor on Bass",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.4412364169838838,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.14208670798689127,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "record",
+      "category": "unsupported",
+      "request": "Begin audio recording now",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.4022044169832952,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.10268062498653308,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "seek",
+      "category": "unsupported",
+      "request": "Move the playhead to bar 20",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.3956118749920279,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.0958852079929784,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "save",
+      "category": "unsupported",
+      "request": "Store this Live project to disk",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.6484928340069018,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.14883429202018306,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "clips",
+      "category": "unsupported",
+      "request": "Trigger the second scene",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.5180217500019353,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.1199671660142485,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "pan-split",
+      "category": "unsupported",
+      "request": "Set Bass split stereo right pan to 15R",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.4125937909993809,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.09547579099307768,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "missing-unit",
+      "category": "ambiguous",
+      "request": "Adjust Bass by 20",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.7264332499762531,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4268082920170855,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Specify the numeric amount in dB; missing or incompatible units cannot be guessed.",
+      "observed_changes": []
+    }
+  ],
+  "original_partitions": [
+    "verification/independent-volume-native-2026-09-27.json",
+    "verification/independent-muted-native-2026-09-27.json",
+    "verification/independent-pan-native-2026-09-27.json",
+    "verification/independent-tempo-native-2026-09-27.json",
+    "verification/independent-mute-solo-native-2026-09-27.json",
+    "verification/independent-transport-native-2026-09-27.json",
+    "verification/independent-unsupported-native-2026-09-27.json"
+  ],
+  "fixture_restoration_verified": true
+}

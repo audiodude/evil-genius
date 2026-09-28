@@ -1,0 +1,179 @@
+{
+  "corpus": "release-heldout-2026-09-27",
+  "corpus_sha256": "7ababe02ce9b63b0191362e5dbbea4630d0b52d86f44205726b51b77e3f530a5",
+  "samples": 5,
+  "corpus_samples": 49,
+  "unrun_samples": 44,
+  "supported_samples": 5,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 4,
+  "automatic_correct_rate": 0.12121212121212122,
+  "warm_verified_latency_samples": 4,
+  "warm_verified_p95_seconds": 2.7997116670012474,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 4,
+    "clarification": 1
+  },
+  "clarification_rate": 0.2,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "t-default",
+      "category": "supported",
+      "request": "Turn the tempo up",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.698235832998762,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.23048529200605117,
+      "bridge_seconds": 1.1688866250042338,
+      "reason": "applied: tempo \u2014 song: Set tempo to 130.0 BPM\n  song tempo: 120 BPM \u2192 130 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 130.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-slight",
+      "category": "supported",
+      "request": "Slow the BPM just a bit",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.597912915982306,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2194262919947505,
+      "bridge_seconds": 1.0788843340124004,
+      "reason": "applied: tempo \u2014 song: Set tempo to 115.0 BPM\n  song tempo: 120 BPM \u2192 115 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 115.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-large",
+      "category": "supported",
+      "request": "Give the tempo a big upward push",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.7997116670012474,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.30591049999929965,
+      "bridge_seconds": 1.094298667012481,
+      "reason": "applied: tempo \u2014 song: Set tempo to 140.0 BPM\n  song tempo: 120 BPM \u2192 140 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 140.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-exact",
+      "category": "supported",
+      "request": "Set BPM to 127.5",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.5274229169881437,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "{'track': None, 'control': 'tempo', 'field': 'value', 'equals': 127.5}: observed 120.0",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2274352920067031,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Specify the numeric amount in BPM; missing or incompatible units cannot be guessed.",
+      "observed_changes": []
+    },
+    {
+      "id": "t-relative",
+      "category": "supported",
+      "request": "Bring the tempo down seven BPM",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.61000483398675,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.22420054199756123,
+      "bridge_seconds": 1.0861509169917554,
+      "reason": "applied: tempo \u2014 song: Set tempo to 113.0 BPM\n  song tempo: 120 BPM \u2192 113 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 113.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 14.359365200771451,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "post-development-repair fresh frozen prompts; fixture oracles reused; no tuning after freeze"
+}

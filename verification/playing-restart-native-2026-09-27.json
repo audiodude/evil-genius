@@ -1,0 +1,47 @@
+{
+  "kind": "native-playing-restart-setter-readback",
+  "sync_declaration": "no",
+  "play": {
+    "outcome": "applied",
+    "reason": "Resume playback at the current song position",
+    "elapsed": 1.3089515000028769,
+    "playing": true,
+    "position": 15.84823867105117
+  },
+  "before_restart": {
+    "playing": true,
+    "recording": false,
+    "position": 18.48823867105117
+  },
+  "playing_restart": {
+    "outcome": "unverified",
+    "reason": "Song-position seek had no immediate native readback",
+    "elapsed": 1.3990931670123246,
+    "playing": true,
+    "position": 0.17029478458049888,
+    "reconcile": {
+      "outcome": "unverified",
+      "reason": "Song-position seek had no immediate native readback; current partial state reconciled, no replay; previous undo slot preserved",
+      "position": 2.790294784580499
+    }
+  },
+  "after_restart": {
+    "playing": true,
+    "position": 5.390294784580499,
+    "recording": false
+  },
+  "cleanup_stop": {
+    "outcome": "applied",
+    "reason": "Stop playback without rewinding or stopping all clips",
+    "elapsed": 1.3986579589982284,
+    "playing": false,
+    "position": 10.419954648526078
+  },
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 10.419954648526078,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

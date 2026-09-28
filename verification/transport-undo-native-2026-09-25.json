@@ -1,0 +1,80 @@
+{
+  "kind": "supplemental-native-transport-preserved-undo",
+  "user_declaration": "no",
+  "rows": [
+    {
+      "request": "Set the tempo to 125 BPM",
+      "outcome": "applied",
+      "text": "applied: tempo \u2014 song: Set tempo to 125.0 BPM\n  song tempo: 120 BPM \u2192 125 BPM",
+      "elapsed": 2.955171290996077,
+      "undo_request_id": "6f7758d1-001c-4921-b4de-cfbd08b0389e"
+    },
+    {
+      "request": "Resume playback",
+      "outcome": "no_change",
+      "text": "no_change: play \u2014 song: Already playing",
+      "elapsed": 2.8107515000010608,
+      "undo_request_id": "6f7758d1-001c-4921-b4de-cfbd08b0389e"
+    },
+    {
+      "request": "Set the tempo to 130 BPM",
+      "outcome": "rejected",
+      "text": "rejected: tempo \u2014 song: Can't modify mixer or tempo while recording is active or unknown",
+      "elapsed": 2.999012375003076,
+      "undo_request_id": "6f7758d1-001c-4921-b4de-cfbd08b0389e"
+    },
+    {
+      "request": "Stop playback",
+      "outcome": "applied",
+      "text": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+      "elapsed": 3.030961083000875,
+      "undo_request_id": "6f7758d1-001c-4921-b4de-cfbd08b0389e"
+    },
+    {
+      "request": "undo",
+      "outcome": "applied",
+      "text": "applied: undo \u2014 song: Restore recorded raw values, overwriting any intervening manual edits\n  song tempo: 125 BPM \u2192 120 BPM",
+      "elapsed": 2.8202317079994828,
+      "undo_request_id": null
+    }
+  ],
+  "acceptance_play": {
+    "id": "play",
+    "category": "supported",
+    "request": "Continue the song from its current position",
+    "outcome": "applied",
+    "correct": true,
+    "wrong_mutation": false,
+    "elapsed": 2.9502675409967196,
+    "model": "jev-1.13.0",
+    "failures": [],
+    "live_version": "12.4.6",
+    "track_count": 64,
+    "sync_declaration": "no",
+    "interpretation_seconds": 0.2833104590026778,
+    "bridge_seconds": 1.2559980420046486,
+    "reason": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+    "observed_changes": [],
+    "observed_transport": {
+      "before": {
+        "playing": false,
+        "song_time": 79.90857132450883
+      },
+      "after": {
+        "playing": true,
+        "song_time": 83.04287782488676
+      },
+      "observation_seconds": 5.760248250000586
+    }
+  },
+  "final": {
+    "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+    "session_id": "9831fdd7-7f76-4733-b138-2411c3ae99be",
+    "playing": false,
+    "position": 104.21998477877942,
+    "recording": false,
+    "tempo": 120.0,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

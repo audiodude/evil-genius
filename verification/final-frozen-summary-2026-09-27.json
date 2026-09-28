@@ -1,0 +1,37 @@
+{
+  "classification": "First evaluation of fresh frozen primary requests; fixture oracles reused, no prompt/gate/engine changes during evaluation",
+  "corpus": "held-out-native-final-2026-09-27",
+  "corpus_sha256": "de86a9027d569c7a2284abd24af13acc22260b7753801f6fb16609b9238ab0bd",
+  "case_reports": [
+    "verification/final-frozen-volume-native-2026-09-27.json",
+    "verification/final-frozen-muted-native-2026-09-27.json",
+    "verification/final-frozen-pan-native-2026-09-27.json",
+    "verification/final-frozen-tempo-native-2026-09-27.json",
+    "verification/final-frozen-mute-solo-native-2026-09-27.json",
+    "verification/final-frozen-transport-native-2026-09-27.json",
+    "verification/final-frozen-unsupported-native-2026-09-27.json"
+  ],
+  "observed_cases": 44,
+  "supported_cases": 33,
+  "supported_automatic_correct": 30,
+  "supported_automatic_correct_rate": 0.9090909090909091,
+  "warm_verified_p95_seconds": 3.9317957080202177,
+  "warm_verified_latency_samples": 30,
+  "wrong_mutations": 0,
+  "all_partitions_raw_restored": true,
+  "failed_case_ids": [
+    "muted-down",
+    "pan-exact",
+    "pan-overflow",
+    "solo-add"
+  ],
+  "unexercised_native_guard_cases": [
+    "automation",
+    "activator-automation",
+    "recording",
+    "tempo-governed",
+    "transport-governed"
+  ],
+  "release_pass": false,
+  "blocked": "Desktop locked; three native GUI guard fixtures unavailable. Two native-positive synchronization fixtures not permitted under user No-sync constraint."
+}

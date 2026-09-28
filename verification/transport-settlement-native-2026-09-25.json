@@ -1,0 +1,300 @@
+{
+  "kind": "native-next-callback-verification",
+  "user_declaration": "no",
+  "rows": [
+    {
+      "text": "Resume playback",
+      "outcome": "clarification",
+      "response": "Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.",
+      "elapsed": 1.9061215000037919,
+      "interpretation_seconds": 0.40149420899979305,
+      "bridge_seconds": 0.0,
+      "result": null,
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.5045802919994458,
+          "outcome": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "text": "No",
+      "outcome": "applied",
+      "response": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+      "elapsed": 4.199194624998199,
+      "interpretation_seconds": 0.0,
+      "bridge_seconds": 1.5985723750054603,
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "be473b6b-4efe-4e44-b4af-8fd7f6ab7d8b",
+        "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+        "outcome": "applied",
+        "reason": "Resume playback at the current song position",
+        "operation": "play",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "playing",
+            "before": false,
+            "after": true,
+            "unit": "",
+            "before_raw": false,
+            "after_raw": true
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "snapshot": {
+          "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+          "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+          "playing": true,
+          "position": 45.27655328798186,
+          "recording": null,
+          "recording_reason": "Automation recording is enabled; active writing is unobservable",
+          "sync": "no",
+          "unresolved": null,
+          "eligible": 64
+        },
+        "needs_absolute": false,
+        "reconciled": true
+      },
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.1984858750001877,
+          "outcome": null,
+          "reason": null
+        },
+        {
+          "operation": "declare_sync",
+          "elapsed": 1.4018517500007874,
+          "outcome": null,
+          "reason": null
+        },
+        {
+          "operation": "execute",
+          "elapsed": 1.598534083001141,
+          "outcome": "applied",
+          "reason": "Resume playback at the current song position"
+        }
+      ]
+    },
+    {
+      "text": "Stop playback",
+      "outcome": "applied",
+      "response": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+      "elapsed": 3.1982357909946586,
+      "interpretation_seconds": 0.40621945900056744,
+      "bridge_seconds": 1.2939052500005346,
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "df37cdf9-9fc8-49a8-af34-d9211ac2312a",
+        "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+        "outcome": "applied",
+        "reason": "Stop playback without rewinding or stopping all clips",
+        "operation": "stop",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "playing",
+            "before": true,
+            "after": false,
+            "unit": "",
+            "before_raw": true,
+            "after_raw": false
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "snapshot": {
+          "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+          "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+          "playing": false,
+          "position": 57.30975056689343,
+          "recording": false,
+          "recording_reason": "",
+          "sync": "no",
+          "unresolved": null,
+          "eligible": 64
+        },
+        "needs_absolute": false,
+        "reconciled": true
+      },
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.4979431250030757,
+          "outcome": null,
+          "reason": null
+        },
+        {
+          "operation": "execute",
+          "elapsed": 1.2938777090021176,
+          "outcome": "applied",
+          "reason": "Stop playback without rewinding or stopping all clips"
+        }
+      ]
+    },
+    {
+      "text": "Resume playback",
+      "outcome": "applied",
+      "response": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+      "elapsed": 2.8980743329957477,
+      "interpretation_seconds": 0.32281691700336523,
+      "bridge_seconds": 1.1773397919969284,
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "e3261ec9-4deb-47ee-9904-7e0e02073dd8",
+        "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+        "outcome": "applied",
+        "reason": "Resume playback at the current song position",
+        "operation": "play",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "playing",
+            "before": false,
+            "after": true,
+            "unit": "",
+            "before_raw": false,
+            "after_raw": true
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "snapshot": {
+          "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+          "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+          "playing": true,
+          "position": 57.477641723356015,
+          "recording": null,
+          "recording_reason": "Automation recording is enabled; active writing is unobservable",
+          "sync": "no",
+          "unresolved": null,
+          "eligible": 64
+        },
+        "needs_absolute": false,
+        "reconciled": true
+      },
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.3978134589997353,
+          "outcome": null,
+          "reason": null
+        },
+        {
+          "operation": "execute",
+          "elapsed": 1.1773050839983625,
+          "outcome": "applied",
+          "reason": "Resume playback at the current song position"
+        }
+      ]
+    },
+    {
+      "text": "Stop playback",
+      "outcome": "applied",
+      "response": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+      "elapsed": 3.0973956670059124,
+      "interpretation_seconds": 0.3293561660029809,
+      "bridge_seconds": 1.369215709004493,
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "f0718734-f38c-4061-bb91-fb1c80725a7d",
+        "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+        "outcome": "applied",
+        "reason": "Stop playback without rewinding or stopping all clips",
+        "operation": "stop",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "playing",
+            "before": true,
+            "after": false,
+            "unit": "",
+            "before_raw": true,
+            "after_raw": false
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "snapshot": {
+          "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+          "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+          "playing": false,
+          "position": 63.51238095238096,
+          "recording": false,
+          "recording_reason": "",
+          "sync": "no",
+          "unresolved": null,
+          "eligible": 64
+        },
+        "needs_absolute": false,
+        "reconciled": true
+      },
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.3987108749934123,
+          "outcome": null,
+          "reason": null
+        },
+        {
+          "operation": "execute",
+          "elapsed": 1.3691873329953523,
+          "outcome": "applied",
+          "reason": "Stop playback without rewinding or stopping all clips"
+        }
+      ]
+    }
+  ],
+  "initial": {
+    "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+    "session_id": "0bebd2fc-ea04-4f8b-b931-9fdb043257a4",
+    "playing": false,
+    "position": 45.10476190476191,
+    "recording": false,
+    "recording_reason": "",
+    "sync": null,
+    "unresolved": null,
+    "eligible": 64
+  },
+  "playing": {
+    "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+    "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+    "playing": true,
+    "position": 48.27655328798186,
+    "recording": null,
+    "recording_reason": "Automation recording is enabled; active writing is unobservable",
+    "sync": "no",
+    "unresolved": null,
+    "eligible": 64
+  },
+  "status": "Instance 28ec9a80-d9c0-4065-b763-fff62f5d14f4; Live 12.4.6; Python 3.11.6; session 34edd499-14bb-4f58-8b38-94b8506aff61\nReady: True; playing: True; position: 51.076553287981866; recording: None; tempo governed: False; transport governed: False\nRecording guard: Automation recording is enabled; active writing is unobservable\nNative sync evidence: tempo governed=None; transport governed=None\nUnresolved execution: none\nSync declaration: no; reconfirm required: False\n",
+  "final": {
+    "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+    "session_id": "34edd499-14bb-4f58-8b38-94b8506aff61",
+    "playing": false,
+    "position": 63.51238095238096,
+    "recording": false,
+    "recording_reason": "",
+    "sync": "no",
+    "unresolved": null,
+    "eligible": 64
+  },
+  "raw_differences": []
+}

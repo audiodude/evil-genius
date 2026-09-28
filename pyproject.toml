@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "evil-genius"
+version = "0.1.0"
+description = "Typed, verified Jev-to-Live interaction engine"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+evil-genius = "evil_genius.terminal:main"
+evil-genius-install = "evil_genius.install:main"
+evil-genius-evaluate = "evil_genius.evaluate:main"
+evil-genius-acceptance = "evil_genius.acceptance:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<9", "ruff>=0.12,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["evil_genius"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"remote_script/evil_genius" = "remote_script/evil_genius"
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

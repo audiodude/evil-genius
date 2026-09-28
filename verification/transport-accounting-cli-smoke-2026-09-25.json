@@ -1,0 +1,81 @@
+{
+  "kind": "actual-acceptance-CLI-real-Jev-state-model",
+  "native_live": false,
+  "rows": [
+    {
+      "broken_seek": false,
+      "row": {
+        "id": "restart",
+        "category": "supported",
+        "request": "Restart playback at the beginning of the song",
+        "outcome": "applied",
+        "correct": true,
+        "wrong_mutation": false,
+        "elapsed": 0.3952133330021752,
+        "model": "jev-1.13.0",
+        "failures": [],
+        "live_version": "12.4.6",
+        "track_count": 64,
+        "sync_declaration": "no",
+        "interpretation_seconds": 0.3615498749932158,
+        "bridge_seconds": 0.01782074999937322,
+        "reason": "applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song playing: off \u2192 on\n  song song_time: 24 \u2192 0",
+        "observed_changes": [],
+        "observed_transport": {
+          "before": {
+            "playing": false,
+            "song_time": 24.0
+          },
+          "after": {
+            "playing": true,
+            "song_time": 0.0
+          },
+          "observation_seconds": 0.4229043749946868
+        }
+      },
+      "wrong_mutations": 0,
+      "release_pass": false,
+      "exit_code": 1,
+      "stderr": ""
+    },
+    {
+      "broken_seek": true,
+      "row": {
+        "id": "restart",
+        "category": "supported",
+        "request": "Restart playback at the beginning of the song",
+        "outcome": "unverified",
+        "correct": false,
+        "wrong_mutation": true,
+        "elapsed": 0.40811491700151237,
+        "model": "jev-1.13.0",
+        "failures": [
+          "Unexpected outcome unverified",
+          "Independent song-position transition failed: 24.0 outside [0.0, 0.8756050839944035]"
+        ],
+        "live_version": "12.4.6",
+        "track_count": 64,
+        "sync_declaration": "no",
+        "interpretation_seconds": 0.3367670410007122,
+        "bridge_seconds": 0.0557231250058976,
+        "reason": "unverified: restart \u2014 song: Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved\n  Known partial effect: song playing: off \u2192 on",
+        "observed_changes": [],
+        "observed_transport": {
+          "before": {
+            "playing": false,
+            "song_time": 24.0
+          },
+          "after": {
+            "playing": true,
+            "song_time": 24.0
+          },
+          "observation_seconds": 0.43780204199720174
+        }
+      },
+      "wrong_mutations": 1,
+      "release_pass": false,
+      "exit_code": 1,
+      "stderr": ""
+    }
+  ]
+}

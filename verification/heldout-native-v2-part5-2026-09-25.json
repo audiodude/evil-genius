@@ -1,0 +1,122 @@
+{
+  "protocol": 2,
+  "rows": [
+    {
+      "id": "pan-split",
+      "category": "unsupported",
+      "request": "Move only Bass's left split-pan channel to 20L",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.541625291996752,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.14114320799853886,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    },
+    {
+      "id": "missing-unit",
+      "category": "ambiguous",
+      "request": "Put Bass at twenty",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.008864082999935,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.566639832999499,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Specify the numeric amount in dB; missing or incompatible units cannot be guessed.",
+      "observed_changes": []
+    },
+    {
+      "id": "automation",
+      "category": "guarded",
+      "request": "Increase the Bass fader by 1 dB",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "{'track': 'Bass', 'control': 'volume', 'field': 'automation', 'equals': 'playing'}: observed 'none'"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "activator-automation",
+      "category": "guarded",
+      "request": "Make the Bass track louder",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "{'track': 'Bass', 'control': 'mute', 'field': 'automation', 'equals': 'overridden'}: observed 'none'"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "recording",
+      "category": "guarded",
+      "request": "Set the Bass fader to -6 dB",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture recording: expected True, observed False"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "tempo-governed",
+      "category": "guarded",
+      "request": "Raise the tempo by five BPM",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture tempo_governed: expected True, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    },
+    {
+      "id": "transport-governed",
+      "category": "guarded",
+      "request": "Stop the song transport",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture transport_governed: expected True, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64
+    }
+  ],
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "batch": [
+    42,
+    49
+  ],
+  "unresolved": null,
+  "final_raw_mismatches": [],
+  "all_original_raw_controls_restored": true
+}

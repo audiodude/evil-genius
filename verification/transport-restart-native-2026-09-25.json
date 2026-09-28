@@ -1,0 +1,120 @@
+{
+  "kind": "supplemental-native-stopped-transport-cases",
+  "user_declaration": "no",
+  "rows": [
+    {
+      "id": "stop",
+      "category": "supported",
+      "request": "Stop the transport without rewinding",
+      "outcome": "no_change",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.812400000002526,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.30116720900696237,
+      "bridge_seconds": 1.311254292006197,
+      "reason": "no_change: stop \u2014 song: Already stopped",
+      "observed_changes": [],
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.3864438329983386,
+          "outcome": null
+        },
+        {
+          "operation": "snapshot",
+          "elapsed": 1.1998658750017057,
+          "outcome": null
+        },
+        {
+          "operation": "execute",
+          "elapsed": 1.3112011249977513,
+          "outcome": "no_change",
+          "action": "stop",
+          "reason": "Already stopped",
+          "reconciled": false,
+          "playing": false,
+          "position": 63.51238095238096
+        },
+        {
+          "operation": "snapshot",
+          "elapsed": 1.4979438749942346,
+          "outcome": null
+        }
+      ]
+    },
+    {
+      "id": "restart",
+      "category": "supported",
+      "request": "Restart playback at the beginning of the song",
+      "outcome": "unverified",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 4.420142457995098,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome unverified"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.3800333750041318,
+      "bridge_seconds": 2.7320160409944947,
+      "reason": "unverified: restart \u2014 song: Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved\n  Known partial effect: song song_time: 63.5124 \u2192 66.4702\n  Known partial effect: song playing: off \u2192 on",
+      "observed_changes": [],
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.4200637500034645,
+          "outcome": null
+        },
+        {
+          "operation": "snapshot",
+          "elapsed": 1.3078987499975483,
+          "outcome": null
+        },
+        {
+          "operation": "execute",
+          "elapsed": 1.2301475830026902,
+          "outcome": "unverified",
+          "action": "restart",
+          "reason": "Song-position transition was not verified",
+          "reconciled": false,
+          "playing": true,
+          "position": 63.670249329043976
+        },
+        {
+          "operation": "reconcile",
+          "elapsed": 1.5017667919964879,
+          "outcome": "unverified"
+        },
+        {
+          "operation": "snapshot",
+          "elapsed": 1.49834374999773,
+          "outcome": null
+        }
+      ]
+    }
+  ],
+  "instance_id": "28ec9a80-d9c0-4065-b763-fff62f5d14f4",
+  "session_id": "26d03cbe-b96f-425e-b406-538fe6d95fb3",
+  "initial_position": 63.51238095238096,
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "error": "AssertionError: ['Unexpected outcome unverified']",
+  "cleanup_stop": {
+    "outcome": "applied",
+    "elapsed": 3.7994579169971985,
+    "text": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off"
+  },
+  "final": {
+    "playing": false,
+    "position": 79.90857132450883,
+    "recording": false,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

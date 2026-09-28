@@ -1,0 +1,27 @@
+{
+  "initial": {
+    "volume_raw": 0.8500000238418579,
+    "mute_raw": false
+  },
+  "fixture": {
+    "mute": true,
+    "volume_raw": 0.8500000238418579
+  },
+  "turn": {
+    "outcome": "no_change",
+    "operation": "volume",
+    "reason": "no_change: volume \u2014 Bass [d49909f2-d460-4f27-8b10-1b699f89a48f]: That is already muted\n  Target remains muted.",
+    "elapsed": 2.8799071249959525,
+    "model": "jev-1.13.0",
+    "volume_raw": 0.8500000238418579,
+    "mute": true
+  },
+  "restore_outcome": "applied",
+  "final": {
+    "mute_raw": false,
+    "volume_raw": 0.8500000238418579,
+    "playing": false,
+    "recording": false,
+    "unresolved": null
+  }
+}

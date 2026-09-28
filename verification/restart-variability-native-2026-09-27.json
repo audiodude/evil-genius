@@ -1,0 +1,54 @@
+{
+  "kind": "native-restart-variability",
+  "user_sync_declaration": "no",
+  "rows": [
+    {
+      "index": 0,
+      "old_position": 7.801904761904762,
+      "elapsed": 1.4010218329931377,
+      "outcome": "applied",
+      "reason": "Start playback from song beginning, not the start marker or loop start",
+      "position": 0.1761904761904762,
+      "playing": true,
+      "reconciled": true,
+      "observed": {
+        "position": 2.776190476190476,
+        "playing": true
+      },
+      "stop": {
+        "outcome": "applied",
+        "position": 5.40734693877551
+      }
+    },
+    {
+      "index": 1,
+      "old_position": 5.40734693877551,
+      "elapsed": 1.4195953339949483,
+      "outcome": "unverified",
+      "reason": "Song-position transition was not verified",
+      "position": 1.5852606520463661,
+      "playing": true,
+      "reconciled": false,
+      "reconciliation": {
+        "outcome": "unverified",
+        "reason": "Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved",
+        "position": 4.225260652046366,
+        "reconciled": true
+      },
+      "observed": {
+        "position": 7.085260652046367,
+        "playing": true
+      },
+      "stop": {
+        "outcome": "applied",
+        "position": 9.708480606694893
+      }
+    }
+  ],
+  "final": {
+    "playing": false,
+    "position": 9.708480606694893,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

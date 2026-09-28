@@ -1,0 +1,117 @@
+{
+  "kind": "read-only-real-Suite-12.4.6-wire-profile",
+  "eligible_tracks": 64,
+  "stable_native_identities": true,
+  "rpc_phases": [
+    {
+      "phase": "send",
+      "seconds": 3.191699943272397e-05
+    },
+    {
+      "phase": "receive",
+      "requested_bytes": 4,
+      "seconds": 1.0522612920030951
+    },
+    {
+      "phase": "receive",
+      "requested_bytes": 117982,
+      "seconds": 2.8209331249963725
+    },
+    {
+      "phase": "decode",
+      "seconds": 0.00677575000008801
+    }
+  ],
+  "receive_chunks": [
+    {
+      "wanted": 4,
+      "received": 4,
+      "seconds": 0.933754042001965
+    },
+    {
+      "wanted": 117982,
+      "received": 8188,
+      "seconds": 0.0007113749961717986
+    },
+    {
+      "wanted": 109794,
+      "received": 8192,
+      "seconds": 0.19880545799969696
+    },
+    {
+      "wanted": 101602,
+      "received": 8192,
+      "seconds": 0.20015712500025984
+    },
+    {
+      "wanted": 93410,
+      "received": 8192,
+      "seconds": 0.2004635839984985
+    },
+    {
+      "wanted": 85218,
+      "received": 8192,
+      "seconds": 0.1997555409980123
+    },
+    {
+      "wanted": 77026,
+      "received": 8192,
+      "seconds": 0.20881816600012826
+    },
+    {
+      "wanted": 68834,
+      "received": 8192,
+      "seconds": 0.19995974999619648
+    },
+    {
+      "wanted": 60642,
+      "received": 8192,
+      "seconds": 0.20032550000178162
+    },
+    {
+      "wanted": 52450,
+      "received": 8192,
+      "seconds": 0.20000858300045365
+    },
+    {
+      "wanted": 44258,
+      "received": 8192,
+      "seconds": 0.19961008300015237
+    },
+    {
+      "wanted": 36066,
+      "received": 8192,
+      "seconds": 0.20046787500177743
+    },
+    {
+      "wanted": 27874,
+      "received": 8192,
+      "seconds": 0.20022241699916776
+    },
+    {
+      "wanted": 19682,
+      "received": 8192,
+      "seconds": 0.19984250000561588
+    },
+    {
+      "wanted": 11490,
+      "received": 8192,
+      "seconds": 0.2002830420024111
+    },
+    {
+      "wanted": 3298,
+      "received": 3298,
+      "seconds": 0.21057083299820079
+    }
+  ],
+  "snapshot_json_bytes": 117982,
+  "same_payload_zlib_level_1_bytes": 5057,
+  "compression_roundtrip_verified": true,
+  "compression_loaded_in_live": false,
+  "mutations_performed": false,
+  "observation": "The actual Unix-socket response arrived in 8192-byte increments about 0.2 seconds apart. Client decoding took about 0.007 seconds. Compression size is measured locally on the actual snapshot, not yet native end-to-end latency.",
+  "observed_live_protocol": 1,
+  "new_protocol": 2,
+  "new_protocol_local_socket_roundtrip_seconds": 0.004349417002231348,
+  "new_protocol_local_socket_roundtrip_preserved_actual_snapshot": true
+}

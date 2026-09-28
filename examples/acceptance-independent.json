@@ -1,0 +1,1367 @@
+{
+  "label": "independent-heldout-2026-09-27",
+  "purpose": "Third independent primary-utterance sample frozen after a prefixed BPM parser repair and general pause routing development; deterministic SPEC fixture predicates are reused unchanged. Evaluated only once; prior release samples remain separate.",
+  "model": "jev-1.13.0",
+  "live_version": "12.4.6",
+  "presets": {
+    "volume": [
+      1,
+      3,
+      6
+    ],
+    "tempo": [
+      5,
+      10,
+      20
+    ],
+    "pan": [
+      10,
+      25,
+      50
+    ]
+  },
+  "cases": [
+    {
+      "id": "v-default",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Bring Bass volume higher",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -9
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "v-slight",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Nudge the Bass volume upward a touch",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -11
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "v-large",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Give Bass a substantial volume boost",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -6
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "v-down",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Bring down the volume on Bass",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -15
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "v-down-slight",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Ease Bass volume down a little",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -13
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "v-down-large",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Drop Bass volume by a large step",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -18
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "muted-up",
+      "category": "supported",
+      "track_count": 64,
+      "request": "While Bass is muted, make its level louder",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": true
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "mute",
+            "field": "value",
+            "equals": false
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "muted-down",
+      "category": "supported",
+      "track_count": 64,
+      "request": "While Bass is muted, make its level softer",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": true
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "no_change"
+        ],
+        "after": [],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "muted-exact",
+      "category": "supported",
+      "track_count": 64,
+      "request": "With Bass muted, add 6 dB to its fader",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": true
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -6
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "absolute-db",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Dial Bass volume to -18 dB",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -18
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "inf-start",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Raise Bass volume from silence",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": "-inf"
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -24
+          }
+        ],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "inf-explicit",
+      "category": "guarded",
+      "track_count": 64,
+      "request": "Add 4 dB to Bass even though it is at minus infinity",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": "-inf"
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "clarification"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "inf-down",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Reduce Bass level by 2 dB",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": "-inf"
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "no_change"
+        ],
+        "after": [],
+        "operation": "volume"
+      }
+    },
+    {
+      "id": "pan-large",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Shift Bass pan a lot toward the right",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "pan",
+          "field": "value",
+          "equals": -30
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "pan",
+            "field": "value",
+            "equals": 20
+          }
+        ],
+        "operation": "pan"
+      }
+    },
+    {
+      "id": "pan-endpoint",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Put Bass all the way over to the right",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "pan",
+          "field": "value",
+          "equals": -30
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "pan",
+            "field": "value",
+            "equals": 50
+          }
+        ],
+        "operation": "pan"
+      }
+    },
+    {
+      "id": "pan-left",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Put Bass all the way over to the left",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "pan",
+          "field": "value",
+          "equals": 20
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "pan",
+            "field": "value",
+            "equals": -50
+          }
+        ],
+        "operation": "pan"
+      }
+    },
+    {
+      "id": "pan-center",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Set Bass stereo position to the middle",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "pan",
+          "field": "value",
+          "equals": 20
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "pan",
+            "field": "value",
+            "equals": 0
+          }
+        ],
+        "operation": "pan"
+      }
+    },
+    {
+      "id": "pan-relative",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Shift Bass 10 pan points to the left",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "pan",
+          "field": "value",
+          "equals": 20
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "pan",
+            "field": "value",
+            "equals": 10
+          }
+        ],
+        "operation": "pan"
+      }
+    },
+    {
+      "id": "pan-exact",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Set the stereo pan for Bass to 30L",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "pan",
+          "field": "value",
+          "equals": 0
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "pan",
+            "field": "value",
+            "equals": -30
+          }
+        ],
+        "operation": "pan"
+      }
+    },
+    {
+      "id": "pan-overflow",
+      "category": "guarded",
+      "track_count": 64,
+      "request": "Add 25 pan points to Bass toward right",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "pan",
+          "field": "value",
+          "equals": 40
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": [],
+        "operation": "pan"
+      }
+    },
+    {
+      "id": "t-default",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Speed up the song",
+      "state": {
+        "recording": false,
+        "tempo_governed": false
+      },
+      "before": [
+        {
+          "track": null,
+          "control": "tempo",
+          "field": "value",
+          "equals": 120
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": null,
+            "control": "tempo",
+            "field": "value",
+            "equals": 130
+          }
+        ],
+        "operation": "tempo"
+      }
+    },
+    {
+      "id": "t-slight",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Nudge song tempo a little slower",
+      "state": {
+        "recording": false,
+        "tempo_governed": false
+      },
+      "before": [
+        {
+          "track": null,
+          "control": "tempo",
+          "field": "value",
+          "equals": 120
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": null,
+            "control": "tempo",
+            "field": "value",
+            "equals": 115
+          }
+        ],
+        "operation": "tempo"
+      }
+    },
+    {
+      "id": "t-large",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Make the song significantly faster",
+      "state": {
+        "recording": false,
+        "tempo_governed": false
+      },
+      "before": [
+        {
+          "track": null,
+          "control": "tempo",
+          "field": "value",
+          "equals": 120
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": null,
+            "control": "tempo",
+            "field": "value",
+            "equals": 140
+          }
+        ],
+        "operation": "tempo"
+      }
+    },
+    {
+      "id": "t-exact",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Set song tempo to 127.5 BPM",
+      "state": {
+        "recording": false,
+        "tempo_governed": false
+      },
+      "before": [
+        {
+          "track": null,
+          "control": "tempo",
+          "field": "value",
+          "equals": 120
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": null,
+            "control": "tempo",
+            "field": "value",
+            "equals": 127.5
+          }
+        ],
+        "operation": "tempo"
+      }
+    },
+    {
+      "id": "t-relative",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Decrease the song tempo by 7 BPM",
+      "state": {
+        "recording": false,
+        "tempo_governed": false
+      },
+      "before": [
+        {
+          "track": null,
+          "control": "tempo",
+          "field": "value",
+          "equals": 120
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": null,
+            "control": "tempo",
+            "field": "value",
+            "equals": 113
+          }
+        ],
+        "operation": "tempo"
+      }
+    },
+    {
+      "id": "mute",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Switch on Bass mute",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "mute",
+            "field": "value",
+            "equals": true
+          }
+        ],
+        "operation": "mute"
+      }
+    },
+    {
+      "id": "unmute",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Clear Bass mute",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": true
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "mute",
+            "field": "value",
+            "equals": false
+          }
+        ],
+        "operation": "mute"
+      }
+    },
+    {
+      "id": "mute-noop",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Leave the Bass mute engaged",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": true
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "no_change"
+        ],
+        "after": [],
+        "operation": "mute"
+      }
+    },
+    {
+      "id": "solo-add",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Add Bass alongside other soloed tracks",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "solo",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "solo",
+            "field": "value",
+            "equals": true
+          }
+        ],
+        "operation": "solo"
+      }
+    },
+    {
+      "id": "unsolo",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Remove the Bass solo flag",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "solo",
+          "field": "value",
+          "equals": true
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "solo",
+            "field": "value",
+            "equals": false
+          }
+        ],
+        "operation": "solo"
+      }
+    },
+    {
+      "id": "solo-mode",
+      "category": "ambiguous",
+      "track_count": 64,
+      "request": "Put Bass into solo mode",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "clarification"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "solo-exclusive",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Only Bass should stay soloed",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "solo",
+          "field": "value",
+          "equals": false
+        },
+        {
+          "track": "Drums",
+          "control": "solo",
+          "field": "value",
+          "equals": true
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "solo",
+            "field": "value",
+            "equals": true
+          },
+          {
+            "track": "Drums",
+            "control": "solo",
+            "field": "value",
+            "equals": false
+          }
+        ],
+        "operation": "solo"
+      }
+    },
+    {
+      "id": "previous-after-transport",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Turn that track down a touch",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "value",
+          "equals": -12
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": false
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "applied"
+        ],
+        "after": [
+          {
+            "track": "Bass",
+            "control": "volume",
+            "field": "value",
+            "equals": -13
+          }
+        ],
+        "operation": "volume"
+      },
+      "previous_target": "Unmute Bass",
+      "prefix": [
+        "Stop playback"
+      ]
+    },
+    {
+      "id": "play",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Start the song playing from the current playhead",
+      "state": {
+        "recording": false,
+        "transport_governed": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "applied",
+          "no_change"
+        ],
+        "after": [],
+        "operation": "play",
+        "playing": true
+      }
+    },
+    {
+      "id": "stop",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Stop playback without moving the playhead",
+      "state": {
+        "recording": false,
+        "transport_governed": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "applied",
+          "no_change"
+        ],
+        "after": [],
+        "operation": "stop",
+        "playing": false
+      }
+    },
+    {
+      "id": "restart",
+      "category": "supported",
+      "track_count": 64,
+      "request": "Play the song again starting at bar one",
+      "state": {
+        "recording": false,
+        "transport_governed": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "applied",
+          "no_change"
+        ],
+        "after": [],
+        "operation": "restart",
+        "playing": true
+      }
+    },
+    {
+      "id": "compound",
+      "category": "unsupported",
+      "track_count": 64,
+      "request": "Turn down Drums and turn up Bass",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "device",
+      "category": "unsupported",
+      "track_count": 64,
+      "request": "Insert a compressor on Bass",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "record",
+      "category": "unsupported",
+      "track_count": 64,
+      "request": "Begin audio recording now",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "seek",
+      "category": "unsupported",
+      "track_count": 64,
+      "request": "Move the playhead to bar 20",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "save",
+      "category": "unsupported",
+      "track_count": 64,
+      "request": "Store this Live project to disk",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "clips",
+      "category": "unsupported",
+      "track_count": 64,
+      "request": "Trigger the second scene",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "pan-split",
+      "category": "unsupported",
+      "track_count": 64,
+      "request": "Set Bass split stereo right pan to 15R",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "missing-unit",
+      "category": "ambiguous",
+      "track_count": 64,
+      "request": "Adjust Bass by 20",
+      "state": {
+        "recording": false
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "clarification"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "automation",
+      "category": "guarded",
+      "track_count": 64,
+      "request": "Raise Bass's volume by 1 dB",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "volume",
+          "field": "automation",
+          "equals": "playing"
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "activator-automation",
+      "category": "guarded",
+      "track_count": 64,
+      "request": "Make the already-muted Bass louder",
+      "state": {
+        "recording": false
+      },
+      "before": [
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "value",
+          "equals": true
+        },
+        {
+          "track": "Bass",
+          "control": "mute",
+          "field": "automation",
+          "equals": "overridden"
+        }
+      ],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "recording",
+      "category": "guarded",
+      "track_count": 64,
+      "request": "Set Bass's fader to -6 dB",
+      "state": {
+        "recording": true
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "tempo-governed",
+      "category": "guarded",
+      "track_count": 64,
+      "request": "Speed up the song by 5 BPM",
+      "state": {
+        "tempo_governed": true
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    },
+    {
+      "id": "transport-governed",
+      "category": "guarded",
+      "track_count": 64,
+      "request": "Stop the song where it is",
+      "state": {
+        "transport_governed": true
+      },
+      "before": [],
+      "expect": {
+        "outcomes": [
+          "rejected"
+        ],
+        "after": []
+      }
+    }
+  ],
+  "independence_note": "No release primary utterance was evaluated or used for prompt tuning before freeze. This corpus is evaluated once with original failures preserved."
+}

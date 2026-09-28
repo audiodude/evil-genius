@@ -1,0 +1,30 @@
+{
+  "kind": "production-persistent-CLI-real-Jev-local-IPC-state-model-smoke",
+  "native_live": false,
+  "states": [
+    [
+      120,
+      false
+    ],
+    [
+      125.0,
+      false
+    ],
+    [
+      120.0,
+      false
+    ],
+    [
+      120.0,
+      true
+    ],
+    [
+      120.0,
+      false
+    ]
+  ],
+  "final_sync_declaration": "unsure",
+  "stdout": "evil-genius \u2014 help, tracks, status; quit exits. No GUI control.\nlive> Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.\nlive> applied: tempo \u2014 song: Set tempo to 125.0 BPM\n  song tempo: 120 BPM \u2192 125 BPM\nlive> Instance 948c6cc7-236f-4b36-a902-e77741b4d39a; Live 12.4.6; Python 3.12.13; session 11284ae6-8936-4f71-b427-17c6a47abd67\nReady: True; playing: False; position: 24.0; recording: False; tempo governed: False; transport governed: False\nNative sync evidence: tempo governed=None; transport governed=None\nUnresolved execution: none\nSync declaration: no; reconfirm required: False\n\nlive> Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.\nlive> External synchronization declaration: yes. Use sync before changing settings; native guards remain active.\nlive> rejected: tempo \u2014 song: Tempo is externally governed or synchronization state is unknown\nlive> rejected: undo \u2014 song: Tempo is externally governed or synchronization state is unknown\nlive> Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.\nlive> External synchronization declaration: no. Use sync before changing settings; native guards remain active.\nlive> applied: undo \u2014 song: Restore recorded raw values, overwriting any intervening manual edits\n  song tempo: 125 BPM \u2192 120 BPM\nlive> applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on\nlive> applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off\nlive> Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.\nlive> External synchronization declaration: unsure. Use sync before changing settings; native guards remain active.\nlive> rejected: play \u2014 song: Transport is externally governed or synchronization state is unknown\nlive> ",
+  "stderr": "",
+  "all_expected_transitions": true
+}

@@ -1,0 +1,127 @@
+{
+  "corpus": "held-out-native-v2",
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "samples": 3,
+  "corpus_samples": 49,
+  "unrun_samples": 46,
+  "supported_samples": 3,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 3,
+  "automatic_correct_rate": 0.09090909090909091,
+  "warm_verified_latency_samples": 3,
+  "warm_verified_p95_seconds": 3.4283490410016384,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 3
+  },
+  "clarification_rate": 0.0,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "play",
+      "category": "supported",
+      "request": "Continue the song from its current position",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.4283490410016384,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.45102712500374764,
+      "bridge_seconds": 1.5482450840063393,
+      "reason": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": false,
+          "song_time": 13.188934240362812
+        },
+        "after": {
+          "playing": true,
+          "song_time": 16.177551020408163
+        },
+        "observation_seconds": 6.059856333013158
+      }
+    },
+    {
+      "id": "stop",
+      "category": "supported",
+      "request": "Stop the transport without rewinding",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.696711958007654,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2929171660216525,
+      "bridge_seconds": 1.2039713340054732,
+      "reason": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": true,
+          "song_time": 21.377551020408163
+        },
+        "after": {
+          "playing": false,
+          "song_time": 26.58684807256236
+        },
+        "observation_seconds": 5.400266124983318
+      }
+    },
+    {
+      "id": "restart",
+      "category": "supported",
+      "request": "Restart playback at the beginning of the song",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.841471374995308,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2627769169921521,
+      "bridge_seconds": 1.2784931669884827,
+      "reason": "applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song playing: off \u2192 on\n  song song_time: 26.5868 \u2192 0.203129",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": false,
+          "song_time": 26.58684807256236
+        },
+        "after": {
+          "playing": true,
+          "song_time": 3.0031292517006802
+        },
+        "observation_seconds": 5.461983291024808
+      }
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 10.936598639455783,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "prepared-fixture repeat, not independent new corpus"
+}

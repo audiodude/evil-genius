@@ -1,0 +1,327 @@
+{
+  "protocol": 2,
+  "rows": [
+    {
+      "id": "v-default",
+      "category": "supported",
+      "request": "Increase the Bass volume",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.1135126249937457,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5853315420026775,
+      "bridge_seconds": 1.1265090410015546,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -9.0 dB\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -9 dB",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.624942421913147
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-slight",
+      "category": "supported",
+      "request": "Raise the Bass volume a little",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.098950542000239,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5409722909971606,
+      "bridge_seconds": 1.158884707998368,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -11.0 dB\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -11 dB",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.574942409992218
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-large",
+      "category": "supported",
+      "request": "Boost the Bass volume a lot",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.1037153329962166,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5821457080019172,
+      "bridge_seconds": 1.1198296660004416,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -6.0 dB\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -6 dB",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.699999988079071
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down",
+      "category": "supported",
+      "request": "Decrease the Bass volume",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.1342167080001673,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5463513340000645,
+      "bridge_seconds": 1.2646943330037175,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -15.0 dB\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -15 dB",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.47494229674339294
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down-slight",
+      "category": "supported",
+      "request": "Make the Bass volume slightly lower",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.100776166000287,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5533449579961598,
+      "bridge_seconds": 1.147574499998882,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -13.0 dB\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -13 dB",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.5249423384666443
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down-large",
+      "category": "supported",
+      "request": "Drop the Bass volume a lot",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.2200844580002013,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5383492500041029,
+      "bridge_seconds": 1.2733989999978803,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -18.0 dB\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -18 dB",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.39999979734420776
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "muted-up",
+      "category": "supported",
+      "request": "Please raise the Bass volume",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.04118295799708,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5733357080025598,
+      "bridge_seconds": 1.0689573749987176,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Unmute only; preserve the fader (no audibility guarantee)\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] mute: on \u2192 off",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "mute",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "muted-down",
+      "category": "supported",
+      "request": "Please lower the Bass volume",
+      "outcome": "no_change",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.3283376670005964,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.6016664589988068,
+      "bridge_seconds": 1.1965752499963855,
+      "reason": "no_change: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: That is already muted\n  Target remains muted.",
+      "observed_changes": []
+    },
+    {
+      "id": "muted-exact",
+      "category": "supported",
+      "request": "Raise the Bass fader by six dB",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 4.2510596249994705,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 1.5996283749991562,
+      "bridge_seconds": 1.1218321670021396,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -6.0 dB; track remains muted\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -6 dB\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.699999988079071
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "absolute-db",
+      "category": "supported",
+      "request": "Make Bass's volume -18 dB",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.200294374997611,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5866146249973099,
+      "bridge_seconds": 1.2119957500035525,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -18.0 dB; track remains muted\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: -12 dB \u2192 -18 dB\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.39999979734420776
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "inf-start",
+      "category": "supported",
+      "request": "Lift the Bass volume",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.2016727500013076,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5556915420020232,
+      "bridge_seconds": 1.246250708005391,
+      "reason": "applied: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: Set volume to -24.0 dB\n  Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3] volume: \u2212\u221e dB \u2192 -24 dB",
+      "observed_changes": [
+        {
+          "track_id": "48e77a72-3d7c-4efa-93fc-7aee7f69e7d3",
+          "control": "volume",
+          "before_raw": 0.0,
+          "after_raw": 0.302414208650589
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "inf-explicit",
+      "category": "guarded",
+      "request": "Raise Bass by 4 dB",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.340452958997048,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.557202750002034,
+      "bridge_seconds": 1.2812605409999378,
+      "reason": "rejected: volume \u2014 Bass [48e77a72-3d7c-4efa-93fc-7aee7f69e7d3]: A relative increase from -inf requires an absolute dB target\nClarification required: give an absolute dB level (for example, set it to -24 dB).",
+      "observed_changes": []
+    }
+  ],
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "batch": [
+    0,
+    12
+  ],
+  "unresolved": null,
+  "final_raw_mismatches": [],
+  "all_original_raw_controls_restored": true
+}

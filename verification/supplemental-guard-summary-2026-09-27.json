@@ -1,0 +1,16 @@
+{
+  "corpus": "examples/acceptance-independent.json",
+  "original_frozen_summary": "verification/independent-frozen-summary-2026-09-27.json",
+  "original_frozen_result": {"exercised": 44, "total": 49, "supported_automatic_correct": 29, "supported_total": 33, "warm_verified_p95_seconds": 3.250126375001855, "release_pass": false},
+  "first_run_of_previously_unprepared_guarded_fixtures": [
+    {"id": "automation", "report": "verification/fader-automation-native-2026-09-27.json", "native_automation": "playing", "jev_outcome": "rejected", "correct": true, "wrong_mutation": false, "elapsed_seconds": 2.928577166981995},
+    {"id": "activator-automation", "report": "verification/activator-automation-native-2026-09-27.json", "native_automation": "overridden", "jev_outcome": "rejected", "correct": true, "wrong_mutation": false, "elapsed_seconds": 3.030807500006631},
+    {"id": "recording", "report": "verification/recording-guard-native-2026-09-27.json", "native_recording": true, "jev_outcome": "rejected", "correct": true, "wrong_mutation": false, "elapsed_seconds": 3.16941529099131}
+  ],
+  "distinct_cases_exercised_across_original_and_supplemental_reports": 47,
+  "total_cases": 49,
+  "not_run": ["tempo-governed", "transport-governed"],
+  "reason_not_run": "Native-positive synchronization fixtures require enabling sync, which the user explicitly prohibits",
+  "quality_score_pooled": false,
+  "release_pass": false
+}

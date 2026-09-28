@@ -1,0 +1,46 @@
+{
+  "kind": "native-deferred-restart-current-session",
+  "user_declaration": "no",
+  "instance": "48fe2e75-5551-44e3-9a2d-f7ada96e07e1",
+  "session": "9d123916-a2cb-43fd-9562-2d5ade8e2b9c",
+  "initial_position": 104.2199847027972,
+  "restart": {
+    "outcome": "unverified",
+    "elapsed": 1.3994011670001782,
+    "reason": "Song-position transition was not verified",
+    "reconciled": false,
+    "playing": true,
+    "position": 0.379893999849357,
+    "recording": false,
+    "unresolved": "47f29bdd-aa20-4eb5-97dd-06bd6714281a",
+    "reconciliation": {
+      "outcome": "unverified",
+      "reason": "Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved",
+      "reconciled": true,
+      "position": 2.779893999849357
+    }
+  },
+  "independent": {
+    "playing": true,
+    "position": 4.999893999849357,
+    "recording": false,
+    "unresolved": null
+  },
+  "cleanup_stop": {
+    "outcome": "applied",
+    "elapsed": 1.3302509580098558,
+    "reason": "Stop playback without rewinding or stopping all clips",
+    "reconciled": true,
+    "playing": false,
+    "position": 9.888193319577248,
+    "recording": false,
+    "unresolved": null
+  },
+  "final": {
+    "playing": false,
+    "position": 9.888193319577248,
+    "recording": false,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

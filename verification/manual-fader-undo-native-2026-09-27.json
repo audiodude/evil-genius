@@ -1,0 +1,10 @@
+{
+  "instance": "48fe2e75-5551-44e3-9a2d-f7ada96e07e1",
+  "live_version": "12.4.6",
+  "eligible_tracks": 64,
+  "baseline": {"track": "Bass", "volume_raw": 0.8500000238418579, "value_db": 0.0},
+  "typed_engine_edit": {"outcome": "applied", "destination_db": -6, "volume_raw": 0.699999988079071},
+  "live_gui_manual_edit": {"action": "AXIncrement on Bass Track Volume slider", "status": 0, "ui_before": 0.5011872, "ui_after": 0.5623413, "native_volume_raw_after": 0.7249424457550049},
+  "terminal_undo": {"outcome": "applied", "native_volume_raw_after": 0.8500000238418579},
+  "final": {"playing": false, "recording": false, "unresolved_request_id": null, "baseline_raw_restored": true}
+}

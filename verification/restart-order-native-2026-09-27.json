@@ -1,0 +1,58 @@
+{
+  "kind": "post-reload-native-restart-supplement",
+  "user_sync_declaration": "no",
+  "instance": "038df5c7-a812-40e7-84d9-6fa663fb5d7b",
+  "session": "382a4d11-fbe6-488a-a30c-6bcea761d124",
+  "initial_position": 104.2199847027972,
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "case": {
+    "id": "restart",
+    "category": "supported",
+    "request": "Restart playback at the beginning of the song",
+    "outcome": "unverified",
+    "correct": false,
+    "wrong_mutation": false,
+    "elapsed": 4.0702616660128115,
+    "model": "jev-1.13.0",
+    "failures": [
+      "Unexpected outcome unverified"
+    ],
+    "live_version": "12.4.6",
+    "track_count": 64,
+    "sync_declaration": "no",
+    "interpretation_seconds": 0.272807917004684,
+    "bridge_seconds": 2.488262583996402,
+    "reason": "unverified: restart \u2014 song: Song-position transition was not verified; current partial state reconciled, no replay; previous undo slot preserved\n  Known partial effect: song playing: off \u2192 on\n  Known partial effect: song song_time: 104.22 \u2192 3.03608",
+    "observed_changes": [],
+    "observed_transport": {
+      "before": {
+        "playing": false,
+        "song_time": 104.2199847027972
+      },
+      "after": {
+        "playing": true,
+        "song_time": 5.4760844760398335
+      },
+      "observation_seconds": 6.603411957999924
+    }
+  },
+  "after": {
+    "playing": true,
+    "position": 7.916084476039833,
+    "recording": null,
+    "recording_reason": "Automation recording is enabled; active writing is unobservable",
+    "unresolved": null
+  },
+  "cleanup_stop": {
+    "outcome": "applied",
+    "elapsed": 2.6406902500020806,
+    "text": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off"
+  },
+  "final": {
+    "playing": false,
+    "position": 15.635132095087451,
+    "recording": false,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

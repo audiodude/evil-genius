@@ -1,0 +1,23 @@
+{
+  "kind": "real-Jev-CLI-deferred-native-seek-state-model",
+  "native_live": false,
+  "exit_code": 0,
+  "stdout": "evil-genius \u2014 help, tracks, status; quit exits. No GUI control.\nlive> Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.\nlive> applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song playing: off \u2192 on\n  song song_time: 24 \u2192 1.5\nlive> applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off\nlive> ",
+  "rpc_operations": [
+    "EG_RPC confirm_disposable",
+    "EG_RPC snapshot",
+    "EG_RPC snapshot",
+    "EG_RPC declare_sync",
+    "EG_RPC execute",
+    "EG_RPC snapshot",
+    "EG_RPC execute"
+  ],
+  "native_calls": [
+    "continue",
+    "zero_seek",
+    "stop"
+  ],
+  "old_position": 24.0,
+  "final_playing": false,
+  "final_position": 1.5
+}

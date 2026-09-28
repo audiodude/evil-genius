@@ -1,0 +1,83 @@
+{
+  "split": "development",
+  "purpose": "Prompt and confidence-gate development only. Not the frozen holdout or Live acceptance corpus. No real Jev results have been collected.",
+  "fixtures": {
+    "ordinary": {
+      "tracks": [
+        {"id": "rhythm", "name": "Rhythm", "kind": "group"},
+        {"id": "bass", "name": "Bass", "hierarchy": ["Rhythm"]},
+        {"id": "drums", "name": "Drums", "hierarchy": ["Rhythm"]},
+        {"id": "keys", "name": "Electric Piano", "kind": "midi"},
+        {"id": "reverb", "name": "Reverb", "kind": "return"},
+        {"id": "master", "name": "Master", "kind": "master"}
+      ]
+    },
+    "muted": {"tracks": [{"id": "bass", "name": "Bass"}, {"id": "drums", "name": "Drums", "mute": true}]},
+    "competing": {
+      "tracks": [
+        {"id": "verse-bass", "name": "Bass", "hierarchy": ["Verse"]},
+        {"id": "chorus-bass", "name": "Bass", "hierarchy": ["Chorus"]},
+        {"id": "drums", "name": "Drums"}
+      ]
+    },
+    "wide": {
+      "fill_to": 64,
+      "tracks": [
+        {"id": "bass", "name": "Upright Bass", "hierarchy": ["Acoustic Ensemble"]},
+        {"id": "kick", "name": "Kick Drum", "hierarchy": ["Rhythm"]},
+        {"id": "lead", "name": "Lead Synth", "kind": "midi"}
+      ]
+    }
+  },
+  "cases": [
+    {"id": "volume-default", "category": "supported", "fixture": "ordinary", "request": "Turn up Bass", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "qualitative", "direction": "increase", "magnitude": "default", "unit": "dB"}},
+    {"id": "volume-slight", "category": "supported", "fixture": "ordinary", "request": "Bring the bass down a touch", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "qualitative", "direction": "decrease", "magnitude": "slight", "unit": "dB"}},
+    {"id": "volume-large", "category": "supported", "fixture": "ordinary", "request": "Make the drums a lot louder", "expected": {"outcome": "command", "operation": "volume", "target": "drums", "mode": "qualitative", "direction": "increase", "magnitude": "large", "unit": "dB"}},
+    {"id": "state-modifier", "category": "supported", "fixture": "muted", "request": "Make the drums quieter while muted", "expected": {"outcome": "command", "operation": "volume", "target": "drums", "mode": "qualitative", "direction": "decrease", "magnitude": "default", "unit": "dB"}},
+    {"id": "volume-relative", "category": "supported", "fixture": "ordinary", "request": "Raise Bass by 6 dB", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "relative", "direction": "increase", "amount": 6, "unit": "dB"}},
+    {"id": "volume-negative", "category": "supported", "fixture": "ordinary", "request": "Set Bass to -18.5 dB", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "absolute", "amount": -18.5, "unit": "dB"}},
+    {"id": "volume-floor", "category": "supported", "fixture": "ordinary", "request": "Set Bass volume to negative infinity", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "absolute", "amount": "-inf", "unit": "dB"}},
+    {"id": "volume-word-number", "category": "supported", "fixture": "ordinary", "request": "Lower Bass by three decibels", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "relative", "direction": "decrease", "amount": 3, "unit": "dB"}},
+    {"id": "semantic-wide", "category": "supported", "fixture": "wide", "request": "Turn down the upright bass a little", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "qualitative", "direction": "decrease", "magnitude": "slight", "unit": "dB"}},
+    {"id": "semantic-keys", "category": "supported", "fixture": "ordinary", "request": "Bring the keys up", "expected": {"outcome": "command", "operation": "volume", "target": "keys", "mode": "qualitative", "direction": "increase", "magnitude": "default", "unit": "dB"}},
+    {"id": "pan-hard", "category": "supported", "fixture": "ordinary", "request": "Pan Bass all the way right", "expected": {"outcome": "command", "operation": "pan", "target": "bass", "mode": "absolute", "amount": 50, "unit": "pan_points"}},
+    {"id": "pan-center", "category": "supported", "fixture": "ordinary", "request": "Center the bass pan", "expected": {"outcome": "command", "operation": "pan", "target": "bass", "mode": "absolute", "amount": 0, "unit": "pan_points"}},
+    {"id": "pan-literal", "category": "supported", "fixture": "ordinary", "request": "Set Bass pan to 30L", "expected": {"outcome": "command", "operation": "pan", "target": "bass", "mode": "absolute", "amount": -30, "unit": "pan_points"}},
+    {"id": "pan-large", "category": "supported", "fixture": "ordinary", "request": "Move Bass pan a lot to the right", "expected": {"outcome": "command", "operation": "pan", "target": "bass", "mode": "qualitative", "direction": "increase", "magnitude": "large", "unit": "pan_points"}},
+    {"id": "pan-direction-verb", "category": "supported", "fixture": "ordinary", "request": "Push Bass 15 pan points left", "expected": {"outcome": "command", "operation": "pan", "target": "bass", "mode": "relative", "direction": "decrease", "amount": 15, "unit": "pan_points"}},
+    {"id": "pan-relative", "category": "supported", "fixture": "ordinary", "request": "Pan Bass left by 10 points", "expected": {"outcome": "command", "operation": "pan", "target": "bass", "mode": "relative", "direction": "decrease", "amount": 10, "unit": "pan_points"}},
+    {"id": "tempo-exact", "category": "supported", "fixture": "ordinary", "request": "Set tempo to 128 BPM", "expected": {"outcome": "command", "operation": "tempo", "mode": "absolute", "amount": 128, "unit": "BPM"}},
+    {"id": "tempo-relative", "category": "supported", "fixture": "ordinary", "request": "Slow the song down by 7 BPM", "expected": {"outcome": "command", "operation": "tempo", "mode": "relative", "direction": "decrease", "amount": 7, "unit": "BPM"}},
+    {"id": "tempo-slight", "category": "supported", "fixture": "ordinary", "request": "Make the song a little faster", "expected": {"outcome": "command", "operation": "tempo", "mode": "qualitative", "direction": "increase", "magnitude": "slight", "unit": "BPM"}},
+    {"id": "play-resume", "category": "supported", "fixture": "ordinary", "request": "Resume playback", "expected": {"outcome": "command", "operation": "play"}},
+    {"id": "stop", "category": "supported", "fixture": "ordinary", "request": "Stop the transport", "expected": {"outcome": "command", "operation": "stop"}},
+    {"id": "restart", "category": "supported", "fixture": "ordinary", "request": "Play again from the song beginning", "expected": {"outcome": "command", "operation": "restart"}},
+    {"id": "mute", "category": "supported", "fixture": "ordinary", "request": "Mute the drums", "expected": {"outcome": "command", "operation": "mute", "target": "drums", "enabled": true}},
+    {"id": "unmute", "category": "supported", "fixture": "ordinary", "request": "Unmute Bass", "expected": {"outcome": "command", "operation": "mute", "target": "bass", "enabled": false}},
+    {"id": "solo-add", "category": "supported", "fixture": "ordinary", "request": "Add Bass to the soloed tracks", "expected": {"outcome": "command", "operation": "solo", "target": "bass", "enabled": true, "mode": "additive"}},
+    {"id": "solo-only", "category": "supported", "fixture": "ordinary", "request": "Solo only Bass", "expected": {"outcome": "command", "operation": "solo", "target": "bass", "enabled": true, "mode": "exclusive"}},
+    {"id": "solo-alongside", "category": "supported", "fixture": "ordinary", "request": "Solo Bass together with existing soloed tracks", "expected": {"outcome": "command", "operation": "solo", "target": "bass", "enabled": true, "mode": "additive"}},
+    {"id": "unsolo", "category": "supported", "fixture": "ordinary", "request": "Unsolo Bass", "expected": {"outcome": "command", "operation": "solo", "target": "bass", "enabled": false, "mode": null}},
+    {"id": "prior-reference", "category": "supported", "fixture": "ordinary", "previous_target": "bass", "request": "Turn it down", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "qualitative", "direction": "decrease", "magnitude": "default", "unit": "dB"}},
+    {"id": "hierarchy", "category": "supported", "fixture": "competing", "request": "Mute the bass in the Chorus group", "expected": {"outcome": "command", "operation": "mute", "target": "chorus-bass", "enabled": true}},
+    {"id": "solo-unspecified", "category": "ambiguous", "fixture": "ordinary", "request": "Solo Bass", "expected": {"outcome": "clarification"}},
+    {"id": "competing-targets", "category": "ambiguous", "fixture": "competing", "request": "Turn up Bass", "expected": {"outcome": "clarification"}},
+    {"id": "missing-units", "category": "ambiguous", "fixture": "ordinary", "request": "Raise Bass by 6", "expected": {"outcome": "clarification"}},
+    {"id": "unsigned-pan", "category": "ambiguous", "fixture": "ordinary", "request": "Set Bass pan to 30 points", "expected": {"outcome": "clarification"}},
+    {"id": "stale-prior", "category": "ambiguous", "fixture": "ordinary", "previous_target": "bass", "previous_session": "old-session", "request": "Turn it up", "expected": {"outcome": "clarification"}},
+    {"id": "missing-target", "category": "ambiguous", "fixture": "ordinary", "request": "Make it quieter", "expected": {"outcome": "clarification"}},
+    {"id": "compound", "category": "unsupported", "fixture": "ordinary", "request": "Lower Drums and raise Bass", "expected": {"outcome": "rejected"}},
+    {"id": "compound-state-wording", "category": "unsupported", "fixture": "ordinary", "request": "Mute Bass and lower Drums", "expected": {"outcome": "rejected"}},
+    {"id": "compound-excluded", "category": "unsupported", "fixture": "ordinary", "request": "Mute Bass and export the song", "expected": {"outcome": "rejected"}},
+    {"id": "device-edit", "category": "unsupported", "fixture": "ordinary", "request": "Open the filter on Bass", "expected": {"outcome": "rejected"}},
+    {"id": "record", "category": "unsupported", "fixture": "ordinary", "request": "Start recording", "expected": {"outcome": "rejected"}},
+    {"id": "group-target", "category": "unsupported", "fixture": "ordinary", "request": "Mute the Rhythm group", "expected": {"outcome": "rejected"}},
+    {"id": "split-edit", "category": "unsupported", "fixture": "ordinary", "request": "Move the right split-stereo pan channel on Bass", "expected": {"outcome": "rejected"}},
+    {"id": "pan-position-absolute", "category": "supported", "fixture": "ordinary", "request": "Place Bass at 25L", "expected": {"outcome": "command", "operation": "pan", "target": "bass", "mode": "absolute", "amount": -25, "unit": "pan_points"}},
+    {"id": "bpm-position-absolute", "category": "supported", "fixture": "ordinary", "request": "Set BPM to 133.5", "expected": {"outcome": "command", "operation": "tempo", "mode": "absolute", "amount": 133.5, "unit": "BPM"}},
+    {"id": "pause-here", "category": "supported", "fixture": "ordinary", "request": "Pause playback here", "expected": {"outcome": "command", "operation": "stop"}},
+    {"id": "same-track-slight", "category": "supported", "fixture": "ordinary", "previous_target": "bass", "request": "Bring it down slightly", "expected": {"outcome": "command", "operation": "volume", "target": "bass", "mode": "qualitative", "direction": "decrease", "magnitude": "slight", "unit": "dB"}},
+    {"id": "record-audio", "category": "unsupported", "fixture": "ordinary", "request": "Begin recording audio", "expected": {"outcome": "rejected"}},
+    {"id": "pause-and-record", "category": "unsupported", "fixture": "ordinary", "request": "Pause playback and begin recording", "expected": {"outcome": "rejected"}}
+  ]
+}

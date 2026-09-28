@@ -1,0 +1,227 @@
+{
+  "corpus": "independent-heldout-2026-09-27",
+  "corpus_sha256": "a766e1767588bd870885eb7df5a765615bc77a9e56b7e5e2851904ae88d62519",
+  "samples": 7,
+  "corpus_samples": 49,
+  "unrun_samples": 42,
+  "supported_samples": 6,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 5,
+  "automatic_correct_rate": 0.15151515151515152,
+  "warm_verified_latency_samples": 5,
+  "warm_verified_p95_seconds": 3.0013417919981293,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 5,
+    "clarification": 1,
+    "rejected": 1
+  },
+  "clarification_rate": 0.14285714285714285,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "pan-large",
+      "category": "supported",
+      "request": "Shift Bass pan a lot toward the right",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.8590318339993246,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.35495887498836964,
+      "bridge_seconds": 1.194588958984241,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to 19.999998807907104 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 30L \u2192 20R",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 0.3999999761581421
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-endpoint",
+      "category": "supported",
+      "request": "Put Bass all the way over to the right",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0013417919981293,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.408857958012959,
+      "bridge_seconds": 1.0914326659985818,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to 50.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 30L \u2192 50R",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": -0.6000000238418579,
+          "after_raw": 1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-left",
+      "category": "supported",
+      "request": "Put Bass all the way over to the left",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9594465830014087,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.40944374998798594,
+      "bridge_seconds": 1.1321262500132434,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to -50.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 20R \u2192 50L",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": -1.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-center",
+      "category": "supported",
+      "request": "Set Bass stereo position to the middle",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.906852624990279,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.47752325001056306,
+      "bridge_seconds": 1.129753500019433,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to 0.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: 20R \u2192 center",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": 0.4000000059604645,
+          "after_raw": 0.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-relative",
+      "category": "supported",
+      "request": "Shift Bass 10 pan points to the left",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 1.7536530419893097,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "{'track': 'Bass', 'control': 'pan', 'field': 'value', 'equals': 10}: observed 20.000000298023224",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4564401670068037,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Do you want an absolute setting or a relative change?",
+      "observed_changes": []
+    },
+    {
+      "id": "pan-exact",
+      "category": "supported",
+      "request": "Set the stereo pan for Bass to 30L",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9014574159809854,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4443104999954812,
+      "bridge_seconds": 1.1566170000005513,
+      "reason": "applied: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Set pan to -30.0 pan_points\n  Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0] pan: center \u2192 30L",
+      "observed_changes": [
+        {
+          "track_id": "ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0",
+          "control": "pan",
+          "before_raw": 0.0,
+          "after_raw": -0.6000000238418579
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "pan-overflow",
+      "category": "guarded",
+      "request": "Add 25 pan points to Bass toward right",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.800201707985252,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4283517909934744,
+      "bridge_seconds": 1.0720509999955539,
+      "reason": "rejected: pan \u2014 Bass [ec740d9d-ee18-4e16-becb-7fa3eb8ca4f0]: Requested result 65.00000059604645 pan_points is outside usable range -50.0 to 50.0",
+      "observed_changes": []
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 11.00625850340136,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "post-development-repair fresh frozen prompts; fixture oracles reused; no tuning after freeze"
+}

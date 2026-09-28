@@ -1,0 +1,103 @@
+{
+  "corpus": "release-heldout-2026-09-27",
+  "corpus_sha256": "7ababe02ce9b63b0191362e5dbbea4630d0b52d86f44205726b51b77e3f530a5",
+  "samples": 2,
+  "corpus_samples": 49,
+  "unrun_samples": 47,
+  "supported_samples": 2,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 1,
+  "automatic_correct_rate": 0.030303030303030304,
+  "warm_verified_latency_samples": 1,
+  "warm_verified_p95_seconds": 2.7590062920062337,
+  "wrong_mutations": 1,
+  "outcomes": {
+    "applied": 1,
+    "clarification": 1
+  },
+  "clarification_rate": 0.5,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "play",
+      "category": "supported",
+      "request": "Resume the song without rewinding",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.7590062920062337,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.22093374998075888,
+      "bridge_seconds": 1.2321274999994785,
+      "reason": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": false,
+          "song_time": 14.359365200771451
+        },
+        "after": {
+          "playing": true,
+          "song_time": 17.155646379909772
+        },
+        "observation_seconds": 5.508362708002096
+      }
+    },
+    {
+      "id": "stop",
+      "category": "supported",
+      "request": "Pause playback at this position",
+      "outcome": "clarification",
+      "correct": false,
+      "wrong_mutation": true,
+      "elapsed": 1.5071182499814313,
+      "model": "jev-1.13.0",
+      "failures": [
+        "Unexpected outcome clarification",
+        "Playing expected False, observed True",
+        "Resolved operation does not match expected operation"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.10726466699270532,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Please request one supported operation at a time.",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": true,
+          "song_time": 22.355646379909775
+        },
+        "after": {
+          "playing": true,
+          "song_time": 27.755646379909773
+        },
+        "observation_seconds": 3.9999159169965424
+      }
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 35.58240374952429,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "post-development-repair fresh frozen prompts; fixture oracles reused; no tuning after freeze"
+}

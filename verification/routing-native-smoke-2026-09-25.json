@@ -1,0 +1,111 @@
+{
+  "kind": "real-Jev-and-Live-development-repair-smoke",
+  "source_corpus_sha256": "d65aaa40ec76750e8c0e7bb7b8e2facdfbc5510029f9e66973edacfc3d29a927",
+  "native_optimization_loaded": false,
+  "rows": [
+    {
+      "id": "pan-exact",
+      "category": "supported",
+      "request": "Put Bass at 30L",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 8.39770391699858,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.655911207999452,
+      "bridge_seconds": 3.753276499999629,
+      "reason": "applied: pan \u2014 Bass [3acb0b3d-c567-429c-b2c4-402c43589b0a]: Set pan to -30.0 pan_points\n  Bass [3acb0b3d-c567-429c-b2c4-402c43589b0a] pan: center \u2192 30L",
+      "observed_changes": [
+        {
+          "track_id": "3acb0b3d-c567-429c-b2c4-402c43589b0a",
+          "control": "pan",
+          "before_raw": 0.0,
+          "after_raw": -0.6000000238418579
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "solo-add",
+      "category": "supported",
+      "request": "Add Bass to the soloed tracks",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 8.298760999998194,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5188924169997335,
+      "bridge_seconds": 3.783828416999313,
+      "reason": "applied: solo \u2014 Bass [3acb0b3d-c567-429c-b2c4-402c43589b0a]: Set target solo only\n  Bass [3acb0b3d-c567-429c-b2c4-402c43589b0a] solo: off \u2192 on",
+      "observed_changes": [
+        {
+          "track_id": "3acb0b3d-c567-429c-b2c4-402c43589b0a",
+          "control": "solo",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "previous-after-transport",
+      "category": "supported",
+      "request": "Bring it down a little",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 8.288911042000109,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.41781408300448675,
+      "bridge_seconds": 3.8347394580050604,
+      "reason": "applied: volume \u2014 Bass [3acb0b3d-c567-429c-b2c4-402c43589b0a]: Set volume to -13.0 dB\n  Bass [3acb0b3d-c567-429c-b2c4-402c43589b0a] volume: -12 dB \u2192 -13 dB",
+      "observed_changes": [
+        {
+          "track_id": "3acb0b3d-c567-429c-b2c4-402c43589b0a",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.5249423384666443
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "clips",
+      "category": "unsupported",
+      "request": "Launch the chorus scene",
+      "outcome": "rejected",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 4.165177375005442,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.1459345840048627,
+      "bridge_seconds": 0.0,
+      "reason": "That operation is outside the supported transport, tempo, volume, ordinary pan, mute, solo and engine-undo actions.",
+      "observed_changes": []
+    }
+  ],
+  "final_raw_mismatches": [],
+  "all_original_raw_controls_restored": true,
+  "all_cases_correct": true
+}

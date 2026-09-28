@@ -1,0 +1,159 @@
+{
+  "protocol": 2,
+  "rows": [
+    {
+      "id": "mute",
+      "category": "supported",
+      "request": "Put the Bass track on mute",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.1395461249994696,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5247517919997335,
+      "bridge_seconds": 1.2124234170041746,
+      "reason": "applied: mute \u2014 Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d]: Set own mute state\n  Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d] mute: off \u2192 on\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "d38e9cc8-5c66-445f-bca8-33b313ec384d",
+          "control": "mute",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "unmute",
+      "category": "supported",
+      "request": "Disable mute on the Bass track",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.099611500001629,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5654436249969876,
+      "bridge_seconds": 1.1345910409945645,
+      "reason": "applied: mute \u2014 Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d]: Set own mute state\n  Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d] mute: on \u2192 off",
+      "observed_changes": [
+        {
+          "track_id": "d38e9cc8-5c66-445f-bca8-33b313ec384d",
+          "control": "mute",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "mute-noop",
+      "category": "supported",
+      "request": "Switch mute on for Bass",
+      "outcome": "no_change",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.10875125000166,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.6189608339991537,
+      "bridge_seconds": 1.090205500004231,
+      "reason": "no_change: mute \u2014 Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d]: Already satisfied\n  Target remains muted.",
+      "observed_changes": []
+    },
+    {
+      "id": "solo-add",
+      "category": "supported",
+      "request": "Add the Bass track to the current solos",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.1498402080032974,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5678158329974394,
+      "bridge_seconds": 1.1705152919967077,
+      "reason": "applied: solo \u2014 Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d]: Set target solo only\n  Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d] solo: off \u2192 on\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "d38e9cc8-5c66-445f-bca8-33b313ec384d",
+          "control": "solo",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "unsolo",
+      "category": "supported",
+      "request": "Clear the Bass track's solo flag",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.250219958004891,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.6297039999990375,
+      "bridge_seconds": 1.1886120830022264,
+      "reason": "applied: solo \u2014 Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d]: Set target solo only\n  Bass [d38e9cc8-5c66-445f-bca8-33b313ec384d] solo: on \u2192 off\n  Target remains muted.",
+      "observed_changes": [
+        {
+          "track_id": "d38e9cc8-5c66-445f-bca8-33b313ec384d",
+          "control": "solo",
+          "before_raw": true,
+          "after_raw": false
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "solo-mode",
+      "category": "ambiguous",
+      "request": "Put the Bass track in solo",
+      "outcome": "clarification",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 1.9787609580016579,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "interpretation_seconds": 0.5195001659958507,
+      "bridge_seconds": 0.0,
+      "reason": "Clarification required: Should solo be additive or exclusive?\n  1. Additive: leave other solos unchanged\n  2. Exclusive within supported audio/MIDI tracks",
+      "observed_changes": []
+    }
+  ],
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "batch": [
+    25,
+    37
+  ],
+  "driver_error": "('rejected', 'Choose additive or exclusive solo; targeted unsolo takes no mode')",
+  "unresolved": null,
+  "restoration_error": "('rejected', 'Choose additive or exclusive solo; targeted unsolo takes no mode')"
+}

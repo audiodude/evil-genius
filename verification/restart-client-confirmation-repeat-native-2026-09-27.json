@@ -1,0 +1,25 @@
+{
+  "kind": "second-no-relaunch-jev-restart",
+  "setup_play": "applied",
+  "setup_stopped_position": 12.994467120181406,
+  "restart": {
+    "outcome": "applied",
+    "reason": "Restart verified by terminal-clock native readback; native timing acknowledgement was unverified",
+    "text": "applied: restart \u2014 song: Restart verified by terminal-clock native readback; native timing acknowledgement was unverified\n  song playing: off \u2192 on\n  song song_time: 12.9945 \u2192 3.8049",
+    "position": 3.8048978303442587,
+    "elapsed": 4.227461041009519,
+    "reconciled": true,
+    "model": "jev-1.13.0"
+  },
+  "stop": {
+    "outcome": "applied",
+    "position": 8.871836605854464
+  },
+  "final": {
+    "position": 8.871836605854464,
+    "playing": false,
+    "recording": false,
+    "unresolved": null
+  },
+  "raw_differences": []
+}

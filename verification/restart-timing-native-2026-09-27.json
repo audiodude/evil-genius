@@ -1,0 +1,95 @@
+{
+  "kind": "post-reload-native-restart-timing",
+  "declaration": "no",
+  "rows": [
+    {
+      "case": {
+        "id": "restart",
+        "category": "supported",
+        "request": "Restart playback at the beginning of the song",
+        "outcome": "unverified",
+        "correct": false,
+        "wrong_mutation": false,
+        "elapsed": 4.01766791701084,
+        "model": "jev-1.13.0",
+        "failures": [
+          "Unexpected outcome unverified"
+        ],
+        "live_version": "12.4.6",
+        "track_count": 64,
+        "sync_declaration": "no",
+        "interpretation_seconds": 0.2706661670090398,
+        "bridge_seconds": 2.447542292007711,
+        "reason": "unverified: restart \u2014 song: Song-position seek had no immediate native readback; current partial state reconciled, no replay; previous undo slot preserved\n  Known partial effect: song playing: off \u2192 on\n  Known partial effect: song song_time: 104.22 \u2192 2.99826",
+        "observed_changes": [],
+        "observed_transport": {
+          "before": {
+            "playing": false,
+            "song_time": 104.2199847027972
+          },
+          "after": {
+            "playing": true,
+            "song_time": 5.2182613467881325
+          },
+          "observation_seconds": 6.416500999999698
+        }
+      },
+      "calls": [
+        {
+          "operation": "snapshot",
+          "elapsed": 1.2866572499915492,
+          "outcome": null,
+          "reason": null
+        },
+        {
+          "operation": "snapshot",
+          "elapsed": 1.2993352499906905,
+          "outcome": null,
+          "reason": null
+        },
+        {
+          "operation": "execute",
+          "elapsed": 1.1483132499997737,
+          "outcome": "unverified",
+          "reason": "Song-position seek had no immediate native readback"
+        },
+        {
+          "operation": "reconcile",
+          "elapsed": 1.299090915999841,
+          "outcome": "unverified",
+          "reason": "Song-position seek had no immediate native readback; current partial state reconciled, no replay; previous undo slot preserved"
+        },
+        {
+          "operation": "snapshot",
+          "elapsed": 1.1120355000020936,
+          "outcome": null,
+          "reason": null
+        }
+      ]
+    }
+  ],
+  "instance": "2d1ed782-8921-4ca1-8ecb-02f1e6448684",
+  "session": "465de0c3-e8fe-4f57-9ce0-8fd6ecab185a",
+  "initial_position": 104.2199847027972,
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "after_restart": {
+    "playing": true,
+    "position": 7.838261346788133,
+    "recording": false,
+    "reason": "",
+    "unresolved": null
+  },
+  "cleanup_stop": {
+    "outcome": "applied",
+    "text": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+    "elapsed": 2.939551957999356
+  },
+  "final": {
+    "playing": false,
+    "position": 15.678669510053439,
+    "recording": false,
+    "reason": "",
+    "unresolved": null
+  },
+  "raw_differences": []
+}

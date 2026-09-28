@@ -1,0 +1,463 @@
+{
+  "kind": "real-Jev-Suite-protocol3-sync-declaration-and-song-operations",
+  "protocol": 3,
+  "live_version": "12.4.6",
+  "python_version": "3.11.6",
+  "track_count": 64,
+  "user_declaration": "no",
+  "setup": [
+    {
+      "request": "Set the tempo to 125 BPM",
+      "outcome": "clarification",
+      "elapsed": 1.5646087089990033,
+      "text": "Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.",
+      "result": null
+    },
+    {
+      "request": "No",
+      "outcome": "applied",
+      "elapsed": 4.0999021250027,
+      "text": "applied: tempo \u2014 song: Set tempo to 125.0 BPM\n  song tempo: 120 BPM \u2192 125 BPM",
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "76a4b687-ad8a-4165-a0ba-1116ae79bc76",
+        "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+        "outcome": "applied",
+        "reason": "Set tempo to 125.0 BPM",
+        "operation": "tempo",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "tempo",
+            "before": 120.0,
+            "after": 125.0,
+            "unit": "BPM",
+            "before_raw": 120.0,
+            "after_raw": 125.0
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": {
+          "_type": "UndoRecord",
+          "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+          "request_id": "76a4b687-ad8a-4165-a0ba-1116ae79bc76",
+          "values": [
+            {
+              "_type": "UndoValue",
+              "target": null,
+              "control": "tempo",
+              "raw": 120.0
+            }
+          ]
+        },
+        "needs_absolute": false,
+        "reconciled": false
+      }
+    },
+    {
+      "request": "undo",
+      "outcome": "applied",
+      "elapsed": 2.600184499999159,
+      "text": "applied: undo \u2014 song: Restore recorded raw values, overwriting any intervening manual edits\n  song tempo: 125 BPM \u2192 120 BPM",
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "bb90b0ec-3e4c-4dd2-a761-ee3aeea311f6",
+        "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+        "outcome": "applied",
+        "reason": "Restore recorded raw values, overwriting any intervening manual edits",
+        "operation": "undo",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "tempo",
+            "before": 125.0,
+            "after": 120.0,
+            "unit": "BPM",
+            "before_raw": 125.0,
+            "after_raw": 120.0
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": false
+      }
+    },
+    {
+      "request": "Stop playback",
+      "outcome": "applied",
+      "elapsed": 6.1197607920039445,
+      "text": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "390d526d-592d-45dc-914d-b75a00ea5163",
+        "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+        "outcome": "applied",
+        "reason": "Stop playback without rewinding or stopping all clips",
+        "operation": "stop",
+        "target": null,
+        "changes": [
+          {
+            "_type": "Change",
+            "target": null,
+            "control": "playing",
+            "before": true,
+            "after": false,
+            "unit": "",
+            "before_raw": true,
+            "after_raw": false
+          }
+        ],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": true
+      }
+    },
+    {
+      "request": "sync",
+      "outcome": "clarification",
+      "elapsed": 1.3983245420022286,
+      "text": "Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.",
+      "result": null
+    },
+    {
+      "request": "Yes",
+      "outcome": "utility",
+      "elapsed": 2.8000488329998916,
+      "text": "External synchronization declaration: yes. Use sync before changing settings; native guards remain active.",
+      "result": null
+    },
+    {
+      "request": "Set the tempo to 130 BPM",
+      "outcome": "rejected",
+      "elapsed": 2.949601457999961,
+      "text": "rejected: tempo \u2014 song: Tempo is externally governed or synchronization state is unknown",
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "7e3df7cf-6057-44a8-b05b-f61d76c7f122",
+        "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+        "outcome": "rejected",
+        "reason": "Tempo is externally governed or synchronization state is unknown",
+        "operation": "tempo",
+        "target": null,
+        "changes": [],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": false
+      }
+    },
+    {
+      "request": "Start playback",
+      "outcome": "rejected",
+      "elapsed": 2.4384710419981275,
+      "text": "rejected: play \u2014 song: Transport is externally governed or synchronization state is unknown",
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "3d2a6ed3-4891-4259-9f3f-518a5dcd1648",
+        "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+        "outcome": "rejected",
+        "reason": "Transport is externally governed or synchronization state is unknown",
+        "operation": "play",
+        "target": null,
+        "changes": [],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": false
+      }
+    },
+    {
+      "request": "sync",
+      "outcome": "clarification",
+      "elapsed": 1.3998522500041872,
+      "text": "Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.",
+      "result": null
+    },
+    {
+      "request": "Not sure",
+      "outcome": "utility",
+      "elapsed": 2.799932499998249,
+      "text": "External synchronization declaration: unsure. Use sync before changing settings; native guards remain active.",
+      "result": null
+    },
+    {
+      "request": "Set the tempo to 130 BPM",
+      "outcome": "rejected",
+      "elapsed": 2.820108917003381,
+      "text": "rejected: tempo \u2014 song: Tempo is externally governed or synchronization state is unknown",
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "94639744-0c22-424d-a5d2-f874fed44f3b",
+        "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+        "outcome": "rejected",
+        "reason": "Tempo is externally governed or synchronization state is unknown",
+        "operation": "tempo",
+        "target": null,
+        "changes": [],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": false
+      }
+    },
+    {
+      "request": "Start playback",
+      "outcome": "rejected",
+      "elapsed": 2.8089610419992823,
+      "text": "rejected: play \u2014 song: Transport is externally governed or synchronization state is unknown",
+      "result": {
+        "_type": "ExecutionResult",
+        "request_id": "101c64c0-0d4f-419d-9e1c-674b177f0f7a",
+        "session_id": "2acc3b06-0e2e-4ade-9cfc-9230dab99926",
+        "outcome": "rejected",
+        "reason": "Transport is externally governed or synchronization state is unknown",
+        "operation": "play",
+        "target": null,
+        "changes": [],
+        "partial_effects": [],
+        "remaining_solos": [],
+        "undo_record": null,
+        "needs_absolute": false,
+        "reconciled": false
+      }
+    },
+    {
+      "request": "sync",
+      "outcome": "clarification",
+      "elapsed": 1.4099836660025176,
+      "text": "Are you using external synchronization? Include Ableton Link, Tempo Follower, and MIDI clock/start-stop receiving AND sending.\n  1. No \u2014 none of these are in use\n  2. Yes\n  3. Not sure\nOnly No permits otherwise-safe tempo/transport changes. Native unsafe evidence still overrides No. Use sync before changing these settings; reconnect/restart/set change clears this declaration.",
+      "result": null
+    },
+    {
+      "request": "No",
+      "outcome": "utility",
+      "elapsed": 2.8008240000053775,
+      "text": "External synchronization declaration: no. Use sync before changing settings; native guards remain active.",
+      "result": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "t-default",
+      "category": "supported",
+      "request": "Raise the song tempo",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.7000793749975855,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2859608339931583,
+      "bridge_seconds": 1.0144479580048937,
+      "reason": "applied: tempo \u2014 song: Set tempo to 130.0 BPM\n  song tempo: 120 BPM \u2192 130 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 130.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-slight",
+      "category": "supported",
+      "request": "Ease the song tempo down slightly",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.5006921669992153,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.3070597080004518,
+      "bridge_seconds": 0.893529832996137,
+      "reason": "applied: tempo \u2014 song: Set tempo to 115.0 BPM\n  song tempo: 120 BPM \u2192 115 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 115.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-large",
+      "category": "supported",
+      "request": "Increase the song tempo a lot",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.7000182920019142,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2621662500023376,
+      "bridge_seconds": 1.1381391670001904,
+      "reason": "applied: tempo \u2014 song: Set tempo to 140.0 BPM\n  song tempo: 120 BPM \u2192 140 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 140.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-exact",
+      "category": "supported",
+      "request": "Make the song tempo 127.5 BPM",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.8008667079993756,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2613972919934895,
+      "bridge_seconds": 1.1388005420012632,
+      "reason": "applied: tempo \u2014 song: Set tempo to 127.5 BPM\n  song tempo: 120 BPM \u2192 127.5 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 127.5
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "t-relative",
+      "category": "supported",
+      "request": "Take seven BPM off the tempo",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.809899291001784,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.3279247079990455,
+      "bridge_seconds": 1.0725444159979816,
+      "reason": "applied: tempo \u2014 song: Set tempo to 113.0 BPM\n  song tempo: 120 BPM \u2192 113 BPM",
+      "observed_changes": [
+        {
+          "track_id": null,
+          "control": "tempo",
+          "before_raw": 120.0,
+          "after_raw": 113.0
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "play",
+      "category": "supported",
+      "request": "Continue the song from its current position",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 4.200261625002895,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.29634345899830805,
+      "bridge_seconds": 2.5038306249989546,
+      "reason": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+      "observed_changes": []
+    },
+    {
+      "id": "stop",
+      "category": "supported",
+      "request": "Stop the transport without rewinding",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture recording: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no"
+    },
+    {
+      "id": "restart",
+      "category": "supported",
+      "request": "Restart playback at the beginning of the song",
+      "outcome": "fixture_mismatch",
+      "correct": false,
+      "wrong_mutation": false,
+      "elapsed": 0.0,
+      "model": null,
+      "failures": [
+        "Fixture recording: expected False, observed None"
+      ],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no"
+    }
+  ],
+  "original_tempo_raw": 120.0,
+  "original_song_time": 0.0,
+  "corpus_sha256": "18c2472e72b9b7796ecb827ac06f4e712baec528f1e1fcb70621efe9c9f7d983",
+  "measurement_note": "Supplemental protocol-3 evaluation of previously unavailable cases; not pooled with or replacing the protocol-2 first holdout.",
+  "playing_observation": {
+    "recording": null
+  },
+  "unresolved": null,
+  "final_raw_mismatches": [],
+  "all_original_mixer_and_tempo_raw_restored": true,
+  "final_playing": false,
+  "final_song_time": 22.665578231292518,
+  "final_sync_declaration": "no",
+  "native_tempo_governed": null,
+  "native_transport_governed": null
+}

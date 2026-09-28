@@ -1,0 +1,409 @@
+{
+  "kind": "real-Suite-clean-recording-transport-profile",
+  "protocol": 3,
+  "user_declaration": "no",
+  "live_version": "12.4.6",
+  "track_count": 64,
+  "original_position": 22.665578231292518,
+  "development": [
+    {
+      "request": "Resume playback",
+      "outcome": "applied",
+      "elapsed": 4.299472999999125,
+      "interpretation_seconds": 0.3469895410016761,
+      "bridge_seconds": 2.552397125000425,
+      "text": "applied: play \u2014 song: Resume playback at the current song position\n  song playing: off \u2192 on",
+      "before_playing": false,
+      "after_playing": true,
+      "before_position": 22.665578231292518,
+      "after_position": 28.248208616780047,
+      "recording": null,
+      "rpcs": [
+        {
+          "operation": "snapshot",
+          "outcome": null,
+          "seconds": 1.3999036660025013,
+          "phases": [
+            {
+              "phase": "send",
+              "seconds": 5.7666999055072665e-05
+            },
+            {
+              "phase": "receive_header",
+              "bytes": 4,
+              "seconds": 1.3959242920027464
+            },
+            {
+              "phase": "receive_body",
+              "bytes": 5200,
+              "seconds": 1.1042000551242381e-05
+            }
+          ]
+        },
+        {
+          "operation": "execute",
+          "outcome": "unverified",
+          "seconds": 1.1520782910010894,
+          "phases": [
+            {
+              "phase": "send",
+              "seconds": 4.7166999138426036e-05
+            },
+            {
+              "phase": "receive_header",
+              "bytes": 4,
+              "seconds": 1.148519499998656
+            },
+            {
+              "phase": "receive_body",
+              "bytes": 5300,
+              "seconds": 1.3124998076818883e-05
+            }
+          ]
+        },
+        {
+          "operation": "reconcile",
+          "outcome": "applied",
+          "seconds": 1.4002803749972372,
+          "phases": [
+            {
+              "phase": "send",
+              "seconds": 4.2583000322338194e-05
+            },
+            {
+              "phase": "receive_header",
+              "bytes": 4,
+              "seconds": 1.3968053749995306
+            },
+            {
+              "phase": "receive_body",
+              "bytes": 5446,
+              "seconds": 1.1791002179961652e-05
+            }
+          ]
+        },
+        {
+          "operation": "snapshot",
+          "outcome": null,
+          "seconds": 1.4098749170007068,
+          "phases": [
+            {
+              "phase": "send",
+              "seconds": 4.325000190874562e-05
+            },
+            {
+              "phase": "receive_header",
+              "bytes": 4,
+              "seconds": 1.406645208997361
+            },
+            {
+              "phase": "receive_body",
+              "bytes": 5202,
+              "seconds": 1.570799940964207e-05
+            }
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "_type": "Change",
+          "target": null,
+          "control": "playing",
+          "before": false,
+          "after": true,
+          "unit": "",
+          "before_raw": false,
+          "after_raw": true
+        }
+      ],
+      "partial_effects": []
+    }
+  ],
+  "heldout_supplement": [],
+  "verification_error": "Playback recording fixture is still unknown/active",
+  "unresolved": null,
+  "cleanup_stop": {
+    "outcome": "applied",
+    "text": "applied: stop \u2014 song: Stop playback without rewinding or stopping all clips\n  song playing: on \u2192 off",
+    "elapsed": 4.199628542002756
+  },
+  "final_playing": false,
+  "final_position": 36.884897959183675,
+  "final_recording": false,
+  "final_raw_mismatches": [],
+  "all_rpcs": [
+    {
+      "operation": "snapshot",
+      "outcome": null,
+      "seconds": 0.9744892499948037,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 4.729200009023771e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 0.9717665839998517
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5204,
+          "seconds": 1.4082994312047958e-05
+        }
+      ]
+    },
+    {
+      "operation": "confirm_disposable",
+      "outcome": null,
+      "seconds": 1.3999239170007058,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 4.28749990533106e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.39759362499899
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5192,
+          "seconds": 7.916998583823442e-06
+        }
+      ]
+    },
+    {
+      "operation": "declare_sync",
+      "outcome": null,
+      "seconds": 1.3009533340009511,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 3.620800271164626e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.2975831669973559
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5200,
+          "seconds": 1.2500000593718141e-05
+        }
+      ]
+    },
+    {
+      "operation": "snapshot",
+      "outcome": null,
+      "seconds": 1.3901766250055516,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 5.162500019650906e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.3864650830000755
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5200,
+          "seconds": 1.208300091093406e-05
+        }
+      ]
+    },
+    {
+      "operation": "snapshot",
+      "outcome": null,
+      "seconds": 1.3999036660025013,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 5.7666999055072665e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.3959242920027464
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5200,
+          "seconds": 1.1042000551242381e-05
+        }
+      ]
+    },
+    {
+      "operation": "execute",
+      "outcome": "unverified",
+      "seconds": 1.1520782910010894,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 4.7166999138426036e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.148519499998656
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5300,
+          "seconds": 1.3124998076818883e-05
+        }
+      ]
+    },
+    {
+      "operation": "reconcile",
+      "outcome": "applied",
+      "seconds": 1.4002803749972372,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 4.2583000322338194e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.3968053749995306
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5446,
+          "seconds": 1.1791002179961652e-05
+        }
+      ]
+    },
+    {
+      "operation": "snapshot",
+      "outcome": null,
+      "seconds": 1.4098749170007068,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 4.325000190874562e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.406645208997361
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5202,
+          "seconds": 1.570799940964207e-05
+        }
+      ]
+    },
+    {
+      "operation": "snapshot",
+      "outcome": null,
+      "seconds": 1.4998887080000713,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 4.691699723480269e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.4963128749950556
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5202,
+          "seconds": 1.5000005078036338e-05
+        }
+      ]
+    },
+    {
+      "operation": "snapshot",
+      "outcome": null,
+      "seconds": 1.2998337079989142,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 3.800000558840111e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.2964446249970933
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5201,
+          "seconds": 1.3457996828947216e-05
+        }
+      ]
+    },
+    {
+      "operation": "execute",
+      "outcome": "unverified",
+      "seconds": 1.1897197920043254,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 6.166700040921569e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.1863162090012338
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5302,
+          "seconds": 1.200000406242907e-05
+        }
+      ]
+    },
+    {
+      "operation": "reconcile",
+      "outcome": "applied",
+      "seconds": 1.3997793749949778,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 5.299999611452222e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.3965577089984436
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5527,
+          "seconds": 9.958996088244021e-06
+        }
+      ]
+    },
+    {
+      "operation": "snapshot",
+      "outcome": null,
+      "seconds": 1.4004424169979757,
+      "phases": [
+        {
+          "phase": "send",
+          "seconds": 5.100000271340832e-05
+        },
+        {
+          "phase": "receive_header",
+          "bytes": 4,
+          "seconds": 1.3966852920057136
+        },
+        {
+          "phase": "receive_body",
+          "bytes": 5200,
+          "seconds": 1.5792000340297818e-05
+        }
+      ]
+    }
+  ]
+}

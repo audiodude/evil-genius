@@ -1,0 +1,214 @@
+{
+  "corpus": "held-out-native-final-2026-09-27",
+  "corpus_sha256": "de86a9027d569c7a2284abd24af13acc22260b7753801f6fb16609b9238ab0bd",
+  "samples": 6,
+  "corpus_samples": 49,
+  "unrun_samples": 43,
+  "supported_samples": 6,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 6,
+  "automatic_correct_rate": 0.18181818181818182,
+  "warm_verified_latency_samples": 6,
+  "warm_verified_p95_seconds": 3.9317957080202177,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 6
+  },
+  "clarification_rate": 0.0,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "v-default",
+      "category": "supported",
+      "request": "Turn the Bass fader up",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.9317957080202177,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 1.424206249997951,
+      "bridge_seconds": 1.2100170420017093,
+      "reason": "applied: volume \u2014 Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d]: Set volume to -9.0 dB\n  Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d] volume: -12 dB \u2192 -9 dB",
+      "observed_changes": [
+        {
+          "track_id": "d494d9a7-b492-4cec-b9d2-5286469b8c6d",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.624942421913147
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-slight",
+      "category": "supported",
+      "request": "Turn Bass up just a little",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.799421000003349,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4273982090235222,
+      "bridge_seconds": 1.0718320409941953,
+      "reason": "applied: volume \u2014 Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d]: Set volume to -11.0 dB\n  Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d] volume: -12 dB \u2192 -11 dB",
+      "observed_changes": [
+        {
+          "track_id": "d494d9a7-b492-4cec-b9d2-5286469b8c6d",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.574942409992218
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-large",
+      "category": "supported",
+      "request": "Give Bass a big volume boost",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0370872920029797,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.4713965420087334,
+      "bridge_seconds": 1.1666931250074413,
+      "reason": "applied: volume \u2014 Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d]: Set volume to -6.0 dB\n  Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d] volume: -12 dB \u2192 -6 dB",
+      "observed_changes": [
+        {
+          "track_id": "d494d9a7-b492-4cec-b9d2-5286469b8c6d",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.699999988079071
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down",
+      "category": "supported",
+      "request": "Turn down the Bass fader",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.84949804097414,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.42556345800403506,
+      "bridge_seconds": 1.1148142500023823,
+      "reason": "applied: volume \u2014 Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d]: Set volume to -15.0 dB\n  Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d] volume: -12 dB \u2192 -15 dB",
+      "observed_changes": [
+        {
+          "track_id": "d494d9a7-b492-4cec-b9d2-5286469b8c6d",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.47494229674339294
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down-slight",
+      "category": "supported",
+      "request": "Lower Bass a touch",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.901879791985266,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.41026845897431485,
+      "bridge_seconds": 1.192642416979652,
+      "reason": "applied: volume \u2014 Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d]: Set volume to -13.0 dB\n  Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d] volume: -12 dB \u2192 -13 dB",
+      "observed_changes": [
+        {
+          "track_id": "d494d9a7-b492-4cec-b9d2-5286469b8c6d",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.5249423384666443
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    },
+    {
+      "id": "v-down-large",
+      "category": "supported",
+      "request": "Make Bass much quieter",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 3.0200550419976935,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.46057183397351764,
+      "bridge_seconds": 1.1590740410028957,
+      "reason": "applied: volume \u2014 Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d]: Set volume to -18.0 dB\n  Bass [d494d9a7-b492-4cec-b9d2-5286469b8c6d] volume: -12 dB \u2192 -18 dB",
+      "observed_changes": [
+        {
+          "track_id": "d494d9a7-b492-4cec-b9d2-5286469b8c6d",
+          "control": "volume",
+          "before_raw": 0.5499998927116394,
+          "after_raw": 0.39999979734420776
+        }
+      ],
+      "restoration": {
+        "outcome": "applied",
+        "raw_mismatches": []
+      }
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 10.936598639455783,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "fresh frozen prompts; earlier fixture oracles reused; no tuning after freeze"
+}

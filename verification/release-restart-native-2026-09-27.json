@@ -1,0 +1,69 @@
+{
+  "corpus": "release-heldout-2026-09-27",
+  "corpus_sha256": "7ababe02ce9b63b0191362e5dbbea4630d0b52d86f44205726b51b77e3f530a5",
+  "samples": 1,
+  "corpus_samples": 49,
+  "unrun_samples": 48,
+  "supported_samples": 1,
+  "corpus_supported_samples": 33,
+  "automatic_correct": 1,
+  "automatic_correct_rate": 0.030303030303030304,
+  "warm_verified_latency_samples": 1,
+  "warm_verified_p95_seconds": 2.9182558330066968,
+  "wrong_mutations": 0,
+  "outcomes": {
+    "applied": 1
+  },
+  "clarification_rate": 0.0,
+  "models": [
+    "jev-1.13.0"
+  ],
+  "live_versions": [
+    "12.4.6"
+  ],
+  "track_counts": [
+    64
+  ],
+  "release_pass": false,
+  "rows": [
+    {
+      "id": "restart",
+      "category": "supported",
+      "request": "Restart song playback from the very beginning",
+      "outcome": "applied",
+      "correct": true,
+      "wrong_mutation": false,
+      "elapsed": 2.9182558330066968,
+      "model": "jev-1.13.0",
+      "failures": [],
+      "live_version": "12.4.6",
+      "track_count": 64,
+      "sync_declaration": "no",
+      "interpretation_seconds": 0.2605510000139475,
+      "bridge_seconds": 1.3390551249904092,
+      "reason": "applied: restart \u2014 song: Start playback from song beginning, not the start marker or loop start\n  song playing: off \u2192 on\n  song song_time: 35.5824 \u2192 0.171293",
+      "observed_changes": [],
+      "observed_transport": {
+        "before": {
+          "playing": false,
+          "song_time": 35.58240374952429
+        },
+        "after": {
+          "playing": true,
+          "song_time": 2.7712925170068026
+        },
+        "observation_seconds": 5.540629750001244
+      }
+    }
+  ],
+  "errors": [],
+  "final": {
+    "playing": false,
+    "recording": false,
+    "position": 11.00625850340136,
+    "unresolved": null,
+    "all_original_raw_controls_restored": true
+  },
+  "sync_declaration": "no",
+  "classification": "post-development-repair fresh frozen prompts; fixture oracles reused; no tuning after freeze"
+}
