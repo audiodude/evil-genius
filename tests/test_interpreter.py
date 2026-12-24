@@ -301,12 +301,29 @@ def test_ambiguous_bare_solo_continues_with_grounded_previous_target(snapshot):
     assert {c.command.target for c in choice_result.choices} == {snapshot.tracks[0].ref}
 
 
-@pytest.mark.parametrize("scope", ["compound", "unsupported"])
-def test_rejected_whole_request_never_produces_supported_fragment(snapshot, scope):
+@pytest.mark.parametrize(
+    "scope,text",
+    [
+        ("compound", "Raise Bass and export it"),
+        ("unsupported", "Raise Bass and export it"),
+        ("contextual", "With Bass muted, raise its fader by 6 dB"),
+    ],
+)
+def test_rejected_whole_request_never_produces_supported_fragment(snapshot, scope, text):
     client = Decisions(scope=scope)
-    result = Interpreter(client).interpret("Raise Bass and export it", snapshot)
+    result = Interpreter(client).interpret(text, snapshot)
     assert result.outcome == "rejected"
     assert result.command is None
+    assert not result.choices
+
+
+def test_uncertain_contextual_scope_never_resumes_a_command_fragment(snapshot):
+    client = Decisions(scope="contextual", mode="relative", quantity="quantity_0")
+    client.low.add("scope")
+    result = Interpreter(client).interpret("With Bass muted, raise it by 6 dB", snapshot)
+    assert result.outcome == "clarification"
+    assert result.command is None
+    assert not result.choices
 
 
 def test_relevant_state_excludes_raw_project_paths_and_unrelated_controls(snapshot):

@@ -298,16 +298,17 @@ class Interpreter:
             },
             {
                 "scope": choice(
-                    "Classify the entire command in `request` against `supported_actions`. Choose single for one supported operation, even if its target or amount needs clarification. A description of the track's existing state is not a second action.",
+                    "Classify the entire command in `request` against `supported_actions`. Choose contextual when a clause states an existing condition or prerequisite for an instruction, even if the instruction alone is supported. Do not strip that clause and execute the remainder. Names, group membership, and additive-solo wording identify a target or operation, not a condition. Otherwise choose single for one supported operation, even if its target or amount needs clarification.",
                     {
-                        "single": "One play, stop/pause, restart, tempo, volume/level, ordinary pan, mute/unmute, solo/unsolo, or undo request. Additive solo (also/as well) and exclusive solo each count as one operation, not multiple targets. Being muted describes current state, not an extra mute request.",
+                        "single": "One direct play, stop/pause, restart, tempo, volume/level, ordinary pan, mute/unmute, solo/unsolo, or undo request, without a current-condition or prerequisite clause. Ordinary pan includes numeric stereo positions: a number followed by L or R is a destination, not a separate channel edit. A track in a named group and additive/exclusive solo remain single operations.",
+                        "contextual": "An instruction accompanied by a clause asserting current conditions or prerequisites: 'with Bass muted, raise its fader', 'now that playback is stopped, mute Bass', 'lower Bass while it is muted', or 'if Bass is muted, raise it'. This is not a direct command. Merely identifying Bass in the Drums group or adding Bass to existing solos is not contextual.",
                         "compound": "Requests two or more separate changes, including edits to two targets, sequencing, or supported plus unsupported actions. Do not execute any fragment.",
-                        "unsupported": "Clip/scene launching or editing, MIDI/device/arrangement edits, recording, export/save, arbitrary seek, split-stereo or separate left-channel/right-channel pan, automation override, or any other excluded action. Clip/scene launch is not song transport.",
+                        "unsupported": "Clip/scene launching or editing, MIDI/device/arrangement edits, recording, export/save, arbitrary seek, split-stereo or separate left-channel/right-channel pan, automation override, or any other excluded action. Numeric L/R stereo destinations are ordinary supported pan, not split-channel edits. Clip/scene launch is not song transport.",
                         "unclear": "No actionable intent, a question instead of a command, or an unclear/incomplete operation.",
                     },
                 ),
                 "operation": choice(
-                    "Which action in `supported_actions` matches the entire command in `request`? Pause playback means stop, not play plus stop. Volume includes turning a track up/down or making it louder/quieter, even when it is already muted; an existing mute state is not a request to change mute. L/R stereo positions mean pan; adding to or removing from solos means solo.",
+                    "Which action in `supported_actions` matches the command in `request`? Scope separately determines whether contextual or compound wording is allowed. Pause playback means stop, not play plus stop. Volume includes turning a track up/down or making it louder/quieter. L/R stereo positions mean pan; adding to or removing from solos means solo.",
                     {
                         **{
                             name: {"requested_intents": spec["intents"]}
@@ -320,6 +321,11 @@ class Interpreter:
             },
         )
         scope = self._need(route, "scope", "Please request one supported operation at a time.")
+        if scope == "contextual":
+            raise _Reject(
+                "Please give the command directly, without restating current conditions "
+                "or prerequisites. For example: 'Raise Bass by 6 dB.' Nothing was changed."
+            )
         if scope == "compound":
             raise _Reject(
                 "Compound requests are not supported; no fragment was executed. Request one operation on one target."
@@ -377,11 +383,11 @@ class Interpreter:
                 },
                 {
                     "reference": choice(
-                        "Read only the request. How does it identify the track to change?",
+                        "Classify only how the request refers to its target, not whether that target can be resolved. A backward reference is previous even though this question contains no conversation history; code separately validates the saved target. An explicitly named target takes precedence over a backward reference.",
                         {
-                            "explicit": "It names or describes a track or instrument, such as bass, drums, keys, vocals, or a group child.",
-                            "previous": "It refers back with it, its, that track, or the same track, rather than naming a target.",
-                            "missing": "It neither names/describes a target nor refers back with a pronoun.",
+                            "explicit": "The request names or describes a track or instrument, such as bass, drums, keys, vocals, or a group child.",
+                            "previous": "The target is referred to by 'it', 'its', 'that track', or 'the same track', without naming a different target. This is a backward reference, not a missing reference.",
+                            "missing": "No target name, description, or backward reference occurs in the request. Do not choose this merely because a pronoun's earlier referent is absent from this question.",
                         },
                     )
                 },

@@ -53,11 +53,14 @@ Read-only inspection of excluded tracks is permitted when needed to explain rout
 - Split-stereo pan editing or automatic pan-mode changes.
 - Automation editing or deliberate automation override.
 - Compound natural-language requests and dependent plans.
+- Commands with clauses restating current conditions or prerequisites (“with X…, do Y”, “now that X…, do Y”, “while X…”, “if X…”), whether before or after the instruction.
 - Stronger-model fallback, generated Python execution, and GUI-control fallback.
 - Undo history, redo, or indiscriminate use of Live's global undo stack.
 - Audio analysis or promises that a control change makes a signal audible.
 
 One semantic operation may change several properties: exclusive solo is still one operation. This does not permit a request such as “lower Drums and raise Bass.” Reject or clarify a compound request without executing its supported fragments.
+
+Give commands directly. A confidently classified contextual request is rejected with corrective guidance: “Please give the command directly, without restating current conditions or prerequisites. For example: 'Raise Bass by 6 dB.' Nothing was changed.” Never strip the condition and execute the remainder, create a resumable fragment, or ask the user to confirm the asserted condition. Uncertain scope still requires clarification without execution. Track-identifying names and group membership, and additive-solo wording, remain supported; actual state-dependent behavior is determined from fresh Live state, not user assertions.
 
 ## 3. Architecture and trust boundary
 
@@ -323,6 +326,7 @@ Acceptance must exercise the real terminal-to-Jev-to-Live-to-readback path on a 
 - Report the initial synchronization question/answer as session setup, separately from warm-command timing. Record the declaration used for each measured case; never fabricate No to meet a fixture prerequisite.
 - Report failures, timeouts, and clarification rates alongside latency. Do not discard failures and present only fast successes as overall performance.
 - Evaluate ambiguous, unsupported, guarded, and injected-failure cases separately: expected outcome is correct clarification/rejection/reconciliation, not automatic completion.
+- Under the revised direct-command contract, contextual clauses are unsupported cases requiring refusal guidance. Preserve old frozen corpora, hashes, and reports as historical evidence under their original contract; do not retroactively relabel them or recompute a passing score. A new acceptance corpus must cover contextual refusals and direct commands against the same varied native states.
 - Use timing breakdowns sufficient to distinguish Jev/network time from bridge execution/readback. No claimed speedup over Codex without a comparable measured baseline.
 
 ### Required behavioral scenarios
@@ -333,6 +337,8 @@ Acceptance must exercise the real terminal-to-Jev-to-Live-to-readback path on a 
 | “Turn up Bass a little,” muted | Only mute changes; fader preserved. |
 | “Turn down Bass,” muted | No change; “that is already muted”. |
 | “Raise Bass by 6 dB,” muted at −12 dB | Fader reads −6 dB; mute preserved and reported. |
+| Current-condition/prerequisite clause before or after a command | Refuse with direct-command guidance; no command fragment, pending action, or mutation. |
+| “Mute the bass in the Chorus group” | Group membership identifies the target; not a contextual refusal. |
 | Qualitative increase, unmuted fader at −∞ | Fader reads −24 dB, not −21 dB. |
 | Explicit relative increase from −∞ | Clarification requesting an absolute level; no mutation. |
 | Large relative pan right from 30L | Pan reads 20R. |
