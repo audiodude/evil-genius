@@ -9,7 +9,7 @@ import time
 from dataclasses import dataclass
 from urllib import error, request
 
-MODEL = "jev-1.13.0"
+MODEL = "jev-1.16.0"
 ENDPOINT = "https://api.typesafe.ai/v1/systemone"
 
 
@@ -60,7 +60,7 @@ def _probability(value) -> bool:
 def parse_response(payload: dict, questions: dict, elapsed: float) -> JevResponse:
     """Reject ungrounded, incomplete or internally inconsistent API responses."""
     if not isinstance(payload, dict) or payload.get("model") != MODEL:
-        raise JevError("TypeSafe did not return the pinned jev-1.13.0 model; no command created.")
+        raise JevError(f"TypeSafe did not return the pinned {MODEL} model; no command created.")
     answers = payload.get("answers")
     if not isinstance(answers, dict) or set(answers) != set(questions):
         raise JevError("TypeSafe returned an incomplete decision response; no command created.")

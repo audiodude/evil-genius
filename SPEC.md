@@ -279,7 +279,7 @@ Send TypeSafe only the command and minimum relevant structured state: candidate 
 
 Use environment-based credentials or an appropriate local secret source; never place API keys in the specification, command output, or checked-in configuration.
 
-Implementation recommendation: pin a versioned Jev model for acceptance and record the responding model version. The currently documented model is `jev-1.13.0`; moving aliases can change interpretation without a code change. Reevaluate interpretation gates when changing models.
+Implementation recommendation: pin a versioned Jev model for acceptance and record the responding model version. The currently pinned model is `jev-1.16.0`; moving aliases can change interpretation without a code change. Reevaluate interpretation gates when changing models.
 
 This release does not require permanent storage of raw requests, a preference-learning system, or telemetry infrastructure. Acceptance measurement needs timing and outcome evidence, not unrestricted project-data collection.
 
@@ -389,7 +389,7 @@ If a validation gate contradicts the contract, report the specific missing capab
 - [TypeSafe function-calling pattern](https://docs.typesafe.ai/cookbooks/function_calling)
 - [TypeSafe confidence semantics](https://docs.typesafe.ai/confidence)
 - [TypeSafe models and version pinning](https://docs.typesafe.ai/models)
-- [Jev 1.13 limitations](https://docs.typesafe.ai/model-jaggedness/jev-1.13)
+- [Jev limitations](https://docs.typesafe.ai/model-jaggedness)
 - [Ableton: installing third-party Remote Scripts](https://help.ableton.com/hc/en-us/articles/209072009-Installing-third-party-remote-scripts)
 - [Python Live API reference: DeviceParameter](https://github.com/PhotonicVelocity/LiveAPI/blob/main/content/12.3.6/modules/DeviceParameter.md)
 - [Python Live API reference: MixerDevice](https://github.com/PhotonicVelocity/LiveAPI/blob/main/content/12.3.6/modules/MixerDevice.md)

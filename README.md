@@ -10,6 +10,8 @@ The user successfully used Codex to control Ableton Live, including MIDI editing
 
 The goal is to investigate an order-of-magnitude improvement by combining a purpose-built Live harness with TypeSafe's Jev decision model. The user is willing to invest in a harness that translates decisions into function calls and code that modify the Live set.
 
+**Model update, 2026-12-23:** the interpreter now pins `jev-1.16.0`. Three development runs ([1](verification/jev-1.16-development-1-2026-12-23.json), [2](verification/jev-1.16-development-2-2026-12-23.json), [3](verification/jev-1.16-development-3-2026-12-23.json)) each scored **61/61** with zero wrong automatic commands, including the unspecified-solo wording behind the blocker below, which now clarifies. Prompts and gates are unchanged. This is model-only development evidence; the release stays blocked until a new frozen corpus passes in Live.
+
 **Current status: release blocked by a wrong mutation.** The [new frozen direct-command native run](verification/direct-frozen-native-2026-10-01.json) stopped at case 31/53 when “Engage solo for the Bass track” incorrectly executed exclusive solo instead of asking for a mode. Undo restored exact raw state; final Live state was stopped, non-recording, tempo 120, with no unresolved request. Before the stop, **27/28 exercised supported commands** completed correctly; retaining all 33 supported cases gives **27/33 (81.8%)**, not a completed acceptance rate. Warm verified p95 was **3.109 seconds** over 27 completions. One pan-center request clarified; 22 cases, including the native previous-target and transport cases, remain unrun. The bridge runs in Suite **12.4.6**, Python **3.11.6**, with 64 eligible tracks. Earlier 29/33 and zero-wrong-mutation results remain historical, not the current safety status. Native-positive synchronization remains prohibited by the user.
 
 The disposable [64-track Live project](fixtures/64-track/64.als) is included: 36 audio tracks, 28 MIDI tracks, and two returns. Open the set in Suite 12.4.6 after saving other work; it contains no bundled audio assets or credentials. Its Live factory-preset references may require the corresponding Live library. The Desktop project's backup history and empty generated folders are not required to open this fixture and are not included.
@@ -37,7 +39,7 @@ After installation, **launch/restart Suite 12.4.6**, open **Settings → Link, T
 
 Updates confined to the external `terminal.py` take effect on the next CLI run without restarting Live or reselecting its already-enabled Control Surface.
 
-Set `TYPESAFE_API_KEY` through the environment or your local secret source, without putting the value in source, checked-in files, shell transcripts, or reports. The interpreter uses pinned model `jev-1.13.0`; changing it requires reevaluation. Utilities remain usable without Jev credentials.
+Set `TYPESAFE_API_KEY` through the environment or your local secret source, without putting the value in source, checked-in files, shell transcripts, or reports. The interpreter uses pinned model `jev-1.16.0`; changing it requires reevaluation. Utilities remain usable without Jev credentials.
 
 ```bash
 uv run evil-genius --once status
