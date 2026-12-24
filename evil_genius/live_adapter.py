@@ -21,6 +21,7 @@ from .contracts import (
     LiveSnapshot,
     TargetRef,
     TrackState,
+    supported_live,
 )
 from .semantics import make_undo_record, plan_command
 
@@ -397,9 +398,9 @@ class LiveAdapter:
         version = _call(self.application, "get_version_string", "unknown")
         variant = _call(self.application, "get_variant", "unknown")
         reasons = []
-        if version != SUPPORTED_LIVE:
+        if not supported_live(version):
             reasons.append(
-                "Only exact Live Suite "
+                "Only stable Live Suite "
                 + SUPPORTED_LIVE
                 + " is supported; connected "
                 + str(version)

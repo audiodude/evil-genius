@@ -124,6 +124,8 @@ class Song:
 
 
 class Application:
+    version = "12.4.17"
+
     def __init__(self):
         self.song = Song()
 
@@ -131,7 +133,7 @@ class Application:
         return self.song
 
     def get_version_string(self):
-        return "12.4.17"
+        return self.version
 
     def get_variant(self):
         return "Suite"
@@ -159,6 +161,25 @@ def command(adapter, operation, target=True, **arguments):
         snapshot.tracks[0].ref if target else None,
         **arguments,
     )
+
+
+@pytest.mark.parametrize("version", ["12.4.6", "12.4.17", "12.4.99"])
+def test_stable_12_4_releases_can_edit(engine, version):
+    adapter, song = engine
+    adapter.application.version = version
+    assert adapter.execute(command(adapter, "mute", enabled=True)).outcome == "applied"
+    assert song.tracks[0].mute is True
+
+
+@pytest.mark.parametrize(
+    "version", ["12.4.25b4", "12.4.17 beta", "12.4", "12.40.1", "12.5.0", "13.4.1", "unknown", None]
+)
+def test_beta_and_other_versions_cannot_edit(engine, version):
+    adapter, song = engine
+    adapter.application.version = version
+    assert adapter.snapshot().ready is False
+    assert adapter.execute(command(adapter, "mute", enabled=True)).outcome == "rejected"
+    assert song.tracks[0].mute is False
 
 
 def test_native_nonlinear_volume_and_raw_undo_after_manual_edit(engine):

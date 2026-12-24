@@ -10,7 +10,6 @@ from uuid import UUID
 
 from .contracts import (
     NEG_INF,
-    SUPPORTED_LIVE,
     Command,
     ControlState,
     LiveSnapshot,
@@ -19,6 +18,7 @@ from .contracts import (
     TargetRef,
     UndoRecord,
     UndoValue,
+    supported_live,
 )
 
 # Fixed, user-visible configuration. The interpreter chooses a category, never
@@ -530,7 +530,7 @@ def plan_command(command, snapshot, undo_record=None):
             "Stale session; reconnect invalidated this command",
         )
         _require(
-            snapshot.ready is True and snapshot.live_version == SUPPORTED_LIVE,
+            snapshot.ready is True and supported_live(snapshot.live_version),
             "Live is not ready for verified mutations: " + "; ".join(snapshot.reasons),
         )
         op = command.operation

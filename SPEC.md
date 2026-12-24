@@ -19,7 +19,7 @@ Release targets, measured rather than assumed:
 - **Latency:** at most 4 seconds p95 from submitting a warm, unambiguous text command to verified Live readback.
 - **Interpretation:** at least 95% automatic correct completion on held-out, unambiguous supported requests and paraphrases.
 - **Safety:** zero wrong mutations in the acceptance suite. This does not imply zero possible future errors.
-- **Environment:** Live Suite 12.4.17 on the user's macOS system, with up to 64 audio/MIDI tracks in the validated workload.
+- **Environment:** any stable Live Suite 12.4.x release (Beta excluded) on the user's macOS system, with up to 64 audio/MIDI tracks in the validated workload.
 
 ## 2. Scope
 
@@ -289,7 +289,7 @@ This release does not require permanent storage of raw requests, a preference-le
 
 Read-only inspection found:
 
-- Installed Suite: **12.4.17**, the chosen acceptance target. Native evidence through October 2026 was collected on 12.4.6.
+- Installed Suite: **12.4.17**. The acceptance target is any stable 12.4.x release. Native evidence through October 2026 was collected on 12.4.6.
 - Installed Beta: **12.4.15b4**; Beta was running during research, but is not the initial supported target.
 - Saved library configuration points to a local User Library path, omitted from this public repository.
 - No API bridge was found in the inspected User Library, application Remote Script inventories, and relevant configuration evidence. This is not a machine-wide proof of absence.
@@ -314,7 +314,7 @@ A missing bridge or failed capability check is an actionable readiness error, no
 
 ## 10. Acceptance and verification
 
-Acceptance must exercise the real terminal-to-Jev-to-Live-to-readback path on a disposable Suite 12.4.17 set. Pure unit tests, mocked bridges, or fast model responses alone do not demonstrate the deliverable.
+Acceptance must exercise the real terminal-to-Jev-to-Live-to-readback path on a disposable Suite 12.4.x set. Pure unit tests, mocked bridges, or fast model responses alone do not demonstrate the deliverable.
 
 ### Measurement protocol
 
@@ -368,13 +368,13 @@ Acceptance must exercise the real terminal-to-Jev-to-Live-to-readback path on a 
 | Compound or unsupported request | No partial execution of recognized fragments. |
 | MIDI-only track lacking usable mixer controls | Clear capability rejection, not claimed audible adjustment. |
 
-Verify exact Boolean/identity invariants and raw-value restoration. For dB, tempo, and pan, validate user-facing unit mappings and tolerances against Suite 12.4.17's supported/displayed precision; do not choose a loose tolerance that hides a wrong increment. A moving playhead requires verifying the intended transition and playback state with elapsed-time allowance, not delayed equality to beat zero.
+Verify exact Boolean/identity invariants and raw-value restoration. For dB, tempo, and pan, validate user-facing unit mappings and tolerances against the running Suite 12.4.x release's supported/displayed precision; do not choose a loose tolerance that hides a wrong increment. A moving playhead requires verifying the intended transition and playback state with elapsed-time allowance, not delayed equality to beat zero.
 
 ## 11. Engineering validation gates
 
 These are unresolved implementation facts, not permission to silently reduce the agreed scope:
 
-1. **Runtime compatibility:** validate the Remote Script and Python API on Suite 12.4.17. The inspected Python reference describes 12.3.6, not an executed 12.4.17 probe.
+1. **Runtime compatibility:** validate the Remote Script and Python API on Suite 12.4.x. The inspected Python reference describes 12.3.6, not an executed 12.4.x probe.
 2. **Volume units:** the Python reference exposes internal `value` and numeric `display_value`, but this research did not establish a version-tested dB conversion, display bounds, −∞ representation, or precision. Validate before implementing exact dB semantics; do not guess logarithmic conversion from normalized fader position.
 3. **Automation/recording/sync:** verify affected-parameter state access, mute through track activator, tempo state, active-recording detection, and observable external-governance flags. Unknown required capability must fail closed except for otherwise-unknown synchronization explicitly covered by the approved session-declaration policy in §6.
 4. **Pan:** validate conversion between native values and the specified −50…+50 user scale, and detection of split mode.

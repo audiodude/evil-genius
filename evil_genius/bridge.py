@@ -23,6 +23,7 @@ from .contracts import (
     ExecutionResult,
     LiveSnapshot,
     from_wire,
+    supported_live,
     to_wire,
 )
 
@@ -141,7 +142,7 @@ class BridgeClient:
         choices = [
             item
             for item in choices
-            if item.get("live_version") == SUPPORTED_LIVE and item.get("variant") == "Suite"
+            if supported_live(item.get("live_version")) and item.get("variant") == "Suite"
         ]
         if len(choices) != 1:
             raise BridgeError(

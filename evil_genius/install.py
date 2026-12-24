@@ -10,7 +10,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from .contracts import SUPPORTED_LIVE
+from .contracts import SUPPORTED_LIVE, supported_live
 
 
 class InstallError(RuntimeError):
@@ -32,7 +32,7 @@ def inspect_installation(preferences=None, applications=None):
                 {
                     "bundle": str(bundle),
                     "version": full,
-                    "supported": full.split(" ", 1)[0] == SUPPORTED_LIVE and "Suite" in bundle.name,
+                    "supported": supported_live(full.split(" ", 1)[0]) and "Suite" in bundle.name,
                 }
             )
         except (OSError, ValueError, plistlib.InvalidFileException):
@@ -43,7 +43,7 @@ def inspect_installation(preferences=None, applications=None):
         if not match:
             continue  # Never select a beta's saved library implicitly.
         version = tuple(int(part or 0) for part in match.groups())
-        if version > tuple(map(int, SUPPORTED_LIVE.split("."))):
+        if version[:2] > (12, 4):
             continue
         configs.append((version, config))
     if not configs:
@@ -85,7 +85,7 @@ def install(report, saved_work=False, source_root=None):
         raise InstallError("Installation requires explicit confirmation that work is saved")
     if not report["supported_bundle_found"]:
         raise InstallError(
-            "Exact supported Suite " + SUPPORTED_LIVE + " application was not discovered"
+            "Supported stable Suite " + SUPPORTED_LIVE + " application was not discovered"
         )
     source_root = Path(source_root) if source_root else Path(__file__).resolve().parent.parent
     source = source_root / "remote_script" / "evil_genius"

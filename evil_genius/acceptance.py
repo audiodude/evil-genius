@@ -11,7 +11,7 @@ import math
 import time
 from pathlib import Path
 
-from .contracts import SUPPORTED_LIVE
+from .contracts import supported_live
 from .terminal import Terminal
 
 
@@ -138,7 +138,7 @@ def run_case(terminal, case):
     before = terminal.bridge.snapshot()
     row.update(live_version=before.live_version, track_count=sum(t.eligible for t in before.tracks))
     row["sync_declaration"] = before.capabilities.get("sync_declaration")
-    if before.live_version != SUPPORTED_LIVE:
+    if not supported_live(before.live_version):
         row["failures"] = ["Connected Live version is not the acceptance target"]
         return row
     failures = check_conditions(before, case.get("before", []))

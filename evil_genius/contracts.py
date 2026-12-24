@@ -3,12 +3,18 @@
 from __future__ import annotations
 
 import math
+import re
 from dataclasses import dataclass, field, fields, is_dataclass
 from typing import Any
 
 PROTOCOL_VERSION = 3
-SUPPORTED_LIVE = "12.4.17"
+SUPPORTED_LIVE = "12.4.x"  # Display label; use supported_live() to test a version.
 NEG_INF = "-inf"  # JSON-safe, distinct from unavailable (None).
+
+
+def supported_live(version) -> bool:
+    """Accept stable 12.4 releases only; betas carry a suffix such as 12.4.25b4."""
+    return isinstance(version, str) and re.fullmatch(r"12\.4\.[0-9]+", version) is not None
 
 
 @dataclass(frozen=True)
