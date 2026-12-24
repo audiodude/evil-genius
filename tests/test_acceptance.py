@@ -26,7 +26,7 @@ def test_failures_and_unrun_cases_remain_in_completion_denominator():
             "outcome": "applied",
             "elapsed": 0.5,
             "model": "jev-1.13.0",
-            "live_version": "12.4.6",
+            "live_version": "12.4.17",
             "track_count": 64,
         },
         {"category": "supported", "correct": False, "outcome": "clarification", "elapsed": 0.3},
@@ -59,7 +59,7 @@ def test_raw_preservation_detects_change_hidden_by_display_rounding():
     before = LiveSnapshot(
         "i",
         "s",
-        "12.4.6",
+        "12.4.17",
         tracks=[
             TrackState(ref, "Bass", "audio", controls={"volume": ControlState(raw=0.5, value=-12)})
         ],
@@ -67,7 +67,7 @@ def test_raw_preservation_detects_change_hidden_by_display_rounding():
     after = LiveSnapshot(
         "i",
         "s",
-        "12.4.6",
+        "12.4.17",
         tracks=[
             TrackState(
                 ref, "Bass", "audio", controls={"volume": ControlState(raw=0.50001, value=-12)}
@@ -83,7 +83,7 @@ def test_unknown_observation_cannot_satisfy_false_guard():
     snapshot = LiveSnapshot(
         "i",
         "s",
-        "12.4.6",
+        "12.4.17",
         tracks=[
             TrackState(
                 TargetRef("s", "bass"), "Bass", "audio", controls={"mute": ControlState(value=None)}

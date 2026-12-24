@@ -131,7 +131,7 @@ class Application:
         return self.song
 
     def get_version_string(self):
-        return "12.4.6"
+        return "12.4.17"
 
     def get_variant(self):
         return "Suite"

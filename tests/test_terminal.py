@@ -20,7 +20,7 @@ class StatefulBridge:
         self.state = LiveSnapshot(
             "instance",
             "session",
-            "12.4.6",
+            "12.4.17",
             ready=True,
             tracks=[TrackState(self.ref, "Bass", "audio", eligible=True)],
         )
@@ -96,7 +96,7 @@ def test_previous_target_survives_transport_and_failed_interpretation():
 def test_session_reconnect_and_deleted_previous_target_are_cleared():
     terminal, bridge, interpreter = make_terminal()
     terminal.submit("mute Bass")
-    bridge.state = LiveSnapshot("new-instance", "new-session", "12.4.6", ready=True)
+    bridge.state = LiveSnapshot("new-instance", "new-session", "12.4.17", ready=True)
     interpreter.decision = Interpretation("clarification", "Which track?")
     terminal.submit("turn it down")
     assert interpreter.previous[-1] is None

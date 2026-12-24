@@ -7,7 +7,7 @@ from dataclasses import dataclass, field, fields, is_dataclass
 from typing import Any
 
 PROTOCOL_VERSION = 3
-SUPPORTED_LIVE = "12.4.6"
+SUPPORTED_LIVE = "12.4.17"
 NEG_INF = "-inf"  # JSON-safe, distinct from unavailable (None).
 
 

@@ -57,7 +57,7 @@ def state():
     return LiveSnapshot(
         "instance",
         "session",
-        "12.4.6",
+        "12.4.17",
         ready=True,
         tracks=[track()],
         tempo=control(120.0, unit="BPM", minimum=20.0, maximum=999.0),

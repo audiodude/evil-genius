@@ -61,7 +61,7 @@ def snapshot():
     return LiveSnapshot(
         "instance",
         "session",
-        "12.4.6",
+        "12.4.17",
         tracks=[
             TrackState(
                 TargetRef("session", "bass-a"),

@@ -24,7 +24,7 @@ class InspectionAdapter:
     def snapshot(self):
         self.calls.append(threading.get_ident())
         return LiveSnapshot(
-            self.instance_id, "test-session", "12.4.6", capabilities={"variant": "Suite"}
+            self.instance_id, "test-session", "12.4.17", capabilities={"variant": "Suite"}
         )
 
     def probe(self):

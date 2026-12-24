@@ -9,7 +9,14 @@ import time
 from dataclasses import dataclass, replace
 from uuid import uuid4
 
-from .contracts import Command, ExecutionResult, Interpretation, LiveSnapshot, TargetRef
+from .contracts import (
+    SUPPORTED_LIVE,
+    Command,
+    ExecutionResult,
+    Interpretation,
+    LiveSnapshot,
+    TargetRef,
+)
 
 
 @dataclass
@@ -382,7 +389,7 @@ class Terminal:
             if lower == "status":
                 return Turn(
                     "utility",
-                    "Disconnected: enable EvilGenius in Suite 12.4.6. "
+                    f"Disconnected: enable EvilGenius in Suite {SUPPORTED_LIVE}. "
                     f"Unresolved execution: {self.unresolved or 'none'}",
                 )
             raise
